@@ -1,0 +1,34 @@
+# Seed placements for the local classes and relations, in Turtle for review.
+#
+# `odk seed` creates the canonical edit file (src/ontology/intome-edit.owl).
+# These axioms are the placements the manuscript states, and are the content to
+# carry into it -- not a substitute for it.
+#
+# The manuscript reports 16 formerly local classes and relations, each with an
+# explicit parent. Only the three it names are written out here; the remaining
+# 13 are to be filled from docs/ws1-scoring-specification.md before the first
+# release, and MUST NOT be invented.
+
+@prefix owl:   <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix intome: <https://w3id.org/intome/> .
+@prefix BFO:   <http://purl.obolibrary.org/obo/BFO_> .
+@prefix IAO:   <http://purl.obolibrary.org/obo/IAO_> .
+@prefix COB:   <http://purl.obolibrary.org/obo/COB_> .
+
+intome:Claim a owl:Class ;
+    rdfs:label "claim" ;
+    rdfs:subClassOf IAO:0000030 ;   # information content entity
+    rdfs:comment "A statement about a plant pathway that carries evidence and is anchored to the curated graph." .
+
+intome:Run a owl:Class ;
+    rdfs:label "run" ;
+    rdfs:subClassOf COB:0000035 ;   # completely executed planned process
+    rdfs:comment "One execution of software over named input data, with version." .
+
+intome:partOfDataset a owl:ObjectProperty ;
+    rdfs:label "part of dataset" ;
+    rdfs:subPropertyOf BFO:0000050 .   # part of
+
+# TODO (17 Dec 2026) carry the remaining 13 placements across from the
+# specification, then delete this comment.

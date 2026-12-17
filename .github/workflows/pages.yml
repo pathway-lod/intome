@@ -1,0 +1,75 @@
+# Build the ontology's published site and deploy it to GitHub Pages.
+#
+# The site must answer every path the w3id .htaccess redirects to. If a path
+# here changes, change the .htaccess in multiomics-prioritization/vocab/w3id/
+# in the same week, or https://w3id.org/intome/ starts 404-ing.
+name: pages
+
+on:
+  push:
+    branches: [main]
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deploy at a time; a newer run cancels an older one.
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install ROBOT
+        run: |
+          curl -L -o robot.jar \
+            https://github.com/ontodev/robot/releases/latest/download/robot.jar
+          printf '#!/usr/bin/env bash\nexec java -jar %s/robot.jar "$@"\n' "$PWD" > /usr/local/bin/robot
+          chmod +x /usr/local/bin/robot
+          robot --version
+
+      - name: Work out the version
+        id: v
+        run: |
+          # A release publishes under its tag; a branch push publishes as "dev".
+          if [ "${{ github.event_name }}" = "release" ]; then
+            echo "version=${GITHUB_REF_NAME#v}" >> "$GITHUB_OUTPUT"
+          else
+            echo "version=dev" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build the site
+        run: |
+          mkdir -p _site
+          cp docs/index.html _site/index.html
+          scripts/build_site.sh src/ontology/intome.owl "${{ steps.v.outputs.version }}" _site
+
+      - name: Check every path the w3id rules expect
+        run: |
+          # Fail here rather than let the namespace 404 in public.
+          for f in index.html intome.ttl intome.jsonld intome.rdf intome.nt; do
+            test -s "_site/$f" || { echo "missing _site/$f"; exit 1; }
+          done
+          test -d "_site/releases/${{ steps.v.outputs.version }}" || exit 1
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

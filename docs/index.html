@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>IntOmE — Integrative Omics Evidence</title>
+<link rel="alternate" type="text/turtle" href="intome.ttl">
+<link rel="alternate" type="application/ld+json" href="intome.jsonld">
+<link rel="alternate" type="application/rdf+xml" href="intome.rdf">
+<style>
+ body{font:16px/1.55 system-ui,sans-serif;max-width:46em;margin:3em auto;padding:0 1em;color:#0b0b0b}
+ code{background:#f3f3f1;padding:.1em .3em;border-radius:3px}
+ h1{margin-bottom:.1em} .sub{color:#52514e;margin-top:0}
+ table{border-collapse:collapse;margin:1em 0} td,th{text-align:left;padding:.3em .9em .3em 0}
+</style>
+</head><body>
+
+<h1>IntOmE</h1>
+<p class="sub">Integrative Omics Evidence — an integrative, BFO-rooted ontology for
+multi-omics evidence in plant specialized metabolism.</p>
+
+<h2>Namespace</h2>
+<p>The namespace IRI of this vocabulary is <code>https://w3id.org/intome/</code>, and a term
+IRI is that prefix plus the term's local identifier, for example
+<code>https://w3id.org/intome/Claim</code>. This document is the namespace document: it
+describes the relationship between the IRI and the ontology that defines it.</p>
+<p>The IRI is served through <a href="https://w3id.org/">w3id.org</a>, the Permanent
+Identifier Community Group's redirect service, so that it is stable independently of where
+these files are hosted. The hosting location may change; the IRI does not. w3id.org is not a
+W3C standard and allocation implies no endorsement by W3C.</p>
+
+<h2>Serialisations</h2>
+<table>
+<tr><th>Format</th><th>Media type</th><th>File</th></tr>
+<tr><td>Turtle</td><td><code>text/turtle</code></td><td><a href="intome.ttl">intome.ttl</a></td></tr>
+<tr><td>JSON-LD</td><td><code>application/ld+json</code></td><td><a href="intome.jsonld">intome.jsonld</a></td></tr>
+<tr><td>RDF/XML</td><td><code>application/rdf+xml</code></td><td><a href="intome.rdf">intome.rdf</a></td></tr>
+<tr><td>N-Triples</td><td><code>application/n-triples</code></td><td><a href="intome.nt">intome.nt</a></td></tr>
+</table>
+<p>Content negotiation happens at w3id.org, not here: a request to
+<code>https://w3id.org/intome/</code> with an <code>Accept</code> header is redirected (303) to
+the matching file above, and a browser is redirected to this page.</p>
+
+<h2>Versions</h2>
+<p>Each release is also served unchanged at <code>https://w3id.org/intome/&lt;version&gt;</code>,
+so a published result can cite the exact version it was computed against.</p>
+
+<h2>Scope, and what it does not claim</h2>
+<p>IntOmE reuses terms from BFO, IAO, COB, ECO, STATO, OBI, PO, SO and RO, and places each
+local term under an explicit parent so that every term resolves to a single hierarchy rooted
+in BFO. It is a research output under active development, not a standard, and not endorsed by
+any standards body.</p>
+
+<h2>Licence and citation</h2>
+<p>Released under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+Citation details and release DOIs: see the
+<a href="https://github.com/pathway-lod/intome">source repository</a>.</p>
+
+<h2>Contact</h2>
+<p>Issues and corrections: <a href="https://github.com/pathway-lod/intome/issues">the issue
+tracker</a>.</p>
+
+</body></html>

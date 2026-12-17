@@ -1,0 +1,53 @@
+# Ontology Development Kit configuration for IntOmE.
+#
+# This file is the input to `odk seed`, which generates the Makefile, the
+# -edit file, the import pipeline and the QC targets. Do not hand-write those;
+# regenerate them from here.
+#
+#   docker run -v $PWD:/work -w /work obolibrary/odkfull \
+#     /tools/odk.py seed --config src/ontology/intome-odk.yaml
+#
+id: intome
+title: "IntOmE: Integrative Omics Evidence"
+description: >-
+  An integrative, BFO-rooted ontology for multi-omics evidence in plant
+  specialized metabolism. Every local and reused term resolves to a single
+  hierarchy rooted in BFO.
+github_org: pathway-lod
+repo: intome
+uribase: https://w3id.org/intome
+# uribase is the w3id IRI, never the hosting URL. Where it resolves to is one
+# line in the w3id .htaccess and may change; the IRI may not.
+license: https://creativecommons.org/licenses/by/4.0/
+release_artefacts:
+  - base
+  - full
+  - simple
+primary_release: full
+export_formats:
+  - owl
+  - obo
+  - json
+import_group:
+  products:
+    - id: bfo
+    - id: iao
+    - id: cob
+    - id: eco
+    - id: stato
+    - id: obi
+    - id: po
+    - id: so
+    - id: ro
+robot_report:
+  use_base_iris: true
+  fail_on: ERROR
+  custom_sparql_checks:
+    - owldef-self-reference
+    - redundant-subClassOf
+    - taxon-range
+    - iri-range
+    - label-with-iri
+    - multiple-replaced_by
+documentation:
+  documentation_system: mkdocs

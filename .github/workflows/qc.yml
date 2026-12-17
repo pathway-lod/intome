@@ -1,0 +1,29 @@
+# ROBOT report on every change: the validation pipeline the manuscript claims.
+name: qc
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  robot-report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ROBOT
+        run: |
+          curl -L -o robot.jar \
+            https://github.com/ontodev/robot/releases/latest/download/robot.jar
+          printf '#!/usr/bin/env bash\nexec java -jar %s/robot.jar "$@"\n' "$PWD" > /usr/local/bin/robot
+          chmod +x /usr/local/bin/robot
+      - name: Report
+        run: |
+          robot report --input src/ontology/intome.owl \
+            --fail-on ERROR --output report.tsv
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: robot-report
+          path: report.tsv

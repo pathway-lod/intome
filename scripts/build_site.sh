@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+# Build the published site: the four serialisations the w3id .htaccess expects,
+# at the exact paths it redirects to, plus one page per term.
+#
+#   scripts/build_site.sh <release.owl> <version> <outdir>
+#
+# The w3id rules redirect:
+#   https://w3id.org/intome/            -> <site>/intome.ttl|.jsonld|.rdf|.nt|index.html
+#   https://w3id.org/intome/1.0.0       -> <site>/releases/1.0.0/
+#   https://w3id.org/intome/Claim       -> <site>/Claim
+# so every one of those paths must exist here. Changing a path means changing
+# the .htaccess in the same week, or the namespace 404s.
+set -euo pipefail
+
+SRC="${1:?usage: build_site.sh <release.owl> <version> <outdir>}"
+VERSION="${2:?missing version}"
+OUT="${3:?missing outdir}"
+
+command -v robot >/dev/null || { echo "robot not on PATH" >&2; exit 1; }
+
+mkdir -p "$OUT/releases/$VERSION"
+
+# The four serialisations, at the root and under the version.
+for target in "$OUT" "$OUT/releases/$VERSION"; do
+  robot convert --input "$SRC" --format ttl    --output "$target/intome.ttl"
+  robot convert --input "$SRC" --format json   --output "$target/intome.jsonld"
+  robot convert --input "$SRC" --format owl    --output "$target/intome.rdf"
+  robot convert --input "$SRC" --format nt     --output "$target/intome.nt"
+done
+
+# One page per term, at /<LocalID>/index.html so that a static host answers the
+# .htaccess term catch-all without server rules.
+python3 scripts/make_term_pages.py "$OUT/intome.nt" "$OUT" "$VERSION"
+
+echo "built $OUT for version $VERSION"

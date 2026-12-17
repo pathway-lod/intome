@@ -1,0 +1,8 @@
+robot.jar
+_site/
+src/ontology/*-release.owl
+src/ontology/imports/*_terms_combined.txt
+*.tmp
+.DS_Store
+__pycache__/
+*.pyc
