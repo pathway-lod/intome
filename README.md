@@ -20,10 +20,13 @@ https://w3id.org/intome/           the IRI, in papers and in triples
         v
 https://pathway-lod.github.io/intome/   this repo's Pages site
         |
-        +-- index.html          the namespace document (docs/index.html)
+        +-- index.html          the namespace document (namespace/index.html)
         +-- intome.ttl|.jsonld|.rdf|.nt   the four serialisations
-        +-- releases/<version>/           the same, per release
+        +-- intome.owl                    the ontology IRI ODK assigns
+        +-- intome/imports/*_import.owl   the import IRIs ODK assigns
+        +-- releases/<version>/           the serialisations, per release
         +-- <TermID>/index.html           one page per term
+        +-- docs/                         the ODK documentation (mkdocs)
 ```
 
 The w3id redirect rules live in
@@ -43,26 +46,47 @@ rewrites.
 | Path | What it is | Who writes it |
 |---|---|---|
 | `src/ontology/intome-odk.yaml` | Ontology Development Kit configuration | by hand |
-| `src/ontology/intome-seed.ttl` | the local term placements, for review | by hand |
-| `src/ontology/intome-edit.owl` | the canonical edit file | `odk seed` |
-| `Makefile`, `run.sh`, `imports/` | build, imports, QC targets | `odk seed` |
-| `scripts/build_site.sh` | the four serialisations at the published paths | by hand |
+| `src/ontology/intome-edit.owl` | the canonical edit file, where terms are added | by hand, after `odk seed` created it |
+| `src/ontology/intome-seed.ttl` | the local term placements, in Turtle for review | by hand |
+| `src/ontology/Makefile`, `run.sh`, `imports/`, `src/sparql/` | build, imports and QC targets | `odk seed` |
+| `scripts/build_site.sh` | every path the w3id rules redirect to | by hand |
 | `scripts/make_term_pages.py` | one HTML page per term | by hand |
-| `docs/index.html` | the namespace document | by hand |
-| `.github/workflows/pages.yml` | build and deploy the site | by hand |
-| `.github/workflows/qc.yml` | ROBOT report on every change | by hand |
+| `namespace/index.html` | the namespace document, published as the site root | by hand |
+| `docs/`, `mkdocs.yaml` | the ODK documentation, published under `/docs/` | `odk seed` |
+| `.github/workflows/pages.yml` | build the site and the docs, deploy to Pages | by hand |
+| `.github/workflows/qc.yml` | ODK's own CI | `odk seed` |
 
-## Seeding the ODK project
+The namespace document is in `namespace/`, not `docs/`, because mkdocs builds
+`docs/` and would overwrite `index.html` with its own.
 
-The ODK generates the build system; it is not committed by hand.
+## Rebuilding the ODK project
+
+The project was seeded on 18 December 2026 and the generated build system is
+committed. To regenerate it after changing `intome-odk.yaml`:
 
 ```sh
-docker run -v $PWD:/work -w /work obolibrary/odkfull \
-  /tools/odk.py seed --config src/ontology/intome-odk.yaml
+docker run --rm --user "$(id -u):$(id -g)" -v "$PWD":/work -w /work \
+  obolibrary/odkfull /tools/odk.py seed \
+  --config src/ontology/intome-odk.yaml --skipgit --clean
 ```
 
-Then carry the placements in `src/ontology/intome-seed.ttl` into the generated
-edit file.
+That writes into `target/intome/`; merge it in by hand rather than over the top,
+because four files are ours and not ODK's: `README.md`, the project rules
+appended to `.gitignore`, `.github/workflows/pages.yml`, and everything under
+`scripts/` and `namespace/`.
+
+**`odk seed` and `odk update` also recreate `.github/workflows/docs.yml`, which
+must be deleted again.** It pushes mkdocs to a `gh-pages` branch, and GitHub
+Pages takes its content either from a branch or from Actions, never both. The
+namespace site has to be the one that wins, because the w3id IRI resolves into
+it, so `pages.yml` builds the mkdocs documentation itself and publishes it under
+`/docs/`.
+
+The import modules arrive as stubs. Fetch the real ones before a release:
+
+```sh
+cd src/ontology && sh run.sh make all_imports
+```
 
 ## Releasing
 
@@ -73,24 +97,26 @@ edit file.
 
 ## What is not done
 
-1. **The ODK project is not seeded.** Everything in the table above marked
-   `odk seed` is absent, so nothing builds yet.
-2. **Only 3 of the 16 local placements are written down** here — *claim* under
+1. **Only 3 of the 16 local placements are in the ontology** -- *claim* under
    `IAO:0000030`, *run* under `COB:0000035`, *part of dataset* under
-   `BFO:0000050`. The other 13 must be carried across from the specification and
+   `BFO:0000050`, and they are still only in `intome-seed.ttl`, not yet carried
+   into `intome-edit.owl`. The other 13 must come from the specification and
    **must not be invented**.
+2. **The import modules are stubs.** `make all_imports` has not been run, so no
+   imported term resolves yet.
 3. **Pages is not enabled** on the repository, so no site exists and the w3id
-   pull request cannot be opened — a reviewer checks that the target resolves.
+   pull request cannot be opened -- a reviewer checks that the target resolves.
 4. **The media type that Pages serves `.ttl` with is unverified.** It may be
    `application/octet-stream` rather than `text/turtle`, since `.ttl` is not in
    its known-types list. Check on first deploy with
    `curl -sI https://pathway-lod.github.io/intome/intome.ttl`. If it matters to a
-   consumer, that is the one real argument for institutional hosting — and w3id
+   consumer, that is the one real argument for institutional hosting -- and w3id
    makes switching to it a one-line change.
 5. **Authorship is provisional.** `CITATION.cff` carries the three co-leads of
    ELIXIR BioHackathon Europe 2026 Project 3, in the order
    `lod-pathways-community` lists them. Confirm with each person, and settle
    order, before the first release.
+6. **Nothing has been built or deployed.** Neither workflow has ever run.
 
 ## Licence and citation
 

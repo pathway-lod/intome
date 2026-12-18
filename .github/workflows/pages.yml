@@ -46,19 +46,37 @@ jobs:
             echo "version=dev" >> "$GITHUB_OUTPUT"
           fi
 
+      - name: Build the ODK documentation
+        run: |
+          # ODK ships .github/workflows/docs.yml, which pushes mkdocs to a
+          # gh-pages branch. That cannot coexist with this workflow: Pages takes
+          # its content either from a branch or from Actions, not both. The
+          # namespace site has to win, because the w3id IRI resolves into it, so
+          # docs.yml is deleted and mkdocs is built here instead, under /docs/.
+          # `odk update` will recreate docs.yml -- delete it again.
+          pip install --quiet mkdocs mkdocs-material
+          mkdocs build --config-file mkdocs.yaml --site-dir _mkdocs
+
       - name: Build the site
         run: |
           mkdir -p _site
-          cp docs/index.html _site/index.html
+          cp namespace/index.html _site/index.html
           scripts/build_site.sh src/ontology/intome.owl "${{ steps.v.outputs.version }}" _site
+          mkdir -p _site/docs
+          cp -R _mkdocs/. _site/docs/
 
       - name: Check every path the w3id rules expect
         run: |
           # Fail here rather than let the namespace 404 in public.
-          for f in index.html intome.ttl intome.jsonld intome.rdf intome.nt; do
+          for f in index.html intome.ttl intome.jsonld intome.rdf intome.nt intome.owl; do
             test -s "_site/$f" || { echo "missing _site/$f"; exit 1; }
           done
           test -d "_site/releases/${{ steps.v.outputs.version }}" || exit 1
+          # Every Import(...) IRI in the edit file must resolve on the site.
+          grep -o 'imports/[a-z]*_import.owl' src/ontology/intome-edit.owl \
+            | sort -u | while read -r imp; do
+              test -s "_site/intome/$imp" || { echo "missing _site/intome/$imp"; exit 1; }
+            done
 
       - uses: actions/upload-pages-artifact@v3
         with:

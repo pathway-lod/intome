@@ -28,6 +28,18 @@ for target in "$OUT" "$OUT/releases/$VERSION"; do
   robot convert --input "$SRC" --format nt     --output "$target/intome.nt"
 done
 
+# ODK sets the ontology IRI to https://w3id.org/intome/intome.owl and the import
+# IRIs to https://w3id.org/intome/intome/imports/<id>_import.owl. The w3id term
+# catch-all sends both of those here, so both must exist or every OWL tool that
+# resolves an import gets a 404. Keep these paths in step with the Import(...)
+# lines in src/ontology/intome-edit.owl.
+robot convert --input "$SRC" --format owl --output "$OUT/intome.owl"
+mkdir -p "$OUT/intome/imports"
+for imp in src/ontology/imports/*_import.owl; do
+  [ -e "$imp" ] || continue
+  cp "$imp" "$OUT/intome/imports/$(basename "$imp")"
+done
+
 # One page per term, at /<LocalID>/index.html so that a static host answers the
 # .htaccess term catch-all without server rules.
 python3 scripts/make_term_pages.py "$OUT/intome.nt" "$OUT" "$VERSION"
