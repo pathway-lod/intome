@@ -258,7 +258,8 @@ the term and all of its ancestors. Arrows point from a term to its parent
 from the merged ontology by <code>scripts/make_term_diagrams.py</code>; do not
 edit by hand.</p>
 <div class="controls">
- <input id="q" type="search" placeholder="Search a term" size="28" aria-label="Search a term">
+ <select id="jump" aria-label="Jump to a term"><option value="">Jump to a term&hellip;</option></select>
+ <input id="q" type="search" placeholder="Search a term" size="24" aria-label="Search a term">
  <select id="src" aria-label="Filter by source"><option value="">All sources</option></select>
  <span id="count"></span>
 </div>
@@ -268,16 +269,29 @@ HTML_TAIL = """<script type="module">
 import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
 mermaid.initialize({startOnLoad:true,theme:"neutral"});
 const secs=[...document.querySelectorAll("section")],q=document.getElementById("q"),
- src=document.getElementById("src"),count=document.getElementById("count");
+ src=document.getElementById("src"),count=document.getElementById("count"),
+ jump=document.getElementById("jump");
 for(const s of [...new Set(secs.map(s=>s.dataset.source))].sort())
  src.add(new Option(s,s));
+// One entry per term, IntOmE's own first, so a reviewer can go straight to the
+// term they are checking instead of scrolling 67 diagrams.
+for(const s of secs)
+ jump.add(new Option(`${s.dataset.label} (${s.dataset.curie})`,s.id,false,false));
 function filter(){
  const t=q.value.toLowerCase();let n=0;
  for(const s of secs){
   const ok=(!t||s.dataset.name.includes(t))&&(!src.value||s.dataset.source===src.value);
   s.hidden=!ok;n+=ok;}
  count.textContent=` ${n} of ${secs.length} terms`;}
-q.oninput=src.onchange=filter;filter();
+q.oninput=src.onchange=filter;
+jump.onchange=()=>{
+ if(!jump.value)return;
+ // Clear the filters first: a hidden section cannot be scrolled to.
+ q.value="";src.value="";filter();
+ const el=document.getElementById(jump.value);
+ el.scrollIntoView({behavior:"smooth",block:"start"});
+ location.hash=jump.value;};
+filter();
 </script></body></html>
 """
 
@@ -297,9 +311,11 @@ def one_html_section(g: Graph, iri: str, replaces: str, rows: list[str]) -> str:
     body = f"<blockquote>{e(text)}</blockquote>" if text else ""
     # The Mermaid source goes in verbatim; it is generated, not user input.
     diagram = mermaid(g, iri).removeprefix("```mermaid\n").removesuffix("\n```")
-    return (f'<section data-name="{e(name.lower())} {e(cid.lower())}" '
+    anchor = cid.replace(":", "_")
+    return (f'<section id="{e(anchor)}" data-name="{e(name.lower())} {e(cid.lower())}" '
+            f'data-label="{e(name)}" data-curie="{e(cid)}" '
             f'data-source="{e(source_of(iri))}">\n'
-            f'<h2 id="{e(cid.replace(":", "_"))}">{e(name)} '
+            f'<h2>{e(name)} '
             f'<small>({e(cid)})</small></h2>\n'
             + "<dl>" + "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in dl) + "</dl>\n"
             + body + f'\n<pre class="mermaid">\n{diagram}\n</pre>\n</section>\n')
@@ -378,7 +394,8 @@ def main(argv: list[str]) -> int:
              "One page per term: where the term sits in the IntOmE ontology, as a",
              "diagram of the term and all its ancestors. Arrows point from a term to",
              "its parent (*is a* for classes, *sub-property of* for relations).", "",
-             "All diagrams on one page, with search and a filter by source:",
+             "All diagrams on one page, with a dropdown of every term, a search",
+             "box and a filter by source ontology:",
              "<https://pathway-lod.github.io/intome/term_placement/>", "",
              "Generated from the merged ontology by `scripts/make_term_diagrams.py`;",
              "do not edit by hand. Imported terms keep only their parents, not their",

@@ -19,12 +19,13 @@ the term and all of its ancestors. Arrows point from a term to its parent
 from the merged ontology by <code>scripts/make_term_diagrams.py</code>; do not
 edit by hand.</p>
 <div class="controls">
- <input id="q" type="search" placeholder="Search a term" size="28" aria-label="Search a term">
+ <select id="jump" aria-label="Jump to a term"><option value="">Jump to a term&hellip;</option></select>
+ <input id="q" type="search" placeholder="Search a term" size="24" aria-label="Search a term">
  <select id="src" aria-label="Filter by source"><option value="">All sources</option></select>
  <span id="count"></span>
 </div>
-<section data-name="annotates feature intome:0000013" data-source="IntOmE (new term)">
-<h2 id="INTOME_0000013">annotates feature <small>(INTOME:0000013)</small></h2>
+<section id="INTOME_0000013" data-name="annotates feature intome:0000013" data-label="annotates feature" data-curie="INTOME:0000013" data-source="IntOmE (new term)">
+<h2>annotates feature <small>(INTOME:0000013)</small></h2>
 <dl><dt>Kind</dt><dd>relation</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000013</code></dd><dt>Parent(s)</dt><dd>IAO:0000136</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
 <blockquote>Relates a metabolite annotation to the metabolite feature it annotates.</blockquote>
 <pre class="mermaid">
@@ -36,8 +37,8 @@ graph BT
   classDef focus stroke-width:3px
 </pre>
 </section>
-<section data-name="annotation tool run intome:0000010" data-source="IntOmE (new term)">
-<h2 id="INTOME_0000010">annotation tool run <small>(INTOME:0000010)</small></h2>
+<section id="INTOME_0000010" data-name="annotation tool run intome:0000010" data-label="annotation tool run" data-curie="INTOME:0000010" data-source="IntOmE (new term)">
+<h2>annotation tool run <small>(INTOME:0000010)</small></h2>
 <dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000010</code></dd><dt>Parent(s)</dt><dd>OBI:0200000, INTOME:0000007</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
 <blockquote>A run of a metabolite annotation tool (for example SIRIUS, MS2Query, DreaMS or a GNPS library search) that proposes structures for metabolite features.</blockquote>
 <pre class="mermaid">
@@ -66,8 +67,8 @@ graph BT
   classDef focus stroke-width:3px
 </pre>
 </section>
-<section data-name="claim intome:0000001" data-source="IntOmE (new term)">
-<h2 id="INTOME_0000001">claim <small>(INTOME:0000001)</small></h2>
+<section id="INTOME_0000001" data-name="claim intome:0000001" data-label="claim" data-curie="INTOME:0000001" data-source="IntOmE (new term)">
+<h2>claim <small>(INTOME:0000001)</small></h2>
 <dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000001</code></dd><dt>Parent(s)</dt><dd>IAO:0000030</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
 <blockquote>An information content entity that states a relation between biological entities or data items (for example a gene and a metabolite, or a spectral feature and a chemical structure), produced by a tool or a curator and supported by one or more evidence items.</blockquote>
 <pre class="mermaid">
@@ -85,8 +86,8 @@ graph BT
   classDef focus stroke-width:3px
 </pre>
 </section>
-<section data-name="consensus annotation run intome:0000011" data-source="IntOmE (new term)">
-<h2 id="INTOME_0000011">consensus annotation run <small>(INTOME:0000011)</small></h2>
+<section id="INTOME_0000011" data-name="consensus annotation run intome:0000011" data-label="consensus annotation run" data-curie="INTOME:0000011" data-source="IntOmE (new term)">
+<h2>consensus annotation run <small>(INTOME:0000011)</small></h2>
 <dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000011</code></dd><dt>Parent(s)</dt><dd>OBI:0200000, INTOME:0000007</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
 <blockquote>A run that combines the results of several annotation tool runs into consensus metabolite annotations.</blockquote>
 <pre class="mermaid">
@@ -115,8 +116,8 @@ graph BT
   classDef focus stroke-width:3px
 </pre>
 </section>
-<section data-name="gene-metabolite association intome:0000002" data-source="IntOmE (new term)">
-<h2 id="INTOME_0000002">gene-metabolite association <small>(INTOME:0000002)</small></h2>
+<section id="INTOME_0000002" data-name="gene-metabolite association intome:0000002" data-label="gene-metabolite association" data-curie="INTOME:0000002" data-source="IntOmE (new term)">
+<h2>gene-metabolite association <small>(INTOME:0000002)</small></h2>
 <dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000002</code></dd><dt>Parent(s)</dt><dd>INTOME:0000001</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
 <blockquote>A claim that a gene and a metabolite feature are associated, because they fall into the same functional cluster of a paired-omics analysis.</blockquote>
 <pre class="mermaid">
@@ -136,8 +137,8 @@ graph BT
   classDef focus stroke-width:3px
 </pre>
 </section>
-<section data-name="has mibig match evidence intome:0000016" data-source="IntOmE (new term)">
-<h2 id="INTOME_0000016">has MIBiG match evidence <small>(INTOME:0000016)</small></h2>
+<section id="INTOME_0000016" data-name="has mibig match evidence intome:0000016" data-label="has MIBiG match evidence" data-curie="INTOME:0000016" data-source="IntOmE (new term)">
+<h2>has MIBiG match evidence <small>(INTOME:0000016)</small></h2>
 <dl><dt>Kind</dt><dd>relation</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000016</code></dd><dt>Parent(s)</dt><dd>RO:0002558</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
 <blockquote>Relates a biosynthetic gene cluster to the evidence for its similarity to a MIBiG reference cluster, such as a KnownClusterBLAST result.</blockquote>
 <pre class="mermaid">
@@ -151,8 +152,8 @@ graph BT
   classDef focus stroke-width:3px
 </pre>
 </section>
-<section data-name="has parameter file intome:0000015" data-source="IntOmE (new term)">
-<h2 id="INTOME_0000015">has parameter file <small>(INTOME:0000015)</small></h2>
+<section id="INTOME_0000015" data-name="has parameter file intome:0000015" data-label="has parameter file" data-curie="INTOME:0000015" data-source="IntOmE (new term)">
+<h2>has parameter file <small>(INTOME:0000015)</small></h2>
 <dl><dt>Kind</dt><dd>relation</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000015</code></dd><dt>Parent(s)</dt><dd>OBI:0000293</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
 <blockquote>Relates a run to the parameter file it used, for example an mzmine batch file.</blockquote>
 <pre class="mermaid">
@@ -166,8 +167,8 @@ graph BT
   classDef focus stroke-width:3px
 </pre>
 </section>
-<section data-name="mass2motif intome:0000006" data-source="IntOmE (new term)">
-<h2 id="INTOME_0000006">Mass2Motif <small>(INTOME:0000006)</small></h2>
+<section id="INTOME_0000006" data-name="mass2motif intome:0000006" data-label="Mass2Motif" data-curie="INTOME:0000006" data-source="IntOmE (new term)">
+<h2>Mass2Motif <small>(INTOME:0000006)</small></h2>
 <dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000006</code></dd><dt>Parent(s)</dt><dd>IAO:0000027</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
 <blockquote>A data entity produced by an MS2LDA topic model: a set of fragment and neutral-loss m/z values, with weights, that co-occur in MS/MS spectra.</blockquote>
 <pre class="mermaid">
@@ -187,8 +188,8 @@ graph BT
   classDef focus stroke-width:3px
 </pre>
 </section>
-<section data-name="meantools run intome:0000009" data-source="IntOmE (new term)">
-<h2 id="INTOME_0000009">MEANtools run <small>(INTOME:0000009)</small></h2>
+<section id="INTOME_0000009" data-name="meantools run intome:0000009" data-label="MEANtools run" data-curie="INTOME:0000009" data-source="IntOmE (new term)">
+<h2>MEANtools run <small>(INTOME:0000009)</small></h2>
 <dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000009</code></dd><dt>Parent(s)</dt><dd>OBI:0200000, INTOME:0000007</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
 <blockquote>A run of MEANtools that predicts links between metabolite features and genes from paired transcriptomics and metabolomics data.</blockquote>
 <pre class="mermaid">
@@ -217,8 +218,8 @@ graph BT
   classDef focus stroke-width:3px
 </pre>
 </section>
-<section data-name="metabolite annotation intome:0000003" data-source="IntOmE (new term)">
-<h2 id="INTOME_0000003">metabolite annotation <small>(INTOME:0000003)</small></h2>
+<section id="INTOME_0000003" data-name="metabolite annotation intome:0000003" data-label="metabolite annotation" data-curie="INTOME:0000003" data-source="IntOmE (new term)">
+<h2>metabolite annotation <small>(INTOME:0000003)</small></h2>
 <dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000003</code></dd><dt>Parent(s)</dt><dd>INTOME:0000001</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
 <blockquote>A claim that a metabolite feature corresponds to a given chemical structure, as proposed by an annotation tool.</blockquote>
 <pre class="mermaid">
@@ -238,8 +239,8 @@ graph BT
   classDef focus stroke-width:3px
 </pre>
 </section>
-<section data-name="metabolite feature intome:0000005" data-source="IntOmE (new term)">
-<h2 id="INTOME_0000005">metabolite feature <small>(INTOME:0000005)</small></h2>
+<section id="INTOME_0000005" data-name="metabolite feature intome:0000005" data-label="metabolite feature" data-curie="INTOME:0000005" data-source="IntOmE (new term)">
+<h2>metabolite feature <small>(INTOME:0000005)</small></h2>
 <dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000005</code></dd><dt>Parent(s)</dt><dd>IAO:0000109</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
 <blockquote>A measurement datum from untargeted mass spectrometry that records one detected ion signal by its m/z value and retention time in a dataset.</blockquote>
 <pre class="mermaid">
@@ -261,8 +262,8 @@ graph BT
   classDef focus stroke-width:3px
 </pre>
 </section>
-<section data-name="part of dataset intome:0000014" data-source="IntOmE (new term)">
-<h2 id="INTOME_0000014">part of dataset <small>(INTOME:0000014)</small></h2>
+<section id="INTOME_0000014" data-name="part of dataset intome:0000014" data-label="part of dataset" data-curie="INTOME:0000014" data-source="IntOmE (new term)">
+<h2>part of dataset <small>(INTOME:0000014)</small></h2>
 <dl><dt>Kind</dt><dd>relation</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000014</code></dd><dt>Parent(s)</dt><dd>BFO:0000050</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
 <blockquote>Relates a data item, such as a metabolite feature, to the dataset it is part of.</blockquote>
 <pre class="mermaid">
@@ -278,8 +279,8 @@ graph BT
   classDef focus stroke-width:3px
 </pre>
 </section>
-<section data-name="pathway membership claim intome:0000004" data-source="IntOmE (new term)">
-<h2 id="INTOME_0000004">pathway membership claim <small>(INTOME:0000004)</small></h2>
+<section id="INTOME_0000004" data-name="pathway membership claim intome:0000004" data-label="pathway membership claim" data-curie="INTOME:0000004" data-source="IntOmE (new term)">
+<h2>pathway membership claim <small>(INTOME:0000004)</small></h2>
 <dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000004</code></dd><dt>Parent(s)</dt><dd>INTOME:0000001</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
 <blockquote>A claim by a curator that a gene, enzyme or metabolite takes part in a given pathway.</blockquote>
 <pre class="mermaid">
@@ -299,8 +300,8 @@ graph BT
   classDef focus stroke-width:3px
 </pre>
 </section>
-<section data-name="plantcyc curation intome:0000012" data-source="IntOmE (new term)">
-<h2 id="INTOME_0000012">PlantCyc curation <small>(INTOME:0000012)</small></h2>
+<section id="INTOME_0000012" data-name="plantcyc curation intome:0000012" data-label="PlantCyc curation" data-curie="INTOME:0000012" data-source="IntOmE (new term)">
+<h2>PlantCyc curation <small>(INTOME:0000012)</small></h2>
 <dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000012</code></dd><dt>Parent(s)</dt><dd>INTOME:0000007</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
 <blockquote>A run in which PlantCyc curators assert pathway membership from the literature.</blockquote>
 <pre class="mermaid">
@@ -323,8 +324,8 @@ graph BT
   classDef focus stroke-width:3px
 </pre>
 </section>
-<section data-name="plantismash run intome:0000008" data-source="IntOmE (new term)">
-<h2 id="INTOME_0000008">plantiSMASH run <small>(INTOME:0000008)</small></h2>
+<section id="INTOME_0000008" data-name="plantismash run intome:0000008" data-label="plantiSMASH run" data-curie="INTOME:0000008" data-source="IntOmE (new term)">
+<h2>plantiSMASH run <small>(INTOME:0000008)</small></h2>
 <dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000008</code></dd><dt>Parent(s)</dt><dd>OBI:0200000, INTOME:0000007</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
 <blockquote>A run of plantiSMASH that detects biosynthetic gene clusters in a plant genome.</blockquote>
 <pre class="mermaid">
@@ -353,8 +354,8 @@ graph BT
   classDef focus stroke-width:3px
 </pre>
 </section>
-<section data-name="run intome:0000007" data-source="IntOmE (new term)">
-<h2 id="INTOME_0000007">run <small>(INTOME:0000007)</small></h2>
+<section id="INTOME_0000007" data-name="run intome:0000007" data-label="run" data-curie="INTOME:0000007" data-source="IntOmE (new term)">
+<h2>run <small>(INTOME:0000007)</small></h2>
 <dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000007</code></dd><dt>Parent(s)</dt><dd>COB:0000035</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
 <blockquote>A planned process in which a tool, a pipeline or a curator produces claims or evidence; a run records the software, its version and the input data it used.</blockquote>
 <pre class="mermaid">
@@ -375,8 +376,155 @@ graph BT
   classDef focus stroke-width:3px
 </pre>
 </section>
-<section data-name="completely executed planned process cob:0000035" data-source="COB">
-<h2 id="COB_0000035">completely executed planned process <small>(COB:0000035)</small></h2>
+<section id="ECO_0000304" data-name="author statement supported by traceable reference used in manual assertion eco:0000304" data-label="author statement supported by traceable reference used in manual assertion" data-curie="ECO:0000304" data-source="ECO">
+<h2>author statement supported by traceable reference used in manual assertion <small>(ECO:0000304)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>ECO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/ECO_0000304</code></dd><dt>Parent(s)</dt><dd>ECO:0000033, ECO:0000302</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["author statement supported by traceable reference used in manual assertion<br/>ECO:0000304"]
+  n1["author statement<br/>ECO:0000204"]
+  n2["author statement supported by traceable reference<br/>ECO:0000033"]
+  n3["author statement used in manual assertion<br/>ECO:0000302"]
+  n4["documented statement evidence<br/>ECO:0006151"]
+  n5["documented statement evidence used in manual assertion<br/>ECO:0006155"]
+  n6["evidence<br/>ECO:0000000"]
+  n7["evidence used in manual assertion<br/>ECO:0000352"]
+  n0 --> n2
+  n0 --> n3
+  n1 --> n4
+  n2 --> n1
+  n3 --> n1
+  n3 --> n5
+  n4 --> n6
+  n5 --> n4
+  n5 --> n7
+  n7 --> n6
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="ECO_0007653" data-name="automatically integrated combinatorial computational evidence used in automatic assertion eco:0007653" data-label="automatically integrated combinatorial computational evidence used in automatic assertion" data-curie="ECO:0007653" data-source="ECO">
+<h2>automatically integrated combinatorial computational evidence used in automatic assertion <small>(ECO:0007653)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>ECO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/ECO_0007653</code></dd><dt>Parent(s)</dt><dd>ECO:0007651, ECO:0000053, ECO:0007679</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["automatically integrated combinatorial computational evidence used in automatic assertion<br/>ECO:0007653"]
+  n1["automatically integrated combinatorial computational evidence<br/>ECO:0007651"]
+  n2["automatically integrated combinatorial evidence<br/>ECO:0007673"]
+  n3["automatically integrated combinatorial evidence used in automatic assertion<br/>ECO:0000053"]
+  n4["combinatorial computational evidence<br/>ECO:0007677"]
+  n5["combinatorial computational evidence used in automatic assertion<br/>ECO:0007679"]
+  n6["combinatorial evidence<br/>ECO:0000212"]
+  n7["combinatorial evidence used in automatic assertion<br/>ECO:0000213"]
+  n8["evidence<br/>ECO:0000000"]
+  n9["evidence used in automatic assertion<br/>ECO:0000501"]
+  n0 --> n1
+  n0 --> n3
+  n0 --> n5
+  n1 --> n2
+  n1 --> n4
+  n2 --> n6
+  n3 --> n2
+  n3 --> n7
+  n4 --> n6
+  n5 --> n4
+  n5 --> n7
+  n6 --> n8
+  n7 --> n6
+  n7 --> n9
+  n9 --> n8
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="OBI_0200036" data-name="benjamini and hochberg false discovery rate correction method obi:0200036" data-label="Benjamini and Hochberg false discovery rate correction method" data-curie="OBI:0200036" data-source="OBI">
+<h2>Benjamini and Hochberg false discovery rate correction method <small>(OBI:0200036)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>OBI</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/OBI_0200036</code></dd><dt>Parent(s)</dt><dd>OBI:0200163</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>A data transformation process in which the Benjamini and Hochberg method sequential p-value procedure  is applied with the aim of correcting false discovery rate</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["Benjamini and Hochberg false discovery rate correction method<br/>OBI:0200036"]
+  n1["completely executed planned process<br/>COB:0000035"]
+  n2["data transformation<br/>OBI:0200000"]
+  n3["entity<br/>BFO:0000001"]
+  n4["error correction data transformation<br/>OBI:0000668"]
+  n5["false discovery rate correction method<br/>OBI:0200163"]
+  n6["multiple testing correction method<br/>OBI:0200089"]
+  n7["occurrent<br/>BFO:0000003"]
+  n8["planned process<br/>COB:0000082"]
+  n9["planned process<br/>OBI:0000011"]
+  n10["process<br/>BFO:0000015"]
+  n0 --> n5
+  n1 --> n8
+  n1 --> n10
+  n2 --> n1
+  n2 --> n9
+  n4 --> n2
+  n5 --> n6
+  n6 --> n4
+  n7 --> n3
+  n8 --> n10
+  n9 --> n10
+  n10 --> n7
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="SO_0002357" data-name="biosynthetic_gene_cluster so:0002357" data-label="biosynthetic_gene_cluster" data-curie="SO:0002357" data-source="SO">
+<h2>biosynthetic_gene_cluster <small>(SO:0002357)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>SO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/SO_0002357</code></dd><dt>Parent(s)</dt><dd>SO:0001411</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["biosynthetic_gene_cluster<br/>SO:0002357"]
+  n1["biological_region<br/>SO:0001411"]
+  n2["continuant<br/>BFO:0000002"]
+  n3["entity<br/>BFO:0000001"]
+  n4["generically dependent continuant<br/>BFO:0000031"]
+  n5["independent continuant<br/>BFO:0000004"]
+  n6["material entity<br/>BFO:0000040"]
+  n7["region<br/>SO:0000001"]
+  n8["sequence_feature<br/>SO:0000110"]
+  n0 --> n1
+  n1 --> n7
+  n2 --> n3
+  n4 --> n2
+  n5 --> n2
+  n6 --> n5
+  n7 --> n4
+  n7 --> n6
+  n7 --> n8
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="ECO_0007679" data-name="combinatorial computational evidence used in automatic assertion eco:0007679" data-label="combinatorial computational evidence used in automatic assertion" data-curie="ECO:0007679" data-source="ECO">
+<h2>combinatorial computational evidence used in automatic assertion <small>(ECO:0007679)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>ECO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/ECO_0007679</code></dd><dt>Parent(s)</dt><dd>ECO:0007677, ECO:0000213</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["combinatorial computational evidence used in automatic assertion<br/>ECO:0007679"]
+  n1["combinatorial computational evidence<br/>ECO:0007677"]
+  n2["combinatorial evidence<br/>ECO:0000212"]
+  n3["combinatorial evidence used in automatic assertion<br/>ECO:0000213"]
+  n4["evidence<br/>ECO:0000000"]
+  n5["evidence used in automatic assertion<br/>ECO:0000501"]
+  n0 --> n1
+  n0 --> n3
+  n1 --> n2
+  n2 --> n4
+  n3 --> n2
+  n3 --> n5
+  n5 --> n4
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="COB_0000035" data-name="completely executed planned process cob:0000035" data-label="completely executed planned process" data-curie="COB:0000035" data-source="COB">
+<h2>completely executed planned process <small>(COB:0000035)</small></h2>
 <dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>COB</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/COB_0000035</code></dd><dt>Parent(s)</dt><dd>COB:0000082, BFO:0000015</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
 
 <pre class="mermaid">
@@ -395,8 +543,49 @@ graph BT
   classDef focus stroke-width:3px
 </pre>
 </section>
-<section data-name="data entity iao:0000027" data-source="IAO">
-<h2 id="IAO_0000027">data entity <small>(IAO:0000027)</small></h2>
+<section id="ECO_0007669" data-name="computational evidence used in automatic assertion eco:0007669" data-label="computational evidence used in automatic assertion" data-curie="ECO:0007669" data-source="ECO">
+<h2>computational evidence used in automatic assertion <small>(ECO:0007669)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>ECO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/ECO_0007669</code></dd><dt>Parent(s)</dt><dd>ECO:0007672, ECO:0000501</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["computational evidence used in automatic assertion<br/>ECO:0007669"]
+  n1["computational evidence<br/>ECO:0007672"]
+  n2["evidence<br/>ECO:0000000"]
+  n3["evidence used in automatic assertion<br/>ECO:0000501"]
+  n0 --> n1
+  n0 --> n3
+  n1 --> n2
+  n3 --> n2
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="ECO_0000305" data-name="curator inference used in manual assertion eco:0000305" data-label="curator inference used in manual assertion" data-curie="ECO:0000305" data-source="ECO">
+<h2>curator inference used in manual assertion <small>(ECO:0000305)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>ECO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/ECO_0000305</code></dd><dt>Parent(s)</dt><dd>ECO:0000205, ECO:0007751</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["curator inference used in manual assertion<br/>ECO:0000305"]
+  n1["curator inference<br/>ECO:0000205"]
+  n2["evidence<br/>ECO:0000000"]
+  n3["evidence used in manual assertion<br/>ECO:0000352"]
+  n4["inferential evidence<br/>ECO:0000361"]
+  n5["inferential evidence used in manual assertion<br/>ECO:0007751"]
+  n0 --> n1
+  n0 --> n5
+  n1 --> n4
+  n3 --> n2
+  n4 --> n2
+  n5 --> n3
+  n5 --> n4
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="IAO_0000027" data-name="data entity iao:0000027" data-label="data entity" data-curie="IAO:0000027" data-source="IAO">
+<h2>data entity <small>(IAO:0000027)</small></h2>
 <dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IAO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/IAO_0000027</code></dd><dt>Parent(s)</dt><dd>IAO:0000030</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
 <blockquote>An information content entity that is intended to be a truthful statement about something (modulo, e.g., measurement precision or other systematic errors) and is constructed/acquired by a method which reliably tends to produce (approximately) truthful statements.</blockquote>
 <pre class="mermaid">
@@ -414,8 +603,8 @@ graph BT
   classDef focus stroke-width:3px
 </pre>
 </section>
-<section data-name="data transformation obi:0200000" data-source="OBI">
-<h2 id="OBI_0200000">data transformation <small>(OBI:0200000)</small></h2>
+<section id="OBI_0200000" data-name="data transformation obi:0200000" data-label="data transformation" data-curie="OBI:0200000" data-source="OBI">
+<h2>data transformation <small>(OBI:0200000)</small></h2>
 <dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>OBI</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/OBI_0200000</code></dd><dt>Parent(s)</dt><dd>COB:0000035, OBI:0000011</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
 <blockquote>A completely executed planned process that produces output data from input data.</blockquote>
 <pre class="mermaid">
@@ -439,8 +628,155 @@ graph BT
   classDef focus stroke-width:3px
 </pre>
 </section>
-<section data-name="has evidence ro:0002558" data-source="RO">
-<h2 id="RO_0002558">has evidence <small>(RO:0002558)</small></h2>
+<section id="MS_1003221" data-name="data-dependent acquisition ms:1003221" data-label="data-dependent acquisition" data-curie="MS:1003221" data-source="MS">
+<h2>data-dependent acquisition <small>(MS:1003221)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>MS</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/MS_1003221</code></dd><dt>Parent(s)</dt><dd>MS:1003213, MS:1003214</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["data-dependent acquisition<br/>MS:1003221"]
+  n1["acquisition parameter<br/>MS:1001954"]
+  n2["data file content<br/>MS:1000524"]
+  n3["mass spectrometry acquisition method<br/>MS:1003213"]
+  n4["mass spectrometry acquisition method aspect<br/>MS:1003214"]
+  n5["spectrum generation information<br/>MS:1001458"]
+  n0 --> n3
+  n0 --> n4
+  n3 --> n1
+  n3 --> n2
+  n4 --> n5
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="ECO_0000314" data-name="direct assay evidence used in manual assertion eco:0000314" data-label="direct assay evidence used in manual assertion" data-curie="ECO:0000314" data-source="ECO">
+<h2>direct assay evidence used in manual assertion <small>(ECO:0000314)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>ECO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/ECO_0000314</code></dd><dt>Parent(s)</dt><dd>ECO:0000002, ECO:0000269</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["direct assay evidence used in manual assertion<br/>ECO:0000314"]
+  n1["continuant<br/>BFO:0000002"]
+  n2["direct assay evidence<br/>ECO:0000002"]
+  n3["entity<br/>BFO:0000001"]
+  n4["evidence<br/>ECO:0000000"]
+  n5["evidence used in manual assertion<br/>ECO:0000352"]
+  n6["experimental evidence<br/>ECO:0000006"]
+  n7["experimental evidence used in manual assertion<br/>ECO:0000269"]
+  n8["generically dependent continuant<br/>BFO:0000031"]
+  n9["information content entity<br/>IAO:0000030"]
+  n0 --> n2
+  n0 --> n7
+  n1 --> n3
+  n2 --> n6
+  n2 --> n9
+  n5 --> n4
+  n6 --> n4
+  n7 --> n5
+  n7 --> n6
+  n8 --> n1
+  n9 --> n8
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="ECO_0000000" data-name="evidence eco:0000000" data-label="evidence" data-curie="ECO:0000000" data-source="ECO">
+<h2>evidence <small>(ECO:0000000)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>ECO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/ECO_0000000</code></dd><dt>Parent(s)</dt><dd>none asserted</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["evidence<br/>ECO:0000000"]
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="ECO_0000006" data-name="experimental evidence eco:0000006" data-label="experimental evidence" data-curie="ECO:0000006" data-source="ECO">
+<h2>experimental evidence <small>(ECO:0000006)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>ECO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/ECO_0000006</code></dd><dt>Parent(s)</dt><dd>ECO:0000000</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["experimental evidence<br/>ECO:0000006"]
+  n1["evidence<br/>ECO:0000000"]
+  n0 --> n1
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="ECO_0000270" data-name="expression pattern evidence used in manual assertion eco:0000270" data-label="expression pattern evidence used in manual assertion" data-curie="ECO:0000270" data-source="ECO">
+<h2>expression pattern evidence used in manual assertion <small>(ECO:0000270)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>ECO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/ECO_0000270</code></dd><dt>Parent(s)</dt><dd>ECO:0000269, ECO:0000008</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["expression pattern evidence used in manual assertion<br/>ECO:0000270"]
+  n1["evidence<br/>ECO:0000000"]
+  n2["evidence used in manual assertion<br/>ECO:0000352"]
+  n3["experimental evidence<br/>ECO:0000006"]
+  n4["experimental evidence used in manual assertion<br/>ECO:0000269"]
+  n5["expression pattern evidence<br/>ECO:0000008"]
+  n0 --> n4
+  n0 --> n5
+  n2 --> n1
+  n3 --> n1
+  n4 --> n2
+  n4 --> n3
+  n5 --> n3
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="STATO_0000172" data-name="fpkm-fragments per kilobase of transcript per million fragments mapped stato:0000172" data-label="FPKM-fragments per kilobase of transcript per million fragments mapped" data-curie="STATO:0000172" data-source="STATO">
+<h2>FPKM-fragments per kilobase of transcript per million fragments mapped <small>(STATO:0000172)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>STATO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/STATO_0000172</code></dd><dt>Parent(s)</dt><dd>STATO:0000047</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>FPKM, which is the expected fragments per kilobase of transcript per million fragments mapped is a metric used to report transcript expression event as generated by RNA-Seq using paired-end library. The calculated value results from 2 types of normalization, one to take into account the difference in reads counts associated with transcript length (at equal abundance, longer transcripts will have more reads than shorter transcripts) , (hence the &#x27;per kilobase of transcript&#x27;) and the other one to take into account different sequencing depth during distinct sequencing runs (hence the &#x27;per millions mapped fragment&#x27;. The metric is specifically produced by cufflink software.\n\nRecommended use:\n\n-FPKM measure may be used for gene count comparisons within a sample. \n\n-FPKM measure is NOT suited for between sample comparisons.\n-FPKM measure is NOT suited for Differential Expression analysis.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["FPKM-fragments per kilobase of transcript per million fragments mapped<br/>STATO:0000172"]
+  n1["continuant<br/>BFO:0000002"]
+  n2["count<br/>STATO:0000047"]
+  n3["data entity<br/>IAO:0000027"]
+  n4["entity<br/>BFO:0000001"]
+  n5["generically dependent continuant<br/>BFO:0000031"]
+  n6["information content entity<br/>IAO:0000030"]
+  n7["statistic<br/>STATO:0000039"]
+  n0 --> n2
+  n1 --> n4
+  n2 --> n7
+  n3 --> n6
+  n5 --> n1
+  n6 --> n5
+  n7 --> n3
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="ECO_0007327" data-name="genomic context evidence used in automatic assertion eco:0007327" data-label="genomic context evidence used in automatic assertion" data-curie="ECO:0007327" data-source="ECO">
+<h2>genomic context evidence used in automatic assertion <small>(ECO:0007327)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>ECO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/ECO_0007327</code></dd><dt>Parent(s)</dt><dd>ECO:0000177, ECO:0000251</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["genomic context evidence used in automatic assertion<br/>ECO:0007327"]
+  n1["evidence<br/>ECO:0000000"]
+  n2["evidence used in automatic assertion<br/>ECO:0000501"]
+  n3["genomic context evidence<br/>ECO:0000177"]
+  n4["similarity evidence<br/>ECO:0000041"]
+  n5["similarity evidence used in automatic assertion<br/>ECO:0000251"]
+  n0 --> n3
+  n0 --> n5
+  n2 --> n1
+  n3 --> n4
+  n4 --> n1
+  n5 --> n2
+  n5 --> n4
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="RO_0002558" data-name="has evidence ro:0002558" data-label="has evidence" data-curie="RO:0002558" data-source="RO">
+<h2>has evidence <small>(RO:0002558)</small></h2>
 <dl><dt>Kind</dt><dd>relation</dd><dt>Source</dt><dd>RO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/RO_0002558</code></dd><dt>Parent(s)</dt><dd>RO:0002616</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
 <blockquote>inverse of is evidence for</blockquote>
 <pre class="mermaid">
@@ -452,8 +788,23 @@ graph BT
   classDef focus stroke-width:3px
 </pre>
 </section>
-<section data-name="has specified input obi:0000293" data-source="OBI">
-<h2 id="OBI_0000293">has specified input <small>(OBI:0000293)</small></h2>
+<section id="BFO_0000051" data-name="has part bfo:0000051" data-label="has part" data-curie="BFO:0000051" data-source="BFO">
+<h2>has part <small>(BFO:0000051)</small></h2>
+<dl><dt>Kind</dt><dd>relation</dd><dt>Source</dt><dd>BFO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/BFO_0000051</code></dd><dt>Parent(s)</dt><dd>RO:0002131</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>a core relation that holds between a whole and its part</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["has part<br/>BFO:0000051"]
+  n1["mereotopologically related to<br/>RO:0002323"]
+  n2["overlaps<br/>RO:0002131"]
+  n0 --> n2
+  n2 --> n1
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="OBI_0000293" data-name="has specified input obi:0000293" data-label="has specified input" data-curie="OBI:0000293" data-source="OBI">
+<h2>has specified input <small>(OBI:0000293)</small></h2>
 <dl><dt>Kind</dt><dd>relation</dd><dt>Source</dt><dd>OBI</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/OBI_0000293</code></dd><dt>Parent(s)</dt><dd>RO:0000057</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
 <blockquote>A relation between a planned process and a continuant participating in that process that is not created during  the process. The presence of the continuant during the process is explicitly specified in the plan specification which the process realizes the concretization of.</blockquote>
 <pre class="mermaid">
@@ -465,8 +816,25 @@ graph BT
   classDef focus stroke-width:3px
 </pre>
 </section>
-<section data-name="information content entity iao:0000030" data-source="IAO">
-<h2 id="IAO_0000030">information content entity <small>(IAO:0000030)</small></h2>
+<section id="MS_1002481" data-name="higher energy beam-type collision-induced dissociation ms:1002481" data-label="higher energy beam-type collision-induced dissociation" data-curie="MS:1002481" data-source="MS">
+<h2>higher energy beam-type collision-induced dissociation <small>(MS:1002481)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>MS</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/MS_1002481</code></dd><dt>Parent(s)</dt><dd>MS:1000422</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["higher energy beam-type collision-induced dissociation<br/>MS:1002481"]
+  n1["beam-type collision-induced dissociation<br/>MS:1000422"]
+  n2["collision-induced dissociation<br/>MS:1000133"]
+  n3["dissociation method<br/>MS:1000044"]
+  n0 --> n1
+  n1 --> n2
+  n2 --> n3
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="IAO_0000030" data-name="information content entity iao:0000030" data-label="information content entity" data-curie="IAO:0000030" data-source="IAO">
+<h2>information content entity <small>(IAO:0000030)</small></h2>
 <dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IAO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/IAO_0000030</code></dd><dt>Parent(s)</dt><dd>BFO:0000031</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
 <blockquote>A generically dependent continuant that is about some thing.</blockquote>
 <pre class="mermaid">
@@ -482,8 +850,19 @@ graph BT
   classDef focus stroke-width:3px
 </pre>
 </section>
-<section data-name="is about iao:0000136" data-source="IAO">
-<h2 id="IAO_0000136">is about <small>(IAO:0000136)</small></h2>
+<section id="MS_1000031" data-name="instrument model ms:1000031" data-label="instrument model" data-curie="MS:1000031" data-source="MS">
+<h2>instrument model <small>(MS:1000031)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>MS</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/MS_1000031</code></dd><dt>Parent(s)</dt><dd>none asserted</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["instrument model<br/>MS:1000031"]
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="IAO_0000136" data-name="is about iao:0000136" data-label="is about" data-curie="IAO:0000136" data-source="IAO">
+<h2>is about <small>(IAO:0000136)</small></h2>
 <dl><dt>Kind</dt><dd>relation</dd><dt>Source</dt><dd>IAO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/IAO_0000136</code></dd><dt>Parent(s)</dt><dd>none asserted</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
 <blockquote>A (currently) primitive relation that relates an information artifact to an entity.</blockquote>
 <pre class="mermaid">
@@ -493,8 +872,81 @@ graph BT
   classDef focus stroke-width:3px
 </pre>
 </section>
-<section data-name="measurement datum iao:0000109" data-source="IAO">
-<h2 id="IAO_0000109">measurement datum <small>(IAO:0000109)</small></h2>
+<section id="ECO_0001580" data-name="liquid chromatography coupled with tandem mass spectrometry evidence eco:0001580" data-label="liquid chromatography coupled with tandem mass spectrometry evidence" data-curie="ECO:0001580" data-source="ECO">
+<h2>liquid chromatography coupled with tandem mass spectrometry evidence <small>(ECO:0001580)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>ECO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/ECO_0001580</code></dd><dt>Parent(s)</dt><dd>ECO:0001096</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>A type of mass spectrometry evidence where liquid chromatography is used to separate particles in solution, followed by fragmentation and measurement of the mass-to-charge ratio of the resulting particles to identify the amount and type of material entities present in a sample.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["liquid chromatography coupled with tandem mass spectrometry evidence<br/>ECO:0001580"]
+  n1["continuant<br/>BFO:0000002"]
+  n2["entity<br/>BFO:0000001"]
+  n3["evidence<br/>ECO:0000000"]
+  n4["experimental evidence<br/>ECO:0000006"]
+  n5["mass spectrometry evidence<br/>ECO:0001096"]
+  n6["spectrometry evidence<br/>ECO:0005504"]
+  n0 --> n5
+  n1 --> n2
+  n4 --> n3
+  n5 --> n1
+  n5 --> n6
+  n6 --> n4
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="MS_1000011" data-name="mass resolution ms:1000011" data-label="mass resolution" data-curie="MS:1000011" data-source="MS">
+<h2>mass resolution <small>(MS:1000011)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>MS</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/MS_1000011</code></dd><dt>Parent(s)</dt><dd>MS:1000503</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["mass resolution<br/>MS:1000011"]
+  n1["object attribute<br/>MS:1000547"]
+  n2["scan attribute<br/>MS:1000503"]
+  n0 --> n2
+  n2 --> n1
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="ECO_0000256" data-name="match to sequence model evidence used in automatic assertion eco:0000256" data-label="match to sequence model evidence used in automatic assertion" data-curie="ECO:0000256" data-source="ECO">
+<h2>match to sequence model evidence used in automatic assertion <small>(ECO:0000256)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>ECO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/ECO_0000256</code></dd><dt>Parent(s)</dt><dd>ECO:0000202, ECO:0000249</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["match to sequence model evidence used in automatic assertion<br/>ECO:0000256"]
+  n1["computational evidence<br/>ECO:0007672"]
+  n2["computational evidence used in automatic assertion<br/>ECO:0007669"]
+  n3["evidence<br/>ECO:0000000"]
+  n4["evidence used in automatic assertion<br/>ECO:0000501"]
+  n5["match to sequence model evidence<br/>ECO:0000202"]
+  n6["sequence similarity evidence<br/>ECO:0000044"]
+  n7["sequence similarity evidence used in automatic assertion<br/>ECO:0000249"]
+  n8["similarity evidence<br/>ECO:0000041"]
+  n9["similarity evidence used in automatic assertion<br/>ECO:0000251"]
+  n0 --> n5
+  n0 --> n7
+  n1 --> n3
+  n2 --> n1
+  n2 --> n4
+  n4 --> n3
+  n5 --> n6
+  n6 --> n1
+  n6 --> n8
+  n7 --> n2
+  n7 --> n6
+  n7 --> n9
+  n8 --> n3
+  n9 --> n4
+  n9 --> n8
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="IAO_0000109" data-name="measurement datum iao:0000109" data-label="measurement datum" data-curie="IAO:0000109" data-source="IAO">
+<h2>measurement datum <small>(IAO:0000109)</small></h2>
 <dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IAO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/IAO_0000109</code></dd><dt>Parent(s)</dt><dd>IAO:0000027</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
 <blockquote>A measurement datum is an information content entity that is a recording of the output of a measurement such as produced by a device.</blockquote>
 <pre class="mermaid">
@@ -514,8 +966,120 @@ graph BT
   classDef focus stroke-width:3px
 </pre>
 </section>
-<section data-name="part of bfo:0000050" data-source="BFO">
-<h2 id="BFO_0000050">part of <small>(BFO:0000050)</small></h2>
+<section id="MS_1002342" data-name="mzmine ms:1002342" data-label="mzmine" data-curie="MS:1002342" data-source="MS">
+<h2>mzmine <small>(MS:1002342)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>MS</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/MS_1002342</code></dd><dt>Parent(s)</dt><dd>MS:1001456, MS:1001457</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["mzmine<br/>MS:1002342"]
+  n1["analysis software<br/>MS:1001456"]
+  n2["data processing software<br/>MS:1001457"]
+  n3["software<br/>MS:1000531"]
+  n0 --> n1
+  n0 --> n2
+  n1 --> n3
+  n2 --> n3
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="MS_1000076" data-name="negative polarity acquisition ms:1000076" data-label="negative polarity acquisition" data-curie="MS:1000076" data-source="MS">
+<h2>negative polarity acquisition <small>(MS:1000076)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>MS</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/MS_1000076</code></dd><dt>Parent(s)</dt><dd>MS:1003776</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["negative polarity acquisition<br/>MS:1000076"]
+  n1["acquisition polarity<br/>MS:1003776"]
+  n2["data file content<br/>MS:1000524"]
+  n0 --> n1
+  n1 --> n2
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="MS_1000129" data-name="negative scan ms:1000129" data-label="negative scan" data-curie="MS:1000129" data-source="MS">
+<h2>negative scan <small>(MS:1000129)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>MS</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/MS_1000129</code></dd><dt>Parent(s)</dt><dd>MS:1000808, MS:1000465</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["negative scan<br/>MS:1000129"]
+  n1["chromatogram attribute<br/>MS:1000808"]
+  n2["object attribute<br/>MS:1000547"]
+  n3["scan polarity<br/>MS:1000465"]
+  n0 --> n1
+  n0 --> n3
+  n1 --> n2
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="MS_1000138" data-name="normalized collision energy ms:1000138" data-label="normalized collision energy" data-curie="MS:1000138" data-source="MS">
+<h2>normalized collision energy <small>(MS:1000138)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>MS</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/MS_1000138</code></dd><dt>Parent(s)</dt><dd>MS:1000510</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["normalized collision energy<br/>MS:1000138"]
+  n1["precursor activation attribute<br/>MS:1000510"]
+  n0 --> n1
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="MS_1003095" data-name="orbitrap exploris 120 ms:1003095" data-label="Orbitrap Exploris 120" data-curie="MS:1003095" data-source="MS">
+<h2>Orbitrap Exploris 120 <small>(MS:1003095)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>MS</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/MS_1003095</code></dd><dt>Parent(s)</dt><dd>MS:1003769, MS:1000494</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["Orbitrap Exploris 120<br/>MS:1003095"]
+  n1["instrument class<br/>MS:1003761"]
+  n2["instrument model<br/>MS:1000031"]
+  n3["quadrupole orbitrap instrument<br/>MS:1003769"]
+  n4["Thermo Fisher Scientific instrument model<br/>MS:1000483"]
+  n5["Thermo Scientific instrument model<br/>MS:1000494"]
+  n0 --> n3
+  n0 --> n5
+  n3 --> n1
+  n4 --> n2
+  n5 --> n4
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="OBI_0000175" data-name="p-value obi:0000175" data-label="p-value" data-curie="OBI:0000175" data-source="OBI">
+<h2>p-value <small>(OBI:0000175)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>OBI</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/OBI_0000175</code></dd><dt>Parent(s)</dt><dd>OBI:0000071</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>A quantitative confidence value that represents the probability of obtaining a result at least as extreme as that actually obtained, assuming that the actual value was the result of chance alone.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["p-value<br/>OBI:0000175"]
+  n1["continuant<br/>BFO:0000002"]
+  n2["data entity<br/>IAO:0000027"]
+  n3["entity<br/>BFO:0000001"]
+  n4["generically dependent continuant<br/>BFO:0000031"]
+  n5["information content entity<br/>IAO:0000030"]
+  n6["measure of hypothesis testing<br/>STATO:0000609"]
+  n7["quantitative confidence value<br/>OBI:0000071"]
+  n8["statistic<br/>STATO:0000039"]
+  n0 --> n7
+  n1 --> n3
+  n2 --> n5
+  n4 --> n1
+  n5 --> n4
+  n6 --> n8
+  n7 --> n2
+  n7 --> n6
+  n8 --> n2
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="BFO_0000050" data-name="part of bfo:0000050" data-label="part of" data-curie="BFO:0000050" data-source="BFO">
+<h2>part of <small>(BFO:0000050)</small></h2>
 <dl><dt>Kind</dt><dd>relation</dd><dt>Source</dt><dd>BFO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/BFO_0000050</code></dd><dt>Parent(s)</dt><dd>RO:0002131</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
 <blockquote>a core relation that holds between a part and its whole</blockquote>
 <pre class="mermaid">
@@ -529,18 +1093,409 @@ graph BT
   classDef focus stroke-width:3px
 </pre>
 </section>
+<section id="STATO_0000280" data-name="pearson&#x27;s correlation coefficient stato:0000280" data-label="Pearson&#x27;s correlation coefficient" data-curie="STATO:0000280" data-source="STATO">
+<h2>Pearson&#x27;s correlation coefficient <small>(STATO:0000280)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>STATO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/STATO_0000280</code></dd><dt>Parent(s)</dt><dd>STATO:0000142</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>The Pearson&#x27;s correlation coefficient is a correlation coefficient which evaluates two continuous variables for association strength in a data sample. It assumes that both variables are normally distributed and linearity exists. \nThe coefficient is calculated by dividing their covariance with the product of their individual standard deviations. It is a normalized measurement of how the two are linearly related.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["Pearson's correlation coefficient<br/>STATO:0000280"]
+  n1["continuant<br/>BFO:0000002"]
+  n2["correlation coefficient<br/>STATO:0000142"]
+  n3["data entity<br/>IAO:0000027"]
+  n4["effect size estimate<br/>STATO:0000085"]
+  n5["entity<br/>BFO:0000001"]
+  n6["estimate<br/>STATO:0000471"]
+  n7["generically dependent continuant<br/>BFO:0000031"]
+  n8["information content entity<br/>IAO:0000030"]
+  n9["measure of association<br/>STATO:0000610"]
+  n10["measure of correlation<br/>STATO:0000611"]
+  n11["statistic<br/>STATO:0000039"]
+  n0 --> n2
+  n1 --> n5
+  n2 --> n4
+  n2 --> n10
+  n3 --> n8
+  n4 --> n6
+  n6 --> n11
+  n7 --> n1
+  n8 --> n7
+  n9 --> n11
+  n10 --> n9
+  n11 --> n3
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="PO_0009011" data-name="plant structure po:0009011" data-label="plant structure" data-curie="PO:0009011" data-source="PO">
+<h2>plant structure <small>(PO:0009011)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>PO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/PO_0009011</code></dd><dt>Parent(s)</dt><dd>PO:0025131</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["plant structure<br/>PO:0009011"]
+  n1["continuant<br/>BFO:0000002"]
+  n2["entity<br/>BFO:0000001"]
+  n3["independent continuant<br/>BFO:0000004"]
+  n4["material entity<br/>BFO:0000040"]
+  n5["plant anatomical entity<br/>PO:0025131"]
+  n0 --> n5
+  n1 --> n2
+  n3 --> n1
+  n4 --> n3
+  n5 --> n4
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="MS_1000077" data-name="positive polarity acquisition ms:1000077" data-label="positive polarity acquisition" data-curie="MS:1000077" data-source="MS">
+<h2>positive polarity acquisition <small>(MS:1000077)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>MS</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/MS_1000077</code></dd><dt>Parent(s)</dt><dd>MS:1003776</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["positive polarity acquisition<br/>MS:1000077"]
+  n1["acquisition polarity<br/>MS:1003776"]
+  n2["data file content<br/>MS:1000524"]
+  n0 --> n1
+  n1 --> n2
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="MS_1000130" data-name="positive scan ms:1000130" data-label="positive scan" data-curie="MS:1000130" data-source="MS">
+<h2>positive scan <small>(MS:1000130)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>MS</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/MS_1000130</code></dd><dt>Parent(s)</dt><dd>MS:1000808, MS:1000465</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["positive scan<br/>MS:1000130"]
+  n1["chromatogram attribute<br/>MS:1000808"]
+  n2["object attribute<br/>MS:1000547"]
+  n3["scan polarity<br/>MS:1000465"]
+  n0 --> n1
+  n0 --> n3
+  n1 --> n2
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="OBI_0001177" data-name="rna sequencing assay obi:0001177" data-label="RNA sequencing assay" data-curie="OBI:0001177" data-source="OBI">
+<h2>RNA sequencing assay <small>(OBI:0001177)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>OBI</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/OBI_0001177</code></dd><dt>Parent(s)</dt><dd>OBI:0600047</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>An assay that determines the sequence of an RNA molecule.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["RNA sequencing assay<br/>OBI:0001177"]
+  n1["assay<br/>OBI:0000070"]
+  n2["completely executed planned process<br/>COB:0000035"]
+  n3["entity<br/>BFO:0000001"]
+  n4["occurrent<br/>BFO:0000003"]
+  n5["planned process<br/>COB:0000082"]
+  n6["planned process<br/>OBI:0000011"]
+  n7["process<br/>BFO:0000015"]
+  n8["sequencing assay<br/>OBI:0600047"]
+  n0 --> n8
+  n1 --> n2
+  n1 --> n6
+  n2 --> n5
+  n2 --> n7
+  n4 --> n3
+  n5 --> n7
+  n6 --> n7
+  n7 --> n4
+  n8 --> n1
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="ECO_0006069" data-name="rna-sequencing evidence used in automatic assertion eco:0006069" data-label="RNA-sequencing evidence used in automatic assertion" data-curie="ECO:0006069" data-source="ECO">
+<h2>RNA-sequencing evidence used in automatic assertion <small>(ECO:0006069)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>ECO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/ECO_0006069</code></dd><dt>Parent(s)</dt><dd>ECO:0000295, ECO:0007303</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["RNA-sequencing evidence used in automatic assertion<br/>ECO:0006069"]
+  n1["evidence<br/>ECO:0000000"]
+  n2["evidence used in automatic assertion<br/>ECO:0000501"]
+  n3["experimental evidence<br/>ECO:0000006"]
+  n4["experimental evidence used in automatic assertion<br/>ECO:0007297"]
+  n5["expression pattern evidence<br/>ECO:0000008"]
+  n6["expression pattern evidence used in automatic assertion<br/>ECO:0007298"]
+  n7["RNA-sequencing evidence<br/>ECO:0000295"]
+  n8["transcript expression evidence<br/>ECO:0000009"]
+  n9["transcript expression evidence used in automatic assertion<br/>ECO:0007303"]
+  n0 --> n7
+  n0 --> n9
+  n2 --> n1
+  n3 --> n1
+  n4 --> n2
+  n4 --> n3
+  n5 --> n3
+  n6 --> n4
+  n6 --> n5
+  n7 --> n8
+  n8 --> n5
+  n9 --> n6
+  n9 --> n8
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="STATO_0000206" data-name="rpkm-reads per kilobase of transcript per million fragments mapped stato:0000206" data-label="RPKM-reads per kilobase of transcript per million fragments mapped" data-curie="STATO:0000206" data-source="STATO">
+<h2>RPKM-reads per kilobase of transcript per million fragments mapped <small>(STATO:0000206)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>STATO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/STATO_0000206</code></dd><dt>Parent(s)</dt><dd>STATO:0000047</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>RPKM is a kind of count which numbers the sequence reads found per kilobase of transcript reported to million of sequence reads. RPKM is a metric generated by ERANGE software tool as reported by Mortazi et al, in 2008.\nThe metric has been enhanced and replaced by FPKM to better take into account splice variant. FKPM uses a statistical model to perform the computation.\n\nRecommended use:\n\n-RPKM measure may be used for gene count comparisons within a sample. \n\n-RPKM measure is NOT suited for between sample comparisons.\n-RPKM measure is NOT suited for Differential Expression analysis.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["RPKM-reads per kilobase of transcript per million fragments mapped<br/>STATO:0000206"]
+  n1["continuant<br/>BFO:0000002"]
+  n2["count<br/>STATO:0000047"]
+  n3["data entity<br/>IAO:0000027"]
+  n4["entity<br/>BFO:0000001"]
+  n5["generically dependent continuant<br/>BFO:0000031"]
+  n6["information content entity<br/>IAO:0000030"]
+  n7["statistic<br/>STATO:0000039"]
+  n0 --> n2
+  n1 --> n4
+  n2 --> n7
+  n3 --> n6
+  n5 --> n1
+  n6 --> n5
+  n7 --> n3
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="MS_1000465" data-name="scan polarity ms:1000465" data-label="scan polarity" data-curie="MS:1000465" data-source="MS">
+<h2>scan polarity <small>(MS:1000465)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>MS</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/MS_1000465</code></dd><dt>Parent(s)</dt><dd>none asserted</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["scan polarity<br/>MS:1000465"]
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="MS_1000501" data-name="scan window lower limit ms:1000501" data-label="scan window lower limit" data-curie="MS:1000501" data-source="MS">
+<h2>scan window lower limit <small>(MS:1000501)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>MS</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/MS_1000501</code></dd><dt>Parent(s)</dt><dd>MS:1000549</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["scan window lower limit<br/>MS:1000501"]
+  n1["object attribute<br/>MS:1000547"]
+  n2["selection window attribute<br/>MS:1000549"]
+  n0 --> n2
+  n2 --> n1
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="MS_1000500" data-name="scan window upper limit ms:1000500" data-label="scan window upper limit" data-curie="MS:1000500" data-source="MS">
+<h2>scan window upper limit <small>(MS:1000500)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>MS</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/MS_1000500</code></dd><dt>Parent(s)</dt><dd>MS:1000549</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["scan window upper limit<br/>MS:1000500"]
+  n1["object attribute<br/>MS:1000547"]
+  n2["selection window attribute<br/>MS:1000549"]
+  n0 --> n2
+  n2 --> n1
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="ECO_0000266" data-name="sequence orthology evidence used in manual assertion eco:0000266" data-label="sequence orthology evidence used in manual assertion" data-curie="ECO:0000266" data-source="ECO">
+<h2>sequence orthology evidence used in manual assertion <small>(ECO:0000266)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>ECO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/ECO_0000266</code></dd><dt>Parent(s)</dt><dd>ECO:0000201, ECO:0000250</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["sequence orthology evidence used in manual assertion<br/>ECO:0000266"]
+  n1["computational evidence<br/>ECO:0007672"]
+  n2["computational evidence used in manual assertion<br/>ECO:0007668"]
+  n3["evidence<br/>ECO:0000000"]
+  n4["evidence used in manual assertion<br/>ECO:0000352"]
+  n5["sequence orthology evidence<br/>ECO:0000201"]
+  n6["sequence similarity evidence<br/>ECO:0000044"]
+  n7["sequence similarity evidence used in manual assertion<br/>ECO:0000250"]
+  n8["similarity evidence<br/>ECO:0000041"]
+  n9["similarity evidence used in manual assertion<br/>ECO:0000252"]
+  n0 --> n5
+  n0 --> n7
+  n1 --> n3
+  n2 --> n1
+  n2 --> n4
+  n4 --> n3
+  n5 --> n6
+  n6 --> n1
+  n6 --> n8
+  n7 --> n2
+  n7 --> n6
+  n7 --> n9
+  n8 --> n3
+  n9 --> n4
+  n9 --> n8
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="STATO_0000064" data-name="sequence read count stato:0000064" data-label="sequence read count" data-curie="STATO:0000064" data-source="STATO">
+<h2>sequence read count <small>(STATO:0000064)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>STATO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/STATO_0000064</code></dd><dt>Parent(s)</dt><dd>STATO:0000047</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>sequence read count is a data item determining how many sequence reads have been generated by a DNA sequencing assay for a given stretch of DNA</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["sequence read count<br/>STATO:0000064"]
+  n1["continuant<br/>BFO:0000002"]
+  n2["count<br/>STATO:0000047"]
+  n3["data entity<br/>IAO:0000027"]
+  n4["entity<br/>BFO:0000001"]
+  n5["generically dependent continuant<br/>BFO:0000031"]
+  n6["information content entity<br/>IAO:0000030"]
+  n7["statistic<br/>STATO:0000039"]
+  n0 --> n2
+  n1 --> n4
+  n2 --> n7
+  n3 --> n6
+  n5 --> n1
+  n6 --> n5
+  n7 --> n3
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="ECO_0000249" data-name="sequence similarity evidence used in automatic assertion eco:0000249" data-label="sequence similarity evidence used in automatic assertion" data-curie="ECO:0000249" data-source="ECO">
+<h2>sequence similarity evidence used in automatic assertion <small>(ECO:0000249)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>ECO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/ECO_0000249</code></dd><dt>Parent(s)</dt><dd>ECO:0007669, ECO:0000044, ECO:0000251</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["sequence similarity evidence used in automatic assertion<br/>ECO:0000249"]
+  n1["computational evidence<br/>ECO:0007672"]
+  n2["computational evidence used in automatic assertion<br/>ECO:0007669"]
+  n3["evidence<br/>ECO:0000000"]
+  n4["evidence used in automatic assertion<br/>ECO:0000501"]
+  n5["sequence similarity evidence<br/>ECO:0000044"]
+  n6["similarity evidence<br/>ECO:0000041"]
+  n7["similarity evidence used in automatic assertion<br/>ECO:0000251"]
+  n0 --> n2
+  n0 --> n5
+  n0 --> n7
+  n1 --> n3
+  n2 --> n1
+  n2 --> n4
+  n4 --> n3
+  n5 --> n1
+  n5 --> n6
+  n6 --> n3
+  n7 --> n4
+  n7 --> n6
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="STATO_0000589" data-name="tpm-transcript per million stato:0000589" data-label="TPM-transcript per million" data-curie="STATO:0000589" data-source="STATO">
+<h2>TPM-transcript per million <small>(STATO:0000589)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>STATO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/STATO_0000589</code></dd><dt>Parent(s)</dt><dd>STATO:0000047</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>TPM, which stands for Transcript Per Million,  is a data item produced during a normilization procedure of RNA-Seq data (i.e. transcription profiling reads produced by nucleic acid sequencing) and corresponds to the count per length of transcript (kb) per million reads mapped.\n\n-TPM considers the gene length and sequencing depth for normalization\n-TPM proposed as an alternative to RPKM due to inaccuracy in RPKM measurement (Wagner et al., 2012)\n-TPM is suitable for sequencing protocols where reads sequencing depends on gene length\n\n-TPM is RPKM scaled by a constant to make sure the sum of all values is 1 million.\n\n-TPM (transcript per million) = 1,000,000*θi/(ℓi*c), where c is a constant value, sum_[j](θj/ℓj), sum_[i]TPM=1,000,000\n\n\nRecommended use:\n\n-TPM measure is suited for gene count comparisons within a sample or between samples of the same sample group. \n\n-TPM measure is NOT suited for Differential Expression analysis.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["TPM-transcript per million<br/>STATO:0000589"]
+  n1["continuant<br/>BFO:0000002"]
+  n2["count<br/>STATO:0000047"]
+  n3["data entity<br/>IAO:0000027"]
+  n4["entity<br/>BFO:0000001"]
+  n5["generically dependent continuant<br/>BFO:0000031"]
+  n6["information content entity<br/>IAO:0000030"]
+  n7["statistic<br/>STATO:0000039"]
+  n0 --> n2
+  n1 --> n4
+  n2 --> n7
+  n3 --> n6
+  n5 --> n1
+  n6 --> n5
+  n7 --> n3
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="STATO_0000584" data-name="wald statistic stato:0000584" data-label="Wald statistic" data-curie="STATO:0000584" data-source="STATO">
+<h2>Wald statistic <small>(STATO:0000584)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>STATO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/STATO_0000584</code></dd><dt>Parent(s)</dt><dd>STATO:0000039</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>the Wald statistic is a statistic is used during a Wald test, a test of significance of the regression coefficient; it is based on the asymptotic normality property of maximum likelihood estimates, and is computed as:\n\nW = b * 1/Var(b) * b\n\nIn this formula, b stands for the parameter estimates, and Var(b) stands for the asymptotic variance of the parameter estimates. The Wald statistic is tested against the Chi-square distribution in the Wald test.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["Wald statistic<br/>STATO:0000584"]
+  n1["continuant<br/>BFO:0000002"]
+  n2["data entity<br/>IAO:0000027"]
+  n3["entity<br/>BFO:0000001"]
+  n4["generically dependent continuant<br/>BFO:0000031"]
+  n5["information content entity<br/>IAO:0000030"]
+  n6["statistic<br/>STATO:0000039"]
+  n0 --> n6
+  n1 --> n3
+  n2 --> n5
+  n4 --> n1
+  n5 --> n4
+  n6 --> n2
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section id="STATO_0000104" data-name="z-score stato:0000104" data-label="z-score" data-curie="STATO:0000104" data-source="STATO">
+<h2>z-score <small>(STATO:0000104)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>STATO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/STATO_0000104</code></dd><dt>Parent(s)</dt><dd>STATO:0000609</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>A z-score (also known as z-value, standard score, or normal score) is a measure of the divergence of an individual experimental result from the most probable result, the mean. Z is expressed in terms of the number of standard deviations from the mean value.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["z-score<br/>STATO:0000104"]
+  n1["continuant<br/>BFO:0000002"]
+  n2["data entity<br/>IAO:0000027"]
+  n3["entity<br/>BFO:0000001"]
+  n4["generically dependent continuant<br/>BFO:0000031"]
+  n5["information content entity<br/>IAO:0000030"]
+  n6["measure of hypothesis testing<br/>STATO:0000609"]
+  n7["statistic<br/>STATO:0000039"]
+  n0 --> n6
+  n1 --> n3
+  n2 --> n5
+  n4 --> n1
+  n5 --> n4
+  n6 --> n7
+  n7 --> n2
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
 <script type="module">
 import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
 mermaid.initialize({startOnLoad:true,theme:"neutral"});
 const secs=[...document.querySelectorAll("section")],q=document.getElementById("q"),
- src=document.getElementById("src"),count=document.getElementById("count");
+ src=document.getElementById("src"),count=document.getElementById("count"),
+ jump=document.getElementById("jump");
 for(const s of [...new Set(secs.map(s=>s.dataset.source))].sort())
  src.add(new Option(s,s));
+// One entry per term, IntOmE's own first, so a reviewer can go straight to the
+// term they are checking instead of scrolling 67 diagrams.
+for(const s of secs)
+ jump.add(new Option(`${s.dataset.label} (${s.dataset.curie})`,s.id,false,false));
 function filter(){
  const t=q.value.toLowerCase();let n=0;
  for(const s of secs){
   const ok=(!t||s.dataset.name.includes(t))&&(!src.value||s.dataset.source===src.value);
   s.hidden=!ok;n+=ok;}
  count.textContent=` ${n} of ${secs.length} terms`;}
-q.oninput=src.onchange=filter;filter();
+q.oninput=src.onchange=filter;
+jump.onchange=()=>{
+ if(!jump.value)return;
+ // Clear the filters first: a hidden section cannot be scrolled to.
+ q.value="";src.value="";filter();
+ const el=document.getElementById(jump.value);
+ el.scrollIntoView({behavior:"smooth",block:"start"});
+ location.hash=jump.value;};
+filter();
 </script></body></html>

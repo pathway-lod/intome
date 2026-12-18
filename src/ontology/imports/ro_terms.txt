@@ -1,2 +1,3 @@
 http://purl.obolibrary.org/obo/BFO_0000050
+http://purl.obolibrary.org/obo/BFO_0000051
 http://purl.obolibrary.org/obo/RO_0002558

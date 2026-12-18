@@ -19,6 +19,7 @@ Import(<https://w3id.org/intome/intome/imports/obi_import.owl>)
 Import(<https://w3id.org/intome/intome/imports/po_import.owl>)
 Import(<https://w3id.org/intome/intome/imports/so_import.owl>)
 Import(<https://w3id.org/intome/intome/imports/ro_import.owl>)
+Import(<https://w3id.org/intome/intome/imports/ms_import.owl>)
 
 
 Annotation(dcterms:description "An integrative, BFO-rooted ontology for multi-omics evidence in plant specialized metabolism. Every local and reused term resolves to a single hierarchy rooted in BFO.")

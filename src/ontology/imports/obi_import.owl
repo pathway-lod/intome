@@ -12,24 +12,37 @@ Annotation(<http://purl.org/dc/elements/1.1/source> <http://purl.obolibrary.org/
 Annotation(owl:versionInfo "2026-12-18")
 
 Declaration(Class(<http://purl.obolibrary.org/obo/BFO_0000015>))
+Declaration(Class(<http://purl.obolibrary.org/obo/BFO_0000016>))
 Declaration(Class(<http://purl.obolibrary.org/obo/BFO_0000017>))
 Declaration(Class(<http://purl.obolibrary.org/obo/BFO_0000023>))
+Declaration(Class(<http://purl.obolibrary.org/obo/BFO_0000034>))
 Declaration(Class(<http://purl.obolibrary.org/obo/BFO_0000040>))
 Declaration(Class(<http://purl.obolibrary.org/obo/BFO_0000141>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_16670>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_16991>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_24636>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33252>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33696>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33697>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33839>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_36342>))
 Declaration(Class(<http://purl.obolibrary.org/obo/CL_0000000>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CL_0000010>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CL_0000578>))
 Declaration(Class(<http://purl.obolibrary.org/obo/COB_0000011>))
 Declaration(Class(<http://purl.obolibrary.org/obo/COB_0000013>))
 Declaration(Class(<http://purl.obolibrary.org/obo/COB_0000021>))
 Declaration(Class(<http://purl.obolibrary.org/obo/COB_0000022>))
+Declaration(Class(<http://purl.obolibrary.org/obo/COB_0000026>))
 Declaration(Class(<http://purl.obolibrary.org/obo/COB_0000035>))
 Declaration(Class(<http://purl.obolibrary.org/obo/COB_0000080>))
 Declaration(Class(<http://purl.obolibrary.org/obo/COB_0000082>))
+Declaration(Class(<http://purl.obolibrary.org/obo/COB_0000110>))
 Declaration(Class(<http://purl.obolibrary.org/obo/COB_0000502>))
+Declaration(Class(<http://purl.obolibrary.org/obo/COB_0001300>))
+Declaration(Class(<http://purl.obolibrary.org/obo/GO_0003674>))
+Declaration(Class(<http://purl.obolibrary.org/obo/GO_0003824>))
+Declaration(Class(<http://purl.obolibrary.org/obo/GO_0003964>))
 Declaration(Class(<http://purl.obolibrary.org/obo/GO_0005575>))
 Declaration(Class(<http://purl.obolibrary.org/obo/GO_0032991>))
 Declaration(Class(<http://purl.obolibrary.org/obo/GO_0044423>))
@@ -76,14 +89,32 @@ Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000014>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000017>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000018>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000023>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000067>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000070>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000071>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000079>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000112>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000175>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000245>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000260>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000419>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000427>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000441>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000450>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000453>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000456>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000457>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000458>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000571>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000639>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000648>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000659>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000662>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000663>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000668>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000671>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000678>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000681>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000684>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000700>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000704>))
@@ -91,16 +122,33 @@ Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000707>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000713>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000726>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000727>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000740>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000744>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000747>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000749>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000791>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000792>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000806>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000832>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000835>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000838>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000880>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000947>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000953>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000963>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0000973>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0001000>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0001010>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0001108>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0001137>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0001177>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0001442>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0001468>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0001479>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0001912>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0001930>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0001933>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0001977>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0002076>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0002205>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0002210>))
@@ -126,24 +174,41 @@ Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0002356>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0002357>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0002363>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0002989>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0003587>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0100051>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0100060>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0200000>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0200033>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0200036>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0200041>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0200042>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0200050>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0200051>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0200089>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0200111>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0200163>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0200166>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0200168>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0200171>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0200172>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0200175>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0200178>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0200179>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0200186>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0200188>))
 Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0200190>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0302884>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0400103>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0600014>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0600024>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0600028>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0600036>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0600047>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0666666>))
+Declaration(Class(<http://purl.obolibrary.org/obo/OBI_0666667>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000000001>))
 Declaration(Class(<http://purl.obolibrary.org/obo/PR_000018263>))
+Declaration(Class(<http://purl.obolibrary.org/obo/SO_0000001>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0000061>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0000465>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0000466>))
@@ -161,6 +226,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/UO_0000270>))
 Declaration(Class(<http://purl.obolibrary.org/obo/UO_0000280>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/BFO_0000050>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/BFO_0000051>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/BFO_0000054>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/BFO_0000055>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/IAO_0000136>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/OBI_0000293>))
@@ -168,13 +234,19 @@ Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/OBI_0000295>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/OBI_0000299>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/OBI_0000312>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/OBI_0000417>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/OBI_0000643>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/OBI_0000833>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/OBI_0001938>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0000052>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0000056>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0000057>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0000059>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0000079>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0000081>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0000085>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0000087>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0001000>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002215>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002351>))
 Declaration(NamedIndividual(<http://purl.obolibrary.org/obo/IAO_0000002>))
 Declaration(NamedIndividual(<http://purl.obolibrary.org/obo/IAO_0000103>))
@@ -503,6 +575,10 @@ AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000051> "has
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000051> "has part"@en)
 TransitiveObjectProperty(<http://purl.obolibrary.org/obo/BFO_0000051>)
 
+# Object Property: <http://purl.obolibrary.org/obo/BFO_0000054> (realized in)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000054> "realized in"@en)
+
 # Object Property: <http://purl.obolibrary.org/obo/BFO_0000055> (realizes)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/BFO_0000055> "Paraphrase of elucidation: a relation between a process and a realizable entity, where there is some material entity that is bearer of the realizable entity and participates in the process, and the realizable entity comes to be realized in the course of the process"@en)
@@ -554,6 +630,12 @@ InverseObjectProperties(<http://purl.obolibrary.org/obo/OBI_0000417> <http://pur
 ObjectPropertyDomain(<http://purl.obolibrary.org/obo/OBI_0000417> <http://purl.obolibrary.org/obo/COB_0000035>)
 ObjectPropertyRange(<http://purl.obolibrary.org/obo/OBI_0000417> <http://purl.obolibrary.org/obo/IAO_0000005>)
 
+# Object Property: <http://purl.obolibrary.org/obo/OBI_0000643> (has grain)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000643> "the relation of the cells in the finger of the skin to the finger, in which an indeterminate number of grains are parts of the whole by virtue of being grains in a collective that is part of the whole, and in which removing one granular part does not nec- essarily damage or diminish the whole. Ontological Whether there is a fixed, or nearly fixed number of parts - e.g. fingers of the hand, chambers of the heart, or wheels of a car - such that there can be a notion of a single one being missing, or whether, by contrast, the number of parts is indeterminate - e.g., cells in the skin of the hand, red cells in blood, or rubber molecules in the tread of the tire of the wheel of the car."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000643> "has grain")
+SubObjectPropertyOf(<http://purl.obolibrary.org/obo/OBI_0000643> <http://purl.obolibrary.org/obo/BFO_0000051>)
+
 # Object Property: <http://purl.obolibrary.org/obo/OBI_0000833> (objective_achieved_by)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000833> "This relation obtains between an objective specification and a planned process when the criteria specified in the objective specification are met at the end of the planned process."@en)
@@ -589,10 +671,37 @@ AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0000057> "has 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/RO_0000059> "A relationship between a specifically dependent continuant and a generically dependent continuant, in which the generically dependent continuant depends on some independent continuant in virtue of the fact that the specifically dependent continuant also depends on that same independent continuant. Multiple specifically dependent continuants can concretize the same generically dependent continuant."@en)
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0000059> "concretizes"@en)
 
+# Object Property: <http://purl.obolibrary.org/obo/RO_0000079> (function of)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/RO_0000079> "a relation between a function and an independent continuant (the bearer), in which the function specifically depends on the bearer for its existence"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0000079> "function of"@en)
+
+# Object Property: <http://purl.obolibrary.org/obo/RO_0000081> (role of)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/RO_0000081> "a relation between a role and an independent continuant (the bearer), in which the role specifically depends on the bearer for its existence"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0000081> "role of"@en)
+
+# Object Property: <http://purl.obolibrary.org/obo/RO_0000085> (has function)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/RO_0000085> "a relation between an independent continuant (the bearer) and a function, in which the function specifically depends on the bearer for its existence"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0000085> "has function"@en)
+
 # Object Property: <http://purl.obolibrary.org/obo/RO_0000087> (has role)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/RO_0000087> "a relation between an independent continuant (the bearer) and a role, in which the role specifically depends on the bearer for its existence"@en)
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0000087> "has role"@en)
+
+# Object Property: <http://purl.obolibrary.org/obo/RO_0001000> (derives from)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/RO_0001000> "a relation between two distinct material entities, the new entity and the old entity, in which the new entity begins to exist when the old entity ceases to exist, and the new entity inherits the significant portion of the matter of the old entity"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0001000> "derives from"@en)
+
+# Object Property: <http://purl.obolibrary.org/obo/RO_0002215> (capable of)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/RO_0002215> "A relation between a material entity (such as a cell) and a process, in which the material entity has the ability to carry out the process.")
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/RO_0002215> "A relation between a material entity (such as a cell) and a process, in which the material entity has the ability to carry out the process. ")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0002215> "capable of"@en)
+ObjectPropertyRange(<http://purl.obolibrary.org/obo/RO_0002215> <http://purl.obolibrary.org/obo/BFO_0000015>)
 
 # Object Property: <http://purl.obolibrary.org/obo/RO_0002351> (has member)
 
@@ -610,6 +719,11 @@ IrreflexiveObjectProperty(<http://purl.obolibrary.org/obo/RO_0002351>)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000015> "process"@en)
 
+# Class: <http://purl.obolibrary.org/obo/BFO_0000016> (disposition)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000016> "disposition"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/BFO_0000016> <http://purl.obolibrary.org/obo/BFO_0000017>)
+
 # Class: <http://purl.obolibrary.org/obo/BFO_0000017> (realizable entity)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000017> "realizable entity"@en)
@@ -619,6 +733,11 @@ SubClassOf(<http://purl.obolibrary.org/obo/BFO_0000017> <http://purl.obolibrary.
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000023> "role"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/BFO_0000023> <http://purl.obolibrary.org/obo/BFO_0000017>)
+
+# Class: <http://purl.obolibrary.org/obo/BFO_0000034> (function)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000034> "function"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/BFO_0000034> <http://purl.obolibrary.org/obo/BFO_0000016>)
 
 # Class: <http://purl.obolibrary.org/obo/BFO_0000040> (material entity)
 
@@ -635,6 +754,12 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.ob
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_16670> "peptide")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_16670> <http://purl.obolibrary.org/obo/CHEBI_33839>)
 
+# Class: <http://purl.obolibrary.org/obo/CHEBI_16991> (deoxyribonucleic acid)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_16991> "High molecular weight, linear polymers, composed of nucleotides containing deoxyribose and linked by phosphodiester bonds; DNA contain the genetic information of organisms.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_16991> "deoxyribonucleic acid")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_16991> <http://purl.obolibrary.org/obo/CHEBI_33696>)
+
 # Class: <http://purl.obolibrary.org/obo/CHEBI_24636> (proton)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_24636> "Nuclear particle of charge number +1, spin 1/2 and rest mass of 1.007276470(12) u.")
@@ -649,6 +774,18 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.ob
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33252> "atomic nucleus")
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33252> <http://purl.obolibrary.org/obo/CHEBI_36342>)
 SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33252> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <http://purl.obolibrary.org/obo/CHEBI_24636>))
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_33696> (nucleic acid)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_33696> "A macromolecule made up of nucleotide units and hydrolysable into certain pyrimidine or purine bases (usually adenine, cytosine, guanine, thymine, uracil), <small>D</small>-ribose or 2-deoxy-<small>D</small>-ribose and phosphoric acid.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33696> "nucleic acid")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33696> <http://purl.obolibrary.org/obo/CHEBI_33839>)
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_33697> (ribonucleic acid)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_33697> "High molecular weight, linear polymers, composed of nucleotides containing ribose and linked by phosphodiester bonds; RNA is central to the synthesis of proteins.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33697> "ribonucleic acid")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33697> <http://purl.obolibrary.org/obo/CHEBI_33696>)
 
 # Class: <http://purl.obolibrary.org/obo/CHEBI_33839> (macromolecule)
 
@@ -668,6 +805,20 @@ DisjointClasses(<http://purl.obolibrary.org/obo/CHEBI_36342> <http://purl.obolib
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CL_0000000> "A material entity of anatomical origin (part of or deriving from an organism) that has as its parts a maximally connected cell compartment surrounded by a plasma membrane.")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CL_0000000> "cell")
 SubClassOf(<http://purl.obolibrary.org/obo/CL_0000000> <http://purl.obolibrary.org/obo/UBERON_0000465>)
+
+# Class: <http://purl.obolibrary.org/obo/CL_0000010> (cultured cell)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CL_0000010> "A cell in vitro that is or has been maintained or propagated as part of a cell culture.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CL_0000010> "cultured cell")
+SubClassOf(<http://purl.obolibrary.org/obo/CL_0000010> <http://purl.obolibrary.org/obo/CL_0000578>)
+SubClassOf(<http://purl.obolibrary.org/obo/CL_0000010> ObjectUnionOf(ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000312> <http://purl.obolibrary.org/obo/OBI_0600036>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0001000> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000312> <http://purl.obolibrary.org/obo/OBI_0600036>))))
+
+# Class: <http://purl.obolibrary.org/obo/CL_0000578> (experimentally modified cell in vitro)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CL_0000578> "A cell in vitro that has undergone physical changes as a consequence of a deliberate and specific experimental procedure.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CL_0000578> "experimentally modified cell in vitro")
+SubClassOf(<http://purl.obolibrary.org/obo/CL_0000578> <http://purl.obolibrary.org/obo/CL_0000000>)
+SubClassOf(<http://purl.obolibrary.org/obo/CL_0000578> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000312> <http://purl.obolibrary.org/obo/COB_0000110>))
 
 # Class: <http://purl.obolibrary.org/obo/COB_0000011> (atom)
 
@@ -696,6 +847,13 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.ob
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/COB_0000022> "organism"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/COB_0000022> <http://purl.obolibrary.org/obo/UBERON_0000465>)
 
+# Class: <http://purl.obolibrary.org/obo/COB_0000026> (processed material entity)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/COB_0000026> "A material entity processed by human activity with an intent to produce it."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/COB_0000026> "processed material entity"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/COB_0000026> <http://purl.obolibrary.org/obo/BFO_0000040>)
+SubClassOf(<http://purl.obolibrary.org/obo/COB_0000026> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000312> <http://purl.obolibrary.org/obo/COB_0000110>))
+
 # Class: <http://purl.obolibrary.org/obo/COB_0000035> (completely executed planned process)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/COB_0000035> "completely executed planned process"@en)
@@ -715,9 +873,42 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.ob
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/COB_0000082> "planned process"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/COB_0000082> <http://purl.obolibrary.org/obo/BFO_0000015>)
 
+# Class: <http://purl.obolibrary.org/obo/COB_0000110> (material processing)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/COB_0000110> "A completely executed planned process that intends to output material entities from input material entities"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/COB_0000110> "material processing"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/COB_0000110> <http://purl.obolibrary.org/obo/COB_0000035>)
+SubClassOf(<http://purl.obolibrary.org/obo/COB_0000110> ObjectIntersectionOf(ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000293> <http://purl.obolibrary.org/obo/BFO_0000040>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000299> <http://purl.obolibrary.org/obo/BFO_0000040>)))
+
 # Class: <http://purl.obolibrary.org/obo/COB_0000502> (characteristic)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/COB_0000502> "characteristic"@en)
+
+# Class: <http://purl.obolibrary.org/obo/COB_0001300> (device)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/COB_0001300> "A processed material entity which is designed to be capable of a process."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/COB_0001300> "device"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/COB_0001300> <http://purl.obolibrary.org/obo/COB_0000026>)
+SubClassOf(<http://purl.obolibrary.org/obo/COB_0001300> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002215> <http://purl.obolibrary.org/obo/BFO_0000015>))
+
+# Class: <http://purl.obolibrary.org/obo/GO_0003674> (molecular_function)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/GO_0003674> "A molecular process that can be carried out by the action of a single macromolecular machine, usually via direct physical interactions with other molecular entities. Function in this sense denotes an action, or activity, that a gene product (or a complex) performs.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/GO_0003674> "gene product or complex activity"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/GO_0003674> "molecular_function")
+SubClassOf(<http://purl.obolibrary.org/obo/GO_0003674> <http://purl.obolibrary.org/obo/BFO_0000015>)
+
+# Class: <http://purl.obolibrary.org/obo/GO_0003824> (catalytic activity)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/GO_0003824> "Catalysis of a biochemical reaction at physiological temperatures. In biologically catalyzed reactions, the reactants are known as substrates, and the catalysts are naturally occurring macromolecular substances known as enzymes. Enzymes possess specific binding sites for substrates, and are usually composed wholly or largely of protein, but RNA that has catalytic activity (ribozyme) is often also regarded as enzymatic.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/GO_0003824> "catalytic activity")
+SubClassOf(<http://purl.obolibrary.org/obo/GO_0003824> <http://purl.obolibrary.org/obo/GO_0003674>)
+
+# Class: <http://purl.obolibrary.org/obo/GO_0003964> (RNA-directed DNA polymerase activity)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/GO_0003964> "Catalysis of the reaction: a 2'-deoxyribonucleoside 5'-triphosphate + DNA(n) = diphosphate + DNA(n+1); RNA-template-directed extension of the 3'-end of a DNA strand by one deoxynucleotide at a time.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/GO_0003964> "RNA-directed DNA polymerase activity")
+SubClassOf(<http://purl.obolibrary.org/obo/GO_0003964> <http://purl.obolibrary.org/obo/GO_0003824>)
 
 # Class: <http://purl.obolibrary.org/obo/GO_0005575> (cellular_component)
 
@@ -1001,12 +1192,50 @@ AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000023> "cla
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0000023> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000312> <http://purl.obolibrary.org/obo/OBI_0000663>))
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000023> <http://purl.obolibrary.org/obo/IAO_0000100>)
 
+# Class: <http://purl.obolibrary.org/obo/OBI_0000067> (evaluant role)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000067> "a role that inheres in a material entity that is realized in an assay in which data is generated about the bearer of the evaluant role"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000067> "evaluant role"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000067> <http://purl.obolibrary.org/obo/BFO_0000023>)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000067> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/BFO_0000040>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000067> ObjectAllValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000054> <http://purl.obolibrary.org/obo/OBI_0000070>))
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0000070> (assay)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000070> "A planned process that has the objective to produce information about a material entity (the evaluant) by examining it."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000070> "assay"@en)
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000417> <http://purl.obolibrary.org/obo/OBI_0000441>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000070> <http://purl.obolibrary.org/obo/COB_0000035>)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000070> ObjectIntersectionOf(ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000293> <http://purl.obolibrary.org/obo/BFO_0000040>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000299> <http://purl.obolibrary.org/obo/IAO_0000027>)))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000055> <http://purl.obolibrary.org/obo/OBI_0000067>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000293> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/BFO_0000040> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/OBI_0000067>))))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000299> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/IAO_0000027> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/IAO_0000136> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/BFO_0000040> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/OBI_0000067>))))))
+DisjointClasses(<http://purl.obolibrary.org/obo/OBI_0000070> <http://purl.obolibrary.org/obo/OBI_0200000>)
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0000071> (quantitative confidence value)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000071> "A data item which is used to indicate the degree of uncertainty about a measurement."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000071> "quantitative confidence value"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000071> <http://purl.obolibrary.org/obo/IAO_0000027>)
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0000079> (culture medium)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000079> "a processed material that provides the needed nourishment for microorganisms or cells grown in vitro."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000079> "culture medium"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000079> <http://purl.obolibrary.org/obo/COB_0000026>)
+
 # Class: <http://purl.obolibrary.org/obo/OBI_0000112> (specimen role)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000112> "A role borne by a material entity that is obtained during a specimen collection process and that can be realized by performing measurements or observations on the specimen."@en)
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000112> "specimen role"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000112> <http://purl.obolibrary.org/obo/BFO_0000023>)
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000112> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/BFO_0000040> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000312> <http://purl.obolibrary.org/obo/OBI_0000659>))))
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0000175> (p-value)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000175> "A quantitative confidence value that represents the probability of obtaining a result at least as extreme as that actually obtained, assuming that the actual value was the result of chance alone."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000175> "p-value"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000175> <http://purl.obolibrary.org/obo/OBI_0000071>)
 
 # Class: <http://purl.obolibrary.org/obo/OBI_0000245> (organization)
 
@@ -1021,6 +1250,28 @@ AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000260> "pla
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000260> <http://purl.obolibrary.org/obo/BFO_0000017>)
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000260> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000059> <http://purl.obolibrary.org/obo/IAO_0000104>))
 
+# Class: <http://purl.obolibrary.org/obo/OBI_0000419> (reverse transcriptase)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000419> "enzyme and has_function some GO:0003964 (RNA-directed DNA polymerase
+activity)"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000419> "reverse transcriptase"@en)
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0000419> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/OBI_0000427> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000085> ObjectAllValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000054> <http://purl.obolibrary.org/obo/GO_0003964>))))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000419> <http://purl.obolibrary.org/obo/OBI_0000427>)
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0000427> (enzyme)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000427> "(protein or rna) or has_part (protein or rna) and
+has_function some GO:0003824 (catalytic activity)"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000427> "enzyme"@en)
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0000427> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/BFO_0000040> ObjectUnionOf(<http://purl.obolibrary.org/obo/CHEBI_33697> <http://purl.obolibrary.org/obo/GO_0032991> <http://purl.obolibrary.org/obo/PR_000000001> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <http://purl.obolibrary.org/obo/CHEBI_33697>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <http://purl.obolibrary.org/obo/GO_0032991>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <http://purl.obolibrary.org/obo/PR_000000001>)) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000085> ObjectAllValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000054> <http://purl.obolibrary.org/obo/GO_0003824>))))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000427> <http://purl.obolibrary.org/obo/BFO_0000040>)
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0000441> (assay objective)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000441> "an objective specification to determine a specified type of information about an evaluated entity (the material entity bearing evaluant role)"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000441> "assay objective"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000441> <http://purl.obolibrary.org/obo/IAO_0000005>)
+
 # Class: <http://purl.obolibrary.org/obo/OBI_0000450> (regulatory agency)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000450> "A regulatory agency is a organization that has responsibility over or for  the legislation (acts and regulations) for a given sector of the government."@en)
@@ -1028,12 +1279,49 @@ AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000450> "reg
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0000450> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/OBI_0000245> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/OBI_0000014>)))
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000450> <http://purl.obolibrary.org/obo/OBI_0000245>)
 
+# Class: <http://purl.obolibrary.org/obo/OBI_0000453> (measure function)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000453> "Measure function is a function that is borne by a processed material  and realized in a process in which information about some entity is expressed relative to some reference."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000453> "measure function"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000453> <http://purl.obolibrary.org/obo/BFO_0000034>)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000453> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000079> <http://purl.obolibrary.org/obo/COB_0000026>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000453> ObjectAllValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000054> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000299> <http://purl.obolibrary.org/obo/IAO_0000109>)))
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0000456> (material transformation objective)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000456> "an objective specifiction that creates an specific output object from input materials."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000456> "material transformation objective"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000456> <http://purl.obolibrary.org/obo/IAO_0000005>)
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0000457> (manufacturing)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000457> "A planned process with the objective to produce a processed material which will have a function for future use."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000457> "manufacturing"@en)
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0000457> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000417> <http://purl.obolibrary.org/obo/OBI_0000458>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000457> <http://purl.obolibrary.org/obo/COB_0000035>)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000457> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000293> <http://purl.obolibrary.org/obo/BFO_0000040>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000457> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000299> <http://purl.obolibrary.org/obo/COB_0000026>))
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0000458> (manufacturing objective)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000458> "is the objective to manufacture a material of a certain function (device)"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000458> "manufacturing objective"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000458> <http://purl.obolibrary.org/obo/OBI_0000456>)
+
 # Class: <http://purl.obolibrary.org/obo/OBI_0000571> (manufacturer role)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000571> "Manufacturer role is a role which inheres in a person or organization and which is realized by a manufacturing process."@en)
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000571> "manufacturer role")
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000571> <http://purl.obolibrary.org/obo/BFO_0000023>)
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000571> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectUnionOf(<http://purl.obolibrary.org/obo/NCBITaxon_9606> <http://purl.obolibrary.org/obo/OBI_0000245>)))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000571> ObjectAllValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000054> <http://purl.obolibrary.org/obo/OBI_0000457>))
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0000639> (material separation objective)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000639> "is an objective to transform a material entity into spatially separated components."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000639> "material separation objective")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0000639> ObjectUnionOf(<http://purl.obolibrary.org/obo/OBI_0000678> <http://purl.obolibrary.org/obo/OBI_0000681>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000639> <http://purl.obolibrary.org/obo/OBI_0000456>)
 
 # Class: <http://purl.obolibrary.org/obo/OBI_0000648> (clustered data set)
 
@@ -1051,12 +1339,47 @@ SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000659> <http://purl.obolibrary.
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000659> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000293> <http://purl.obolibrary.org/obo/BFO_0000040>))
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000659> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000299> <http://purl.obolibrary.org/obo/OBI_0100051>))
 
+# Class: <http://purl.obolibrary.org/obo/OBI_0000662> (error corrected data set)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000662> "A data set that is produced as the output of an error correction data transformation and consists of producing a data set which has had erroneous contributions from the input to the data transformation removed (corrected for)."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000662> "error corrected data set"@en)
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0000662> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000312> <http://purl.obolibrary.org/obo/OBI_0000668>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000662> <http://purl.obolibrary.org/obo/IAO_0000100>)
+
 # Class: <http://purl.obolibrary.org/obo/OBI_0000663> (class prediction data transformation)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000663> "A class prediction data transformation (sometimes called supervised classification) is a data transformation that has objective class prediction."@en)
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000663> "class prediction data transformation"@en)
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0000663> ObjectUnionOf(ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000299> <http://purl.obolibrary.org/obo/OBI_0000023>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000417> <http://purl.obolibrary.org/obo/OBI_0200179>)))
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000663> <http://purl.obolibrary.org/obo/OBI_0200000>)
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0000668> (error correction data transformation)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000668> "An error correction data transformation is a data transformation that has the objective of error correction, where the aim is to remove (correct for) erroneous contributions from the input to the data transformation."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000668> "error correction data transformation"@en)
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0000668> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000417> <http://purl.obolibrary.org/obo/OBI_0200186>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000668> <http://purl.obolibrary.org/obo/OBI_0200000>)
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0000671> (sample from organism)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000671> "a material obtained from an organism in order to be a representative of the whole"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000671> "sample from organism")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0000671> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/OBI_0001479> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/OBI_0000740>)))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000671> <http://purl.obolibrary.org/obo/OBI_0000747>)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000671> <http://purl.obolibrary.org/obo/OBI_0001479>)
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0000678> (portioning objective)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000678> "A material separation objective aiming to separate material into multiple portions, each of which contains a similar composition of the input material."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000678> "portioning objective")
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000678> <http://purl.obolibrary.org/obo/OBI_0000639>)
+DisjointClasses(<http://purl.obolibrary.org/obo/OBI_0000678> <http://purl.obolibrary.org/obo/OBI_0000681>)
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0000681> (separation into different composition objective)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000681> "A material separation objective aiming to separate a material entity that has parts of different types, and end with at least one output that is a material with parts of fewer types (modulo impurities)."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000681> "separation into different composition objective")
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000681> <http://purl.obolibrary.org/obo/OBI_0000639>)
 
 # Class: <http://purl.obolibrary.org/obo/OBI_0000684> (specimen collection objective)
 
@@ -1105,12 +1428,38 @@ SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000727> <http://purl.obolibrary.
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000727> ObjectIntersectionOf(ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000299> <http://purl.obolibrary.org/obo/OBI_0000648>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000417> <http://purl.obolibrary.org/obo/OBI_0200178>)))
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000727> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000417> <http://purl.obolibrary.org/obo/OBI_0200172>))
 
+# Class: <http://purl.obolibrary.org/obo/OBI_0000740> (material sample role)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000740> "A material sample role is a specimen role borne by a material entity that is the output of a material sampling process."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000740> "material sample role")
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000740> <http://purl.obolibrary.org/obo/OBI_0000112>)
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0000744> (material sampling process)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000744> "A specimen gathering process with the objective to obtain a specimen that is representative of the input material entity"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000744> "material sampling process")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0000744> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/OBI_0000659> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000293> <http://purl.obolibrary.org/obo/BFO_0000040>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000299> <http://purl.obolibrary.org/obo/OBI_0000747>)))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000744> <http://purl.obolibrary.org/obo/OBI_0000659>)
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0000747> (material sample)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000747> "A material entity that has the material sample role"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000747> "material sample")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0000747> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/OBI_0100051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/OBI_0000740>)))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000747> <http://purl.obolibrary.org/obo/OBI_0100051>)
+
 # Class: <http://purl.obolibrary.org/obo/OBI_0000749> (CART)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000749> "A CART (classification and regression trees) is a data transformation method for producing a classification or regression model with a tree-based structure."@en)
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000749> "CART"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000749> <http://purl.obolibrary.org/obo/OBI_0000707>)
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000749> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000417> <http://purl.obolibrary.org/obo/OBI_0000704>))
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0000791> (multiple testing correction objective)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000791> "A multiple testing correction objectives is a data transformation objective where the aim is to correct for a set of statistical inferences considered simultaneously"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000791> "multiple testing correction objective")
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000791> <http://purl.obolibrary.org/obo/OBI_0200186>)
 
 # Class: <http://purl.obolibrary.org/obo/OBI_0000792> (statistical model validation)
 
@@ -1119,6 +1468,19 @@ AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000792> "sta
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0000792> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000417> <http://purl.obolibrary.org/obo/OBI_0200188>))
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000792> <http://purl.obolibrary.org/obo/OBI_0200171>)
 
+# Class: <http://purl.obolibrary.org/obo/OBI_0000806> (material maintenance objective)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000806> "An objective specification maintains some or all of the qualities of a material over time."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000806> "material maintenance objective")
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000806> <http://purl.obolibrary.org/obo/IAO_0000005>)
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0000832> (measurement device)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000832> "A device in which a measure function inheres."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000832> "measurement device")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0000832> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/COB_0001300> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000085> <http://purl.obolibrary.org/obo/OBI_0000453>)))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000832> <http://purl.obolibrary.org/obo/COB_0001300>)
+
 # Class: <http://purl.obolibrary.org/obo/OBI_0000835> (manufacturer)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000835> "A person or organization that has a manufacturer role."@en)
@@ -1126,12 +1488,35 @@ AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000835> "man
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0000835> ObjectIntersectionOf(ObjectUnionOf(<http://purl.obolibrary.org/obo/NCBITaxon_9606> <http://purl.obolibrary.org/obo/OBI_0000245>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/OBI_0000571>)))
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000835> <http://purl.obolibrary.org/obo/BFO_0000040>)
 
+# Class: <http://purl.obolibrary.org/obo/OBI_0000838> (material maintenance)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000838> "A planned process with the objective to maintain some or all of the characteristics of an input material over time."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000838> "material maintenance")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0000838> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000417> <http://purl.obolibrary.org/obo/OBI_0000806>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000838> <http://purl.obolibrary.org/obo/COB_0000035>)
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0000880> (RNA extract)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000880> "an extract which is the output of an extraction process in which RNA molecules are isolated from a specimen."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000880> "RNA extract")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0000880> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/OBI_0001010> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000312> <http://purl.obolibrary.org/obo/OBI_0666666>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000643> <http://purl.obolibrary.org/obo/CHEBI_33697>)))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000880> <http://purl.obolibrary.org/obo/OBI_0001010>)
+
 # Class: <http://purl.obolibrary.org/obo/OBI_0000947> (service provider role)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000947> "is a role which inheres in a person or organization and is realized in in a planned process which provides access to training, materials or execution of protocols for an organization or person"@en)
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000947> "service provider role")
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000947> <http://purl.obolibrary.org/obo/BFO_0000023>)
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000947> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectUnionOf(<http://purl.obolibrary.org/obo/NCBITaxon_9606> <http://purl.obolibrary.org/obo/OBI_0000245>)))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000947> ObjectAllValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000054> <http://purl.obolibrary.org/obo/COB_0000035>))
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0000953> (processed specimen)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000953> "A specimen that has been intentionally physically modified."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000953> "processed specimen")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0000953> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/OBI_0100051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/COB_0000026> <http://purl.obolibrary.org/obo/OBI_0100051>)))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000953> <http://purl.obolibrary.org/obo/COB_0000026>)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000953> <http://purl.obolibrary.org/obo/OBI_0100051>)
 
 # Class: <http://purl.obolibrary.org/obo/OBI_0000963> (categorical label)
 
@@ -1139,11 +1524,53 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.ob
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000963> "categorical label")
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000963> <http://purl.obolibrary.org/obo/IAO_0000009>)
 
+# Class: <http://purl.obolibrary.org/obo/OBI_0000973> (sequence data)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0000973> "A data item that representing the primary structure of a macromolecule(it's sequence) sometimes associated with an indicator of confidence of that measurement."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0000973> "sequence data"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000973> <http://purl.obolibrary.org/obo/IAO_0000027>)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0000973> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/IAO_0000027> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/IAO_0000136> <http://purl.obolibrary.org/obo/SO_0000001>)))
+
 # Class: <http://purl.obolibrary.org/obo/OBI_0001000> (questionnaire)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0001000> "A document with a set of printed or written questions with a choice of answers, devised for the purposes of a survey or statistical study."@en)
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0001000> "questionnaire")
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0001000> <http://purl.obolibrary.org/obo/IAO_0000310>)
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0001010> (nucleic acid extract)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0001010> "An extract that is the output of an extraction process in which nucleic acid molecules are isolated from a specimen."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0001010> "nucleic acid extract")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0001010> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/OBI_0100051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000312> <http://purl.obolibrary.org/obo/OBI_0666667>)))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0001010> <http://purl.obolibrary.org/obo/OBI_0100051>)
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0001108> (nucleic acid sequencer)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0001108> "An device that is used to determine the order of nucleotides in nucleic acid sequences."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0001108> "nucleic acid sequencer")
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0001108> <http://purl.obolibrary.org/obo/OBI_0000832>)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0001108> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000085> <http://purl.obolibrary.org/obo/OBI_0000453>))
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0001137> (protein sequencer)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0001137> "An device that is used to determine the order of amino acids in protein sequences."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0001137> "protein sequencer")
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0001137> <http://purl.obolibrary.org/obo/OBI_0000832>)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0001137> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000085> <http://purl.obolibrary.org/obo/OBI_0000453>))
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0001177> (RNA sequencing assay)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0001177> "An assay that determines the sequence of an RNA molecule."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0001177> "RNA sequencing assay")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0001177> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/OBI_0600047> ObjectIntersectionOf(ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000055> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/BFO_0000034> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/OBI_0400103>))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000293> <http://purl.obolibrary.org/obo/OBI_0400103>)) ObjectIntersectionOf(ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000055> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/OBI_0000067> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000081> <http://purl.obolibrary.org/obo/OBI_0000880>))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000293> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/OBI_0000880> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/OBI_0000067>)))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <http://purl.obolibrary.org/obo/OBI_0600028>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000293> <http://purl.obolibrary.org/obo/OBI_0000880>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000299> <http://purl.obolibrary.org/obo/OBI_0000973>)))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0001177> <http://purl.obolibrary.org/obo/OBI_0600047>)
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0001442> (q-value)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0001442> "A quantitative confidence value that measures the minimum false discovery rate that is incurred when calling that test significant. 
+To compute q-values, it is necessary to know the p-value produced by a test and possibly set a false discovery rate level."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0001442> "q-value")
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0001442> <http://purl.obolibrary.org/obo/OBI_0000071>)
 
 # Class: <http://purl.obolibrary.org/obo/OBI_0001468> (cell specimen)
 
@@ -1159,6 +1586,12 @@ AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0001479> "spe
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0001479> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/OBI_0100051> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000312> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/OBI_0000659> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000293> ObjectUnionOf(<http://purl.obolibrary.org/obo/COB_0000022> <http://purl.obolibrary.org/obo/UBERON_0000465> <http://purl.obolibrary.org/obo/UBERON_0000477>))))))
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0001479> <http://purl.obolibrary.org/obo/OBI_0100051>)
 
+# Class: <http://purl.obolibrary.org/obo/OBI_0001912> (cell freezing medium)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0001912> "A processed material that serves as a liquid vehicle for freezing cells for long term quiescent stroage, which contains chemicls needed to sustain cell viability across freeze-thaw cycles."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0001912> "cell freezing medium"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0001912> <http://purl.obolibrary.org/obo/COB_0000026>)
+
 # Class: <http://purl.obolibrary.org/obo/OBI_0001930> (categorical value specification)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0001930> "A value specification that is specifies one category out of a fixed number of nominal categories"@en)
@@ -1170,6 +1603,13 @@ SubClassOf(<http://purl.obolibrary.org/obo/OBI_0001930> <http://purl.obolibrary.
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0001933> "An information content entity that specifies a value within a classification scheme or on a quantitative scale."@en)
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0001933> "value specification")
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0001933> <http://purl.obolibrary.org/obo/IAO_0000030>)
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0001977> (cytometry assay)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0001977> "An assay that counts and/or measures characteristics of cells."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0001977> "cytometry assay")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0001977> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/OBI_0000070> ObjectIntersectionOf(ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000055> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/OBI_0000067> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000081> <http://purl.obolibrary.org/obo/CL_0000000>))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000293> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/CL_0000000> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/OBI_0000067>))))))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0001977> <http://purl.obolibrary.org/obo/OBI_0000070>)
 
 # Class: <http://purl.obolibrary.org/obo/OBI_0002076> (collection of specimens)
 
@@ -1323,12 +1763,28 @@ AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0002989> "mat
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0002989> ObjectIntersectionOf(ObjectUnionOf(<http://purl.obolibrary.org/obo/NCBITaxon_9606> <http://purl.obolibrary.org/obo/OBI_0000245>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/OBI_0000018>)))
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0002989> <http://purl.obolibrary.org/obo/BFO_0000040>)
 
+# Class: <http://purl.obolibrary.org/obo/OBI_0003587> (cell culture assay)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0003587> "An assay that has cell culture as an input."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0003587> "cell culture assay")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0003587> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/OBI_0000070> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000293> <http://purl.obolibrary.org/obo/OBI_0100060>)))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0003587> <http://purl.obolibrary.org/obo/OBI_0000070>)
+
 # Class: <http://purl.obolibrary.org/obo/OBI_0100051> (specimen)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0100051> "A material entity that is collected for potential use as an input upon which measurements or observations are performed."@en)
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0100051> "specimen"@en)
 EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0100051> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/BFO_0000040> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/OBI_0000112>)))
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0100051> <http://purl.obolibrary.org/obo/BFO_0000040>)
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0100060> (cultured cell population)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0100060> "A processed material comprised of a collection of cultured cells that has been continuously maintained together in culture and shares a common propagation history."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0100060> "cultured cell population")
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0100060> <http://purl.obolibrary.org/obo/COB_0000026>)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0100060> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000312> <http://purl.obolibrary.org/obo/OBI_0600024>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0100060> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000643> <http://purl.obolibrary.org/obo/CL_0000010>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0100060> ObjectAllValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000643> <http://purl.obolibrary.org/obo/CL_0000010>))
 
 # Class: <http://purl.obolibrary.org/obo/OBI_0200000> (data transformation)
 
@@ -1346,6 +1802,16 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.ob
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0200033> "leave one out cross validation method"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0200033> <http://purl.obolibrary.org/obo/OBI_0000792>)
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0200033> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000417> <http://purl.obolibrary.org/obo/OBI_0200188>))
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0200036> (Benjamini and Hochberg false discovery rate correction method)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0200036> "A data transformation process in which the Benjamini and Hochberg method sequential p-value procedure  is applied with the aim of correcting false discovery rate"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0200036> "Benjamini and Hochberg false discovery rate correction method"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0200036> <http://purl.obolibrary.org/obo/OBI_0200163>)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0200036> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000293> <http://purl.obolibrary.org/obo/OBI_0000175>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0200036> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000299> <http://purl.obolibrary.org/obo/OBI_0000662>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0200036> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000299> <http://purl.obolibrary.org/obo/OBI_0001442>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0200036> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000417> <http://purl.obolibrary.org/obo/OBI_0000791>))
 
 # Class: <http://purl.obolibrary.org/obo/OBI_0200041> (k-means clustering)
 
@@ -1376,6 +1842,13 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.ob
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0200051> "principal components analysis dimensionality reduction"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0200051> <http://purl.obolibrary.org/obo/OBI_0200050>)
 
+# Class: <http://purl.obolibrary.org/obo/OBI_0200089> (multiple testing correction method)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0200089> "A multiple testing correction method is a hypothesis test performed simultaneously on M > 1 hypotheses.  Multiple testing procedures produce a set of rejected hypotheses that is an estimate for the set of false null hypotheses while controlling for a suitably define Type I error rate"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0200089> "multiple testing correction method"@en)
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0200089> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000417> <http://purl.obolibrary.org/obo/OBI_0000791>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0200089> <http://purl.obolibrary.org/obo/OBI_0000668>)
+
 # Class: <http://purl.obolibrary.org/obo/OBI_0200111> (data visualization)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0200111> "A planned process with the objective to graphically represent some data by inputing the data and outputting images, diagrams or animations."@en)
@@ -1386,11 +1859,26 @@ SubClassOf(<http://purl.obolibrary.org/obo/OBI_0200111> ObjectSomeValuesFrom(<ht
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0200111> ObjectAllValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000293> <http://purl.obolibrary.org/obo/IAO_0000027>))
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0200111> ObjectAllValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000299> ObjectUnionOf(<http://purl.obolibrary.org/obo/IAO_0000038> <http://purl.obolibrary.org/obo/IAO_0000101>)))
 
+# Class: <http://purl.obolibrary.org/obo/OBI_0200163> (false discovery rate correction method)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0200163> "The false discovery rate is a  data transformation used in multiple hypothesis testing to correct for multiple comparisons. It controls the expected proportion of incorrectly rejected null hypotheses (type I errors) in a list of rejected hypotheses. It is a less conservative comparison procedure with greater power than familywise error rate (FWER) control, at a cost of increasing the likelihood of obtaining type I errors. ."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0200163> "false discovery rate correction method"@en)
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0200163> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000299> <http://purl.obolibrary.org/obo/OBI_0001442>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0200163> <http://purl.obolibrary.org/obo/OBI_0200089>)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0200163> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000293> <http://purl.obolibrary.org/obo/OBI_0000175>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0200163> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000417> <http://purl.obolibrary.org/obo/OBI_0000791>))
+
 # Class: <http://purl.obolibrary.org/obo/OBI_0200166> (data transformation objective)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0200166> "An objective specification to transformation input data into output data"@en)
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0200166> "data transformation objective"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0200166> <http://purl.obolibrary.org/obo/IAO_0000005>)
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0200168> (correction objective)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0200168> "A correction objective is a data transformation objective where the aim is to correct for error, noise or other impairments to the input of the data transformation or derived from the data transformation itself"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0200168> "correction objective"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0200168> <http://purl.obolibrary.org/obo/OBI_0200166>)
 
 # Class: <http://purl.obolibrary.org/obo/OBI_0200171> (partitioning data transformation)
 
@@ -1425,6 +1913,12 @@ class labels for these objects. The resulting predictor can be used to attach cl
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0200179> "class prediction objective"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0200179> <http://purl.obolibrary.org/obo/OBI_0200166>)
 
+# Class: <http://purl.obolibrary.org/obo/OBI_0200186> (error correction objective)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0200186> "An error correction objective is a data transformation objective where the aim is to remove (correct for) erroneous contributions arising from the input data, or the transformation itself."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0200186> "error correction objective"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0200186> <http://purl.obolibrary.org/obo/OBI_0200168>)
+
 # Class: <http://purl.obolibrary.org/obo/OBI_0200188> (cross validation objective)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0200188> "A cross validation objective is a data transformation objective in which the aim is to partition a sample of data into subsets such that the analysis is initially performed on a single subset, while the other subset(s) are retained for subsequent use in confirming and validating the initial analysis."@en)
@@ -1439,6 +1933,81 @@ SubClassOf(<http://purl.obolibrary.org/obo/OBI_0200190> <http://purl.obolibrary.
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0200190> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000299> ObjectUnionOf(<http://purl.obolibrary.org/obo/IAO_0000037> <http://purl.obolibrary.org/obo/IAO_0000179> <http://purl.obolibrary.org/obo/IAO_0000180> <http://purl.obolibrary.org/obo/IAO_0000183> <http://purl.obolibrary.org/obo/IAO_0000184>)))
 SubClassOf(<http://purl.obolibrary.org/obo/OBI_0200190> ObjectAllValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000293> <http://purl.obolibrary.org/obo/OBI_0000648>))
 
+# Class: <http://purl.obolibrary.org/obo/OBI_0302884> (extraction)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0302884> "A material separation in which a desired component of an input material is separated from the remainder"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0302884> "extraction"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0302884> <http://purl.obolibrary.org/obo/OBI_0600014>)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0302884> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000417> <http://purl.obolibrary.org/obo/OBI_0000681>))
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0400103> (DNA sequencer)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0400103> "A DNA sequencer is an instrument that determines the order of deoxynucleotides in deoxyribonucleic acid sequences."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0400103> "DNA sequencer")
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0400103> <http://purl.obolibrary.org/obo/OBI_0000832>)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0400103> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000085> <http://purl.obolibrary.org/obo/OBI_0000453>))
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0600014> (material component separation)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0600014> "a material processing in which components of an input material become segregated in space"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0600014> "material component separation"@en)
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0600014> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000417> <http://purl.obolibrary.org/obo/OBI_0000639>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0600014> <http://purl.obolibrary.org/obo/COB_0000110>)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0600014> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000293> <http://purl.obolibrary.org/obo/BFO_0000040>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0600014> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000299> <http://purl.obolibrary.org/obo/BFO_0000040>))
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0600024> (maintaining cell culture)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0600024> "A planned process with the objective to keep cells alive in a defined environment outside of an organism."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0600024> "maintaining cell culture"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0600024> <http://purl.obolibrary.org/obo/OBI_0000838>)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0600024> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000293> <http://purl.obolibrary.org/obo/OBI_0100060>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0600024> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000293> ObjectUnionOf(<http://purl.obolibrary.org/obo/OBI_0000079> <http://purl.obolibrary.org/obo/OBI_0001912>)))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0600024> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000299> <http://purl.obolibrary.org/obo/OBI_0100060>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0600024> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000417> <http://purl.obolibrary.org/obo/OBI_0000806>))
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0600028> (artificially induced reverse transcription)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0600028> "a protocol with the objective to transcribe single-stranded RNA into complementary DNA (cDNA)"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0600028> "artificially induced reverse transcription"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0600028> <http://purl.obolibrary.org/obo/COB_0000035>)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0600028> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000293> <http://purl.obolibrary.org/obo/CHEBI_33697>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0600028> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000293> <http://purl.obolibrary.org/obo/OBI_0000419>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0600028> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000299> <http://purl.obolibrary.org/obo/CHEBI_16991>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0600028> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000417> <http://purl.obolibrary.org/obo/OBI_0000456>))
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0600036> (establishing cell culture)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0600036> "a process through which a new type of cell culture or cell line is created, either through the isolation and culture of one or more cells from a fresh source, or the deliberate experimental modification of an existing cell culture (e.g passaging a primary culture to become a secondary culture or line, or the immortalization or stable genetic modification of an existing culture or line)."@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0600036> "establishing cell culture")
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0600036> <http://purl.obolibrary.org/obo/COB_0000110>)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0600036> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000293> <http://purl.obolibrary.org/obo/CL_0000000>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0600036> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000293> <http://purl.obolibrary.org/obo/OBI_0000079>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0600036> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000299> <http://purl.obolibrary.org/obo/OBI_0100060>))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0600036> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000417> <http://purl.obolibrary.org/obo/OBI_0000456>))
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0600047> (sequencing assay)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0600047> "An assay the uses chemical or biochemical means to infer the sequence of a biomaterial"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0600047> "sequencing assay")
+EquivalentClasses(<http://purl.obolibrary.org/obo/OBI_0600047> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/OBI_0000070> ObjectIntersectionOf(ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000055> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/BFO_0000034> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000052> ObjectUnionOf(<http://purl.obolibrary.org/obo/OBI_0001108> <http://purl.obolibrary.org/obo/OBI_0001137> <http://purl.obolibrary.org/obo/OBI_0400103>)))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000293> ObjectUnionOf(<http://purl.obolibrary.org/obo/OBI_0001108> <http://purl.obolibrary.org/obo/OBI_0001137> <http://purl.obolibrary.org/obo/OBI_0400103>))) ObjectIntersectionOf(ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000055> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/OBI_0000067> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000081> ObjectUnionOf(<http://purl.obolibrary.org/obo/OBI_0001010> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <http://purl.obolibrary.org/obo/PR_000000001>))))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000293> ObjectIntersectionOf(ObjectUnionOf(<http://purl.obolibrary.org/obo/OBI_0001010> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <http://purl.obolibrary.org/obo/PR_000000001>)) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0000087> <http://purl.obolibrary.org/obo/OBI_0000067>)))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000299> <http://purl.obolibrary.org/obo/OBI_0000973>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000299> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/IAO_0000136> <http://purl.obolibrary.org/obo/SO_0000001>))))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0600047> <http://purl.obolibrary.org/obo/OBI_0000070>)
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0666666> (RNA extraction)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0666666> "A RNA extraction is a nucleic acid extraction where the desired output material is RNA"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0666666> "RNA extraction"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0666666> <http://purl.obolibrary.org/obo/OBI_0666667>)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0666666> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000299> <http://purl.obolibrary.org/obo/OBI_0000880>))
+
+# Class: <http://purl.obolibrary.org/obo/OBI_0666667> (nucleic acid extraction)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/OBI_0666667> "a material separation to recover the nucleic acid fraction of an input material"@en)
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/OBI_0666667> "nucleic acid extraction"@en)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0666667> <http://purl.obolibrary.org/obo/OBI_0302884>)
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0666667> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000293> ObjectUnionOf(<http://purl.obolibrary.org/obo/COB_0000022> <http://purl.obolibrary.org/obo/OBI_0000671> <http://purl.obolibrary.org/obo/OBI_0100060>)))
+SubClassOf(<http://purl.obolibrary.org/obo/OBI_0666667> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/OBI_0000299> <http://purl.obolibrary.org/obo/OBI_0001010>))
+
 # Class: <http://purl.obolibrary.org/obo/PR_000000001> (protein)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000000001> "An amino acid chain that is canonically produced de novo by ribosome-mediated translation of a genetically-encoded mRNA, and any derivatives thereof.")
@@ -1452,6 +2021,12 @@ SubClassOf(<http://purl.obolibrary.org/obo/PR_000000001> <http://purl.obolibrary
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000018263> "An organic amino compound that consists of amino acid residues (unmodified amino-acid residues and/or modified amino-acid residues) linked by peptide bonds or derivatives of such bonds.")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000018263> "amino acid chain")
 SubClassOf(<http://purl.obolibrary.org/obo/PR_000018263> <http://purl.obolibrary.org/obo/COB_0000013>)
+
+# Class: <http://purl.obolibrary.org/obo/SO_0000001> (region)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/SO_0000001> "A sequence_feature with an extent greater than zero. A nucleotide region is composed of bases and a polypeptide region is composed of amino acids.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/SO_0000001> "region")
+SubClassOf(<http://purl.obolibrary.org/obo/SO_0000001> <http://purl.obolibrary.org/obo/BFO_0000040>)
 
 # Class: <http://purl.obolibrary.org/obo/UBERON_0000061> (anatomical structure)
 

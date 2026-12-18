@@ -1,0 +1,7 @@
+http://purl.obolibrary.org/obo/STATO_0000064
+http://purl.obolibrary.org/obo/STATO_0000104
+http://purl.obolibrary.org/obo/STATO_0000172
+http://purl.obolibrary.org/obo/STATO_0000206
+http://purl.obolibrary.org/obo/STATO_0000280
+http://purl.obolibrary.org/obo/STATO_0000584
+http://purl.obolibrary.org/obo/STATO_0000589

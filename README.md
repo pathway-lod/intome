@@ -69,6 +69,38 @@ reason: mkdocs would build those pages too, and every one of them links to
 The published view of them is the generated `/term_placement/index.html`, which
 draws the diagrams itself.
 
+## Browsing the terms
+
+<https://pathway-lod.github.io/intome/term_placement/> shows every term IntOmE
+defines or reuses -- 67 of them -- each with its kind, source, IRI, definition and
+a diagram of where it sits in the hierarchy, all the way up to BFO. It is linked
+from the namespace document at the site root. The page has three ways in:
+
+- a **dropdown listing every term**, which jumps straight to it (and clears the
+  filters first, so the term is never hidden when you arrive);
+- a **search box** matching label or identifier;
+- a **filter by source ontology**, for checking one vocabulary's terms together.
+
+The same pages are committed as markdown in [`term_placement/`](term_placement/)
+so GitHub renders them, diagrams included, without the site being up.
+
+**Why this exists, and why it is generated.** A reviewer's first question about a
+new vocabulary is where its terms hang off the public ones, and that cannot be
+answered from a term list. The earlier version of these pages lived on an
+unmerged branch of `lod-pathways-community`, was generated from a spreadsheet
+column rather than from the ontology, and still said MIPRIMO months after the
+name changed. Here the parents come from the merged closure, so a diagram cannot
+disagree with the axioms, and the `pages` workflow regenerates the pages on every
+commit and **fails if the committed copy differs**, so they cannot go stale
+again. Regenerate them with:
+
+```sh
+scripts/make_term_diagrams.py <merged.nt> term_placement
+```
+
+The generator reports, rather than hides, what it finds wrong -- see item 4 of
+*What is not done*.
+
 ## Identifiers
 
 Terms are OBO-style numeric: `https://w3id.org/intome/INTOME_NNNNNNN`, 7 digits,
@@ -139,19 +171,24 @@ cd src/ontology && sh run.sh make all_imports
 2. ~~Pages is not enabled on the repository.~~ **Enabled on 18 December 2026**;
    the site builds and deploys, and <https://pathway-lod.github.io/intome> and
    every term page resolve.
-3. **The placement pages cover 25 terms, where the MIPRIMO-era pages covered
-   66.** This is not a regression in the generator: IntOmE's import modules seed
-   only the 16 minted terms and their 9 parents, so those 25 are the only terms
-   the ontology actually carries. The other ~41 public terms the specification
-   reuses -- most of ECO, PSI-MS and STATO -- are named in
-   `ontology_terms.csv` but have never been added to `src/ontology/imports/*_terms.txt`.
-   Until they are, IntOmE reuses them on paper only.
-4. **Three imported terms carry conflicting labels or definitions.** Several
+3. ~~The placement pages cover 25 terms, where the MIPRIMO-era pages covered 66.~~
+   **Closed on 18 December 2026.** Every row of `ontology_terms.csv` whose
+   `action` is `reuse` and whose IRI is in the OBO library -- 42 terms -- is now
+   seeded in `src/ontology/imports/*_terms.txt`, which took adding a PSI-MS
+   import. The ontology carries 67 placed terms and 9,155 triples.
+   **What is still only on paper:** the 71 rows whose `action` is `review` are
+   undecided and were deliberately not added; and 32 rows name terms from SIO,
+   EDAM, SWO, SKOS, EFO, PROV, RDF, WP, DCTERMS, CHEMINF, identifiers.org and
+   AIO, which are not OBO-library ontologies and so cannot be pulled in as ODK
+   import modules at all. Those need either a different import mechanism or a
+   decision to cite them without importing.
+4. **Four imported terms carry conflicting labels or definitions.** Several
    modules mirror the same class from different releases of its home ontology:
    `IAO:0000027` is *data entity* in `iao_import` and *data item* in the COB,
    ECO, OBI and STATO modules (and has three different definitions);
-   `BFO:0000050` is *part of* and *part_of*; `OBI:0000293` is *has specified
-   input* and *has_specified_input*. `make_term_diagrams.py` prints a warning
+   `BFO:0000050` is *part of* and *part_of*, `BFO:0000051`
+   *has part* and *has_part*, and `OBI:0000293` *has specified input* and
+   *has_specified_input*. `make_term_diagrams.py` prints a warning
    for each and picks the alphabetically first so its output stays identical
    between builds, but the duplicate `rdfs:label` assertions are a defect in the
    release and should be resolved in the imports.

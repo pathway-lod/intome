@@ -1,0 +1,15 @@
+http://purl.obolibrary.org/obo/ECO_0000000
+http://purl.obolibrary.org/obo/ECO_0000006
+http://purl.obolibrary.org/obo/ECO_0000249
+http://purl.obolibrary.org/obo/ECO_0000256
+http://purl.obolibrary.org/obo/ECO_0000266
+http://purl.obolibrary.org/obo/ECO_0000270
+http://purl.obolibrary.org/obo/ECO_0000304
+http://purl.obolibrary.org/obo/ECO_0000305
+http://purl.obolibrary.org/obo/ECO_0000314
+http://purl.obolibrary.org/obo/ECO_0001580
+http://purl.obolibrary.org/obo/ECO_0006069
+http://purl.obolibrary.org/obo/ECO_0007327
+http://purl.obolibrary.org/obo/ECO_0007653
+http://purl.obolibrary.org/obo/ECO_0007669
+http://purl.obolibrary.org/obo/ECO_0007679

@@ -10,5 +10,6 @@
     <uri name="https://w3id.org/intome/intome/imports/po_import.owl" uri="imports/po_import.owl"/>
     <uri name="https://w3id.org/intome/intome/imports/so_import.owl" uri="imports/so_import.owl"/>
     <uri name="https://w3id.org/intome/intome/imports/ro_import.owl" uri="imports/ro_import.owl"/>
+    <uri name="https://w3id.org/intome/intome/imports/ms_import.owl" uri="imports/ms_import.owl"/>
   </group>
 </catalog>

@@ -1,0 +1,386 @@
+Prefix(:=<https://w3id.org/intome/intome/imports/ms_import.owl#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
+Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
+
+
+Ontology(<https://w3id.org/intome/intome/imports/ms_import.owl>
+<https://w3id.org/intome/intome/releases/2026-12-18/imports/ms_import.owl>
+Annotation(<http://purl.org/dc/elements/1.1/source> <http://purl.obolibrary.org/obo/ms/4.2.24/ms.owl>)
+Annotation(owl:versionInfo "2026-12-18")
+
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_0000000>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000011>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000031>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000040>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000044>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000076>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000077>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000129>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000130>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000133>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000138>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000422>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000441>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000442>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000456>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000463>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000465>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000483>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000494>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000499>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000500>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000501>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000503>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000510>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000524>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000531>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000547>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000549>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000577>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000625>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1000808>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1001456>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1001457>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1001458>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1001954>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1002342>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1002481>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1003095>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1003213>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1003214>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1003221>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1003348>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1003350>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1003761>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1003769>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1003776>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1003903>))
+Declaration(Class(<http://purl.obolibrary.org/obo/MS_1003904>))
+Declaration(Class(<http://purl.obolibrary.org/obo/UO_0000000>))
+Declaration(Class(<http://purl.obolibrary.org/obo/UO_0000186>))
+Declaration(Class(<http://purl.obolibrary.org/obo/UO_0000187>))
+Declaration(Class(<http://purl.obolibrary.org/obo/UO_0000190>))
+Declaration(Class(xsd:float))
+Declaration(Class(xsd:string))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/BFO_0000050>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/ms#has_units>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/ms#has_value_type>))
+Declaration(AnnotationProperty(<http://purl.obolibrary.org/obo/IAO_0000115>))
+Declaration(AnnotationProperty(<http://purl.org/dc/elements/1.1/source>))
+############################
+#   Annotation Properties
+############################
+
+# Annotation Property: <http://purl.obolibrary.org/obo/IAO_0000115> (definition)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/IAO_0000115> "definition")
+
+
+############################
+#   Object Properties
+############################
+
+# Object Property: <http://purl.obolibrary.org/obo/BFO_0000050> (part_of)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000050> "part_of")
+TransitiveObjectProperty(<http://purl.obolibrary.org/obo/BFO_0000050>)
+
+# Object Property: <http://purl.obolibrary.org/obo/ms#has_units> (has_units)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ms#has_units> "has_units")
+
+# Object Property: <http://purl.obolibrary.org/obo/ms#has_value_type> (has value type)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/ms#has_value_type> "'Entity A' has value type 'Entity B', such as xsd:float.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ms#has_value_type> "has value type")
+
+
+
+############################
+#   Classes
+############################
+
+# Class: <http://purl.obolibrary.org/obo/MS_0000000> (Proteomics Standards Initiative Mass Spectrometry Vocabularies)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_0000000> "Proteomics Standards Initiative Mass Spectrometry Vocabularies")
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000011> (mass resolution)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000011> "mass resolution")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000011> <http://purl.obolibrary.org/obo/MS_1000503>)
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000011> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/ms#has_value_type> xsd:string))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000031> (instrument model)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000031> "instrument model")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000031> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/MS_1000463>))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000040> (m/z)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000040> "m/z")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000040> <http://purl.obolibrary.org/obo/UO_0000000>)
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000044> (dissociation method)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000044> "dissociation method")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000044> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/MS_1000456>))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000076> (negative polarity acquisition)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000076> "negative polarity acquisition")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000076> <http://purl.obolibrary.org/obo/MS_1003776>)
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000077> (positive polarity acquisition)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000077> "positive polarity acquisition")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000077> <http://purl.obolibrary.org/obo/MS_1003776>)
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000129> (negative scan)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000129> "negative scan")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000129> <http://purl.obolibrary.org/obo/MS_1000465>)
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000129> <http://purl.obolibrary.org/obo/MS_1000808>)
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000130> (positive scan)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000130> "positive scan")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000130> <http://purl.obolibrary.org/obo/MS_1000465>)
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000130> <http://purl.obolibrary.org/obo/MS_1000808>)
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000133> (collision-induced dissociation)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000133> "collision-induced dissociation")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000133> <http://purl.obolibrary.org/obo/MS_1000044>)
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000138> (normalized collision energy)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000138> "normalized collision energy")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000138> <http://purl.obolibrary.org/obo/MS_1000510>)
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000138> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/ms#has_units> <http://purl.obolibrary.org/obo/UO_0000187>))
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000138> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/ms#has_value_type> xsd:float))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000422> (beam-type collision-induced dissociation)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000422> "beam-type collision-induced dissociation")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000422> <http://purl.obolibrary.org/obo/MS_1000133>)
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000441> (scan)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000441> "scan")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000441> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/MS_1001458>))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000442> (spectrum)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000442> "spectrum")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000442> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/MS_1001458>))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000456> (precursor activation)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000456> "precursor activation")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000456> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/MS_1000442>))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000463> (instrument)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000463> "instrument")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000463> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/MS_1001458>))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000465> (scan polarity)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000465> "scan polarity")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000465> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/MS_1000441>))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000483> (Thermo Fisher Scientific instrument model)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000483> "Thermo Fisher Scientific instrument model")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000483> <http://purl.obolibrary.org/obo/MS_1000031>)
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000494> (Thermo Scientific instrument model)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000494> "Thermo Scientific instrument model")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000494> <http://purl.obolibrary.org/obo/MS_1000483>)
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000499> (spectrum attribute)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000499> "spectrum attribute")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000499> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/MS_1000442>))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000500> (scan window upper limit)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000500> "scan window upper limit")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000500> <http://purl.obolibrary.org/obo/MS_1000549>)
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000500> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/ms#has_units> <http://purl.obolibrary.org/obo/MS_1000040>))
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000500> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/ms#has_value_type> xsd:float))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000501> (scan window lower limit)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000501> "scan window lower limit")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000501> <http://purl.obolibrary.org/obo/MS_1000549>)
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000501> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/ms#has_units> <http://purl.obolibrary.org/obo/MS_1000040>))
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000501> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/ms#has_value_type> xsd:float))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000503> (scan attribute)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000503> "scan attribute")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000503> <http://purl.obolibrary.org/obo/MS_1000547>)
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000503> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/MS_1000441>))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000510> (precursor activation attribute)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000510> "precursor activation attribute")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000510> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/MS_1000456>))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000524> (data file content)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000524> "data file content")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000524> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/MS_1000577>))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000531> (software)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000531> "software")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000531> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/MS_0000000>))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000547> (object attribute)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000547> "object attribute")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000547> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/MS_1001458>))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000549> (selection window attribute)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000549> "selection window attribute")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000549> <http://purl.obolibrary.org/obo/MS_1000547>)
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000549> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/MS_1000441>))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000577> (source data file)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000577> "source data file")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000577> <http://purl.obolibrary.org/obo/MS_1000499>)
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000577> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/MS_1001458>))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000625> (chromatogram)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000625> "chromatogram")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000625> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/MS_1001458>))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1000808> (chromatogram attribute)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1000808> "chromatogram attribute")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000808> <http://purl.obolibrary.org/obo/MS_1000547>)
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1000808> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/MS_1000625>))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1001456> (analysis software)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1001456> "analysis software")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1001456> <http://purl.obolibrary.org/obo/MS_1000531>)
+
+# Class: <http://purl.obolibrary.org/obo/MS_1001457> (data processing software)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1001457> "data processing software")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1001457> <http://purl.obolibrary.org/obo/MS_1000531>)
+
+# Class: <http://purl.obolibrary.org/obo/MS_1001458> (spectrum generation information)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1001458> "spectrum generation information")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1001458> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/MS_0000000>))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1001954> (acquisition parameter)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1001954> "acquisition parameter")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1001954> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/MS_1001458>))
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1001954> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/ms#has_value_type> xsd:string))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1002342> (mzmine)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1002342> "mzmine")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1002342> <http://purl.obolibrary.org/obo/MS_1001456>)
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1002342> <http://purl.obolibrary.org/obo/MS_1001457>)
+
+# Class: <http://purl.obolibrary.org/obo/MS_1002481> (higher energy beam-type collision-induced dissociation)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1002481> "higher energy beam-type collision-induced dissociation")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1002481> <http://purl.obolibrary.org/obo/MS_1000422>)
+
+# Class: <http://purl.obolibrary.org/obo/MS_1003095> (Orbitrap Exploris 120)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1003095> "Orbitrap Exploris 120")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1003095> <http://purl.obolibrary.org/obo/MS_1000494>)
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1003095> <http://purl.obolibrary.org/obo/MS_1003769>)
+
+# Class: <http://purl.obolibrary.org/obo/MS_1003213> (mass spectrometry acquisition method)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1003213> "mass spectrometry acquisition method")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1003213> <http://purl.obolibrary.org/obo/MS_1000524>)
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1003213> <http://purl.obolibrary.org/obo/MS_1001954>)
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1003213> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/MS_1003350>))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1003214> (mass spectrometry acquisition method aspect)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1003214> "mass spectrometry acquisition method aspect")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1003214> <http://purl.obolibrary.org/obo/MS_1001458>)
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1003214> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/MS_1003213>))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1003221> (data-dependent acquisition)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1003221> "data-dependent acquisition")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1003221> <http://purl.obolibrary.org/obo/MS_1003213>)
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1003221> <http://purl.obolibrary.org/obo/MS_1003214>)
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1003221> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/MS_1003904>))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1003348> (proteomics)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1003348> "proteomics")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1003348> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/MS_0000000>))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1003350> (mass spectrometry proteomics)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1003350> "mass spectrometry proteomics")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1003350> <http://purl.obolibrary.org/obo/MS_1003348>)
+
+# Class: <http://purl.obolibrary.org/obo/MS_1003761> (instrument class)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1003761> "instrument class")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1003761> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/MS_1000463>))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1003769> (quadrupole orbitrap instrument)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1003769> "quadrupole orbitrap instrument")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1003769> <http://purl.obolibrary.org/obo/MS_1003761>)
+
+# Class: <http://purl.obolibrary.org/obo/MS_1003776> (acquisition polarity)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1003776> "acquisition polarity")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1003776> <http://purl.obolibrary.org/obo/MS_1000524>)
+
+# Class: <http://purl.obolibrary.org/obo/MS_1003903> (analysis)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1003903> "analysis")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1003903> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/MS_0000000>))
+
+# Class: <http://purl.obolibrary.org/obo/MS_1003904> (untargeted analysis)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/MS_1003904> "untargeted analysis")
+SubClassOf(<http://purl.obolibrary.org/obo/MS_1003904> <http://purl.obolibrary.org/obo/MS_1003903>)
+
+# Class: <http://purl.obolibrary.org/obo/UO_0000000> (unit)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/UO_0000000> "unit")
+
+# Class: <http://purl.obolibrary.org/obo/UO_0000186> (dimensionless unit)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/UO_0000186> "dimensionless unit")
+SubClassOf(<http://purl.obolibrary.org/obo/UO_0000186> <http://purl.obolibrary.org/obo/UO_0000000>)
+
+# Class: <http://purl.obolibrary.org/obo/UO_0000187> (percent)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/UO_0000187> "percent")
+SubClassOf(<http://purl.obolibrary.org/obo/UO_0000187> <http://purl.obolibrary.org/obo/UO_0000190>)
+
+# Class: <http://purl.obolibrary.org/obo/UO_0000190> (ratio)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/UO_0000190> "ratio")
+SubClassOf(<http://purl.obolibrary.org/obo/UO_0000190> <http://purl.obolibrary.org/obo/UO_0000186>)
+
+
+)

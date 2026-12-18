@@ -11,6 +11,10 @@ Ontology(<https://w3id.org/intome/intome/imports/so_import.owl>
 Annotation(<http://purl.org/dc/elements/1.1/source> <http://purl.obolibrary.org/obo/so/2026-08-07/so.owl>)
 Annotation(owl:versionInfo "2026-12-18")
 
+Declaration(Class(<http://purl.obolibrary.org/obo/SO_0000001>))
+Declaration(Class(<http://purl.obolibrary.org/obo/SO_0000110>))
+Declaration(Class(<http://purl.obolibrary.org/obo/SO_0001411>))
+Declaration(Class(<http://purl.obolibrary.org/obo/SO_0002357>))
 Declaration(AnnotationProperty(<http://purl.obolibrary.org/obo/IAO_0000115>))
 Declaration(AnnotationProperty(<http://purl.org/dc/elements/1.1/source>))
 ############################
@@ -21,6 +25,30 @@ Declaration(AnnotationProperty(<http://purl.org/dc/elements/1.1/source>))
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/IAO_0000115> "definition")
 
+
+
+############################
+#   Classes
+############################
+
+# Class: <http://purl.obolibrary.org/obo/SO_0000001> (region)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/SO_0000001> "region")
+SubClassOf(<http://purl.obolibrary.org/obo/SO_0000001> <http://purl.obolibrary.org/obo/SO_0000110>)
+
+# Class: <http://purl.obolibrary.org/obo/SO_0000110> (sequence_feature)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/SO_0000110> "sequence_feature")
+
+# Class: <http://purl.obolibrary.org/obo/SO_0001411> (biological_region)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/SO_0001411> "biological_region")
+SubClassOf(<http://purl.obolibrary.org/obo/SO_0001411> <http://purl.obolibrary.org/obo/SO_0000001>)
+
+# Class: <http://purl.obolibrary.org/obo/SO_0002357> (biosynthetic_gene_cluster)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/SO_0002357> "biosynthetic_gene_cluster")
+SubClassOf(<http://purl.obolibrary.org/obo/SO_0002357> <http://purl.obolibrary.org/obo/SO_0001411>)
 
 
 )

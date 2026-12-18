@@ -39,6 +39,9 @@ import_group:
     - id: po
     - id: so
     - id: ro
+    # PSI-MS: the acquisition parameters the metabolomics pilots record
+    # (polarity, scan window, collision energy, instrument model).
+    - id: ms
 robot_report:
   use_base_iris: true
   fail_on: ERROR
