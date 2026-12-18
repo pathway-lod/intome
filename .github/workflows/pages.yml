@@ -57,6 +57,22 @@ jobs:
           pip install --quiet mkdocs mkdocs-material
           mkdocs build --config-file mkdocs.yaml --site-dir _mkdocs
 
+      - name: Build the ontology release
+        run: |
+          # src/ontology/intome.owl is a build product and is gitignored, so it
+          # has to be produced here. This merges the edit file with its import
+          # closure, resolving the import IRIs through ODK's catalog -- it is NOT
+          # the full `make prepare_release` pipeline (no reasoning step, no
+          # base/simple variants). Enough to publish a resolvable namespace;
+          # revisit before tagging a release people will reason over.
+          cd src/ontology
+          robot --catalog catalog-v001.xml \
+            merge --input intome-edit.owl --collapse-import-closure true \
+            annotate --ontology-iri https://w3id.org/intome/intome.owl \
+                     --version-iri "https://w3id.org/intome/${{ steps.v.outputs.version }}/intome.owl" \
+            --output intome.owl
+          ls -l intome.owl
+
       - name: Build the site
         run: |
           mkdir -p _site
