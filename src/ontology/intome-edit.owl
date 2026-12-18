@@ -27,6 +27,9 @@ Annotation(dcterms:title "IntOmE: Integrative Omics Evidence")
 
 
 Declaration(Class(<https://w3id.org/intome/INTOME_0000000>))
+Declaration(Class(<https://w3id.org/intome/INTOME_0000001>))
+Declaration(Class(<https://w3id.org/intome/INTOME_0000002>))
+Declaration(ObjectProperty(<https://w3id.org/intome/INTOME_0000003>))
 Declaration(AnnotationProperty(dcterms:description))
 Declaration(AnnotationProperty(dcterms:license))
 Declaration(AnnotationProperty(dcterms:title))
@@ -46,6 +49,27 @@ AnnotationAssertion(rdfs:label dcterms:title "title")
 # Class: <https://w3id.org/intome/INTOME_0000000> (root node)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/intome/INTOME_0000000> "root node"@en)
+
+# Class: <https://w3id.org/intome/INTOME_0000001> (claim)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/intome/INTOME_0000001> "claim"@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://w3id.org/intome/INTOME_0000001> "A statement about a plant pathway that carries evidence and is anchored to the curated graph."@en)
+SubClassOf(<https://w3id.org/intome/INTOME_0000001> <http://purl.obolibrary.org/obo/IAO_0000030>)
+
+# Class: <https://w3id.org/intome/INTOME_0000002> (run)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/intome/INTOME_0000002> "run"@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://w3id.org/intome/INTOME_0000002> "One execution of software over named input data, with version."@en)
+SubClassOf(<https://w3id.org/intome/INTOME_0000002> <http://purl.obolibrary.org/obo/COB_0000035>)
+
+############################
+#   Object Properties
+############################
+
+# Object Property: <https://w3id.org/intome/INTOME_0000003> (part of dataset)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/intome/INTOME_0000003> "part of dataset"@en)
+SubObjectPropertyOf(<https://w3id.org/intome/INTOME_0000003> <http://purl.obolibrary.org/obo/BFO_0000050>)
 
 
 )

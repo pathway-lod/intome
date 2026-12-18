@@ -59,6 +59,24 @@ rewrites.
 The namespace document is in `namespace/`, not `docs/`, because mkdocs builds
 `docs/` and would overwrite `index.html` with its own.
 
+## Identifiers
+
+Terms are OBO-style numeric: `https://w3id.org/intome/INTOME_NNNNNNN`, 7 digits,
+with the human-readable name carried as `rdfs:label`. The range allocated to the
+ontology creator in `src/ontology/intome-idranges.owl` is 0--999999. This matches
+the ontologies IntOmE imports from and keeps ROBOT's OBO checks and SSSOM
+mappings usable. The earlier `intome-seed.ttl` used readable names such as
+`intome:Claim`; that convention was **not** adopted, and the file is kept only as
+a record of the placements.
+
+A term that IntOmE depends on is listed in the `imports/<id>_terms.txt` of the
+ontology that **actually declares** it, which is not always the one its prefix
+names. `BFO:0000050` (*part of*) is the example: it is absent from the BFO
+release and maintained in RO, so it is requested in `ro_terms.txt`, and
+`bfo_terms.txt` is empty until a real BFO class is used. Without the explicit
+request a term can still appear, pulled in as a side effect of another
+ontology's extraction -- which works until that extraction changes.
+
 ## Rebuilding the ODK project
 
 The project was seeded on 18 December 2026 and the generated build system is
@@ -97,13 +115,12 @@ cd src/ontology && sh run.sh make all_imports
 
 ## What is not done
 
-1. **Only 3 of the 16 local placements are in the ontology** -- *claim* under
-   `IAO:0000030`, *run* under `COB:0000035`, *part of dataset* under
-   `BFO:0000050`, and they are still only in `intome-seed.ttl`, not yet carried
-   into `intome-edit.owl`. The other 13 must come from the specification and
-   **must not be invented**.
-2. **The import modules are stubs.** `make all_imports` has not been run, so no
-   imported term resolves yet.
+1. **Only 3 of the 16 local placements are in the ontology** -- `INTOME_0000001`
+   *claim* under `IAO:0000030`, `INTOME_0000002` *run* under `COB:0000035`, and
+   `INTOME_0000003` *part of dataset* under `BFO:0000050`. The other 13 must come
+   from the specification and **must not be invented**.
+2. **`INTOME_0000000` is still ODK's placeholder root node.** Decide whether to
+   delete it or make it a real root.
 3. **Pages is not enabled** on the repository, so no site exists and the w3id
    pull request cannot be opened -- a reviewer checks that the target resolves.
 4. **The media type that Pages serves `.ttl` with is unverified.** It may be
