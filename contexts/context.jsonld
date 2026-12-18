@@ -1,0 +1,74 @@
+{
+  "@context": {
+    "@version": 1.1,
+
+    "intome": "https://w3id.org/intome/",
+    "bfo": "http://purl.obolibrary.org/obo/BFO_",
+    "cheminf": "http://semanticscience.org/resource/CHEMINF_",
+    "dcterms": "http://purl.org/dc/terms/",
+    "eco": "http://purl.obolibrary.org/obo/ECO_",
+    "efo": "http://www.ebi.ac.uk/efo/EFO_",
+    "ms": "http://purl.obolibrary.org/obo/MS_",
+    "msio": "http://purl.obolibrary.org/obo/MSIO_",
+    "obi": "http://purl.obolibrary.org/obo/OBI_",
+    "po": "http://purl.obolibrary.org/obo/PO_",
+    "prov": "http://www.w3.org/ns/prov#",
+    "ro": "http://purl.obolibrary.org/obo/RO_",
+    "sio": "http://semanticscience.org/resource/SIO_",
+    "so": "http://purl.obolibrary.org/obo/SO_",
+    "stato": "http://purl.obolibrary.org/obo/STATO_",
+    "swo": "http://www.ebi.ac.uk/swo/SWO_",
+    "wp": "http://vocabularies.wikipathways.org/wp#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+
+    "id": "@id",
+    "type": "@type",
+
+    "Claim": "intome:INTOME_0000001",
+    "Run": "intome:INTOME_0000002",
+    "partOfDataset": { "@id": "intome:INTOME_0000003", "@type": "@id" },
+
+    "hasEvidence": { "@id": "sio:000772", "@type": "@id" },
+    "refersTo": { "@id": "sio:000628", "@type": "@id" },
+    "references": { "@id": "dcterms:references", "@type": "@id" },
+    "hasPart": { "@id": "bfo:0000051", "@type": "@id" },
+    "overlaps": { "@id": "ro:0002131", "@type": "@id" },
+
+    "wasGeneratedBy": { "@id": "prov:wasGeneratedBy", "@type": "@id" },
+    "used": { "@id": "prov:used", "@type": "@id" },
+    "version": { "@id": "swo:0004000" },
+
+    "evidenceType": { "@id": "@type", "@type": "@vocab" },
+    "evidence": "eco:0000000",
+    "experimentalEvidence": "eco:0000006",
+    "directAssayEvidence": "eco:0000314",
+    "expressionPatternEvidence": "eco:0000270",
+    "sequenceOrthologyEvidence": "eco:0000266",
+    "authorStatementEvidence": "eco:0000304",
+    "curatorInference": "eco:0000305",
+    "computationalEvidenceManual": "eco:0007668",
+    "computationalEvidenceAutomatic": "eco:0007669",
+
+    "organism": { "@id": "wp:organism", "@type": "@id" },
+    "plantStructure": { "@id": "po:0009011", "@type": "@id" },
+    "replicate": "efo:0000683",
+    "biosyntheticGeneCluster": "so:0002357",
+
+    "inchikey": { "@id": "cheminf:000059" },
+    "identificationConfidenceLevel": { "@id": "ms:1002896" },
+    "retentionTime": { "@id": "ms:1000894", "@type": "xsd:double" },
+    "scanPolarity": { "@id": "ms:1000465" },
+    "adductIon": { "@id": "ms:1000353" },
+    "instrumentModel": { "@id": "ms:1000031" },
+    "peakArea": { "@id": "msio:0000191", "@type": "xsd:double" },
+
+    "pValue": { "@id": "obi:0000175", "@type": "xsd:double" },
+    "spearman": { "@id": "stato:0000201", "@type": "xsd:double" },
+    "pearson": { "@id": "stato:0000280", "@type": "xsd:double" },
+    "zScore": { "@id": "stato:0000104", "@type": "xsd:double" },
+    "tpm": { "@id": "stato:0000589", "@type": "xsd:double" },
+    "readCount": { "@id": "stato:0000064", "@type": "xsd:integer" },
+
+    "generatedAtTime": { "@id": "prov:generatedAtTime", "@type": "xsd:dateTime" }
+  }
+}

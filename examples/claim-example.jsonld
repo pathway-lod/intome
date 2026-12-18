@@ -1,0 +1,21 @@
+{
+  "@context": "https://w3id.org/intome/contexts/context.jsonld",
+  "id": "https://example.org/claim/1",
+  "type": "Claim",
+  "refersTo": "https://identifiers.org/uniprot:Q9FF18",
+  "organism": "http://purl.obolibrary.org/obo/NCBITaxon_4081",
+  "references": "https://doi.org/10.1038/s41586-025-00000-0",
+  "hasEvidence": {
+    "id": "https://example.org/evidence/1",
+    "type": "directAssayEvidence",
+    "spearman": 0.81,
+    "pValue": 0.0004,
+    "wasGeneratedBy": {
+      "id": "https://example.org/run/1",
+      "type": "Run",
+      "version": "2.1.0",
+      "generatedAtTime": "2026-12-18T09:00:00Z",
+      "used": "https://www.ebi.ac.uk/metabolights/MTBLS1234"
+    }
+  }
+}

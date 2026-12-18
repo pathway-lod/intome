@@ -93,7 +93,8 @@ jobs:
       - name: Check every path the w3id rules expect
         run: |
           # Fail here rather than let the namespace 404 in public.
-          for f in index.html intome.ttl intome.jsonld intome.rdf intome.nt intome.owl; do
+          for f in index.html intome.ttl intome.jsonld intome.rdf intome.nt intome.owl \
+                   contexts/context.jsonld examples/claim-example.jsonld; do
             test -s "_site/$f" || { echo "missing _site/$f"; exit 1; }
           done
           test -d "_site/releases/${{ steps.v.outputs.version }}" || exit 1

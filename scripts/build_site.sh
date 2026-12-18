@@ -45,6 +45,13 @@ for imp in src/ontology/imports/*_import.owl; do
   cp "$imp" "$OUT/intome/imports/$(basename "$imp")"
 done
 
+# The JSON-LD contexts and the worked examples, which records cite by IRI:
+# https://w3id.org/intome/contexts/context.jsonld resolves through the w3id term
+# catch-all to /contexts/context.jsonld here.
+mkdir -p "$OUT/contexts" "$OUT/examples"
+cp contexts/*.jsonld "$OUT/contexts/"
+cp examples/*.jsonld "$OUT/examples/"
+
 # One page per term, at /<LocalID>/index.html so that a static host answers the
 # .htaccess term catch-all without server rules.
 python3 scripts/make_term_pages.py "$OUT/intome.nt" "$OUT" "$VERSION"
