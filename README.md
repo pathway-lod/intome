@@ -87,9 +87,23 @@ edit file.
    `curl -sI https://pathway-lod.github.io/intome/intome.ttl`. If it matters to a
    consumer, that is the one real argument for institutional hosting — and w3id
    makes switching to it a one-line change.
-5. **No licence file**, though the ODK config and namespace document both state
-   CC BY 4.0. Add `LICENSE` before the first release.
+5. **Authorship is provisional.** `CITATION.cff` carries the three co-leads of
+   ELIXIR BioHackathon Europe 2026 Project 3, in the order
+   `lod-pathways-community` lists them. Confirm with each person, and settle
+   order, before the first release.
 
-## Licence
+## Licence and citation
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The ontology is released under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); `LICENSE` holds the
+canonical legal text as published by Creative Commons.
+
+Note that the BioHackathon repository `lod-pathways-community` is **MIT**, which
+suits code. CC BY 4.0 is the convention for an ontology, and is what the ODK
+configuration and the namespace document already declare, so that is what is
+used here. If a coauthor would rather the two repositories matched, that is a
+decision to take before the first release, not after.
+
+`CITATION.cff` carries the citation metadata. `version`, `date-released` and the
+Zenodo DOI are filled in at the first release; the BioHackathon repository's own
+DOI must not be reused, since it identifies that deposit rather than this one.

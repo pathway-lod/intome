@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use IntOmE, please cite it using these metadata."
+title: "IntOmE: Integrative Omics Evidence"
+abstract: >-
+  An integrative, BFO-rooted ontology for multi-omics evidence in plant
+  specialized metabolism. Every local and reused term resolves to a single
+  hierarchy rooted in the Basic Formal Ontology, so that evidence deposited by
+  different contributors can be combined and queried. Developed in ELIXIR
+  BioHackathon Europe 2026 Project 3, "Developing Open Standards for a Semantic
+  Framework in Plant Specialized Metabolism".
+type: dataset
+# Authorship follows ELIXIR BioHackathon Europe 2026 Project 3 (the co-leads of
+# lod-pathways-community). Confirm with each person, and settle order, before
+# the first release -- author order here is the order that repository lists.
+authors:
+  - family-names: "Del Pup"
+    given-names: "Elena"
+    orcid: "https://orcid.org/0000-0002-9472-918X"
+    affiliation: "Wageningen University & Research"
+  - family-names: "Slenter"
+    given-names: "Denise"
+    orcid: "https://orcid.org/0000-0001-8449-1318"
+    affiliation: "Maastricht University"
+  - family-names: "Singh"
+    given-names: "Kumar Saurabh"
+    orcid: "https://orcid.org/0000-0001-8352-5897"
+    affiliation: "Maastricht University"
+license: CC-BY-4.0
+repository-code: "https://github.com/pathway-lod/intome"
+url: "https://w3id.org/intome/"
+keywords:
+  - ontology
+  - plant specialized metabolism
+  - multi-omics
+  - evidence
+  - provenance
+  - knowledge graph
+  - BFO
+# version, date-released and the Zenodo doi are filled in at the first release.
+# Do not copy the BioHackathon repository's DOI (10.5281/zenodo.24971431): that
+# identifies that deposit, not this one.
