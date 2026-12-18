@@ -29,6 +29,12 @@ PARENTS = ("http://www.w3.org/2000/01/rdf-schema#subClassOf",
 
 TRIPLE = re.compile(r'^<([^>]+)>\s+<([^>]+)>\s+(<[^>]+>|"(?:[^"\\]|\\.)*")')
 
+# Only real term identifiers get a page. The namespace also contains IRIs that
+# are not terms -- the ontology IRI https://w3id.org/intome/intome.owl is in
+# every merged release, and its local part "intome.owl" collides with the
+# published file of that name. Matching the ID convention excludes those.
+TERM_ID = re.compile(r"^INTOME_[0-9]{7}$")
+
 def main(nt: Path, out: Path, version: str) -> int:
     terms: dict[str, dict[str, list[str]]] = defaultdict(
         lambda: {"label": [], "comment": [], "parent": []})
@@ -41,7 +47,7 @@ def main(nt: Path, out: Path, version: str) -> int:
         if not subj.startswith(NS):
             continue
         local = subj[len(NS):]
-        if not local or "/" in local:
+        if not TERM_ID.match(local):
             continue
         if pred == LABEL and obj.startswith('"'):
             terms[local]["label"].append(obj[1:obj.rindex('"')])
