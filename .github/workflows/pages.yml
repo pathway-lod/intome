@@ -54,7 +54,7 @@ jobs:
           # namespace site has to win, because the w3id IRI resolves into it, so
           # docs.yml is deleted and mkdocs is built here instead, under /docs/.
           # `odk update` will recreate docs.yml -- delete it again.
-          pip install --quiet mkdocs mkdocs-material
+          pip install --quiet mkdocs mkdocs-material rdflib
           mkdocs build --config-file mkdocs.yaml --site-dir _mkdocs
 
       - name: Build the ontology release

@@ -21,11 +21,16 @@ command -v robot >/dev/null || { echo "robot not on PATH" >&2; exit 1; }
 mkdir -p "$OUT/releases/$VERSION"
 
 # The four serialisations, at the root and under the version.
+#
+# ROBOT's convert accepts only json, obo, ofn, omn, owl, owx and ttl. It has no
+# N-Triples writer, and its `json` is OBO Graphs JSON rather than JSON-LD, which
+# must not be served as application/ld+json. So ROBOT writes Turtle and RDF/XML
+# and rdflib writes N-Triples and real JSON-LD from the Turtle.
 for target in "$OUT" "$OUT/releases/$VERSION"; do
-  robot convert --input "$SRC" --format ttl    --output "$target/intome.ttl"
-  robot convert --input "$SRC" --format json   --output "$target/intome.jsonld"
-  robot convert --input "$SRC" --format owl    --output "$target/intome.rdf"
-  robot convert --input "$SRC" --format nt     --output "$target/intome.nt"
+  robot convert --input "$SRC" --format ttl --output "$target/intome.ttl"
+  robot convert --input "$SRC" --format owl --output "$target/intome.rdf"
+  python3 scripts/serialize_rdf.py "$target/intome.ttl" \
+          "$target/intome.nt" "$target/intome.jsonld"
 done
 
 # ODK sets the ontology IRI to https://w3id.org/intome/intome.owl and the import
