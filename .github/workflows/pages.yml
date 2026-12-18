@@ -90,6 +90,20 @@ jobs:
           mkdir -p _site/docs
           cp -R _mkdocs/. _site/docs/
 
+      - name: Check the committed placement pages are current
+        run: |
+          # term_placement/ is generated and committed so the pages are
+          # browsable on GitHub, which is most of their value. Regenerating it
+          # here and failing on any difference is what stops it going stale --
+          # the MIPRIMO-era pages drifted because nothing checked them.
+          python3 scripts/make_term_diagrams.py _site/intome.nt term_placement
+          git diff --exit-code -- term_placement || {
+            echo "term_placement/ is out of date: run"
+            echo "  scripts/make_term_diagrams.py <merged.nt> term_placement"
+            echo "and commit the result."
+            exit 1
+          }
+
       - name: Check every path the w3id rules expect
         run: |
           # Fail here rather than let the namespace 404 in public.
@@ -98,6 +112,7 @@ jobs:
             test -s "_site/$f" || { echo "missing _site/$f"; exit 1; }
           done
           test -d "_site/releases/${{ steps.v.outputs.version }}" || exit 1
+          test -s "_site/term_placement/index.html" || exit 1
           # Every Import(...) IRI in the edit file must resolve on the site.
           grep -o 'imports/[a-z]*_import.owl' src/ontology/intome-edit.owl \
             | sort -u | while read -r imp; do

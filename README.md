@@ -53,6 +53,8 @@ rewrites.
 | `src/ontology/Makefile`, `run.sh`, `imports/`, `src/sparql/` | build, imports and QC targets | `odk seed` |
 | `scripts/build_site.sh` | every path the w3id rules redirect to | by hand |
 | `scripts/make_term_pages.py` | one HTML page per term | by hand |
+| `scripts/make_term_diagrams.py` | one placement page per term, and `/term_placement/` | by hand |
+| `term_placement/` | the generated placement pages, committed so GitHub renders them | `make_term_diagrams.py` |
 | `namespace/index.html` | the namespace document, published as the site root | by hand |
 | `docs/`, `mkdocs.yaml` | the ODK documentation, published under `/docs/` | `odk seed` |
 | `.github/workflows/pages.yml` | build the site and the docs, deploy to Pages | by hand |
@@ -60,6 +62,12 @@ rewrites.
 
 The namespace document is in `namespace/`, not `docs/`, because mkdocs builds
 `docs/` and would overwrite `index.html` with its own.
+
+`term_placement/` is at the root and not under `docs/` for the mirror-image
+reason: mkdocs would build those pages too, and every one of them links to
+`README.md`, which mkdocs does not treat as a page, so it warned on all 25.
+The published view of them is the generated `/term_placement/index.html`, which
+draws the diagrams itself.
 
 ## Identifiers
 
@@ -128,17 +136,34 @@ cd src/ontology && sh run.sh make all_imports
    33 local properties and value sets (49 in total) that have no term yet, so a
    record needing them -- anchoring, tool scores, differential results -- cannot
    be written in full. See `contexts/README.md`. They **must not be invented**.
-2. **Pages is not enabled** on the repository, so no site exists and the w3id
-   pull request cannot be opened -- a reviewer checks that the target resolves.
-4. ~~The media type Pages serves `.ttl` with is unverified.~~ **Checked on
+2. ~~Pages is not enabled on the repository.~~ **Enabled on 18 December 2026**;
+   the site builds and deploys, and <https://pathway-lod.github.io/intome> and
+   every term page resolve.
+3. **The placement pages cover 25 terms, where the MIPRIMO-era pages covered
+   66.** This is not a regression in the generator: IntOmE's import modules seed
+   only the 16 minted terms and their 9 parents, so those 25 are the only terms
+   the ontology actually carries. The other ~41 public terms the specification
+   reuses -- most of ECO, PSI-MS and STATO -- are named in
+   `ontology_terms.csv` but have never been added to `src/ontology/imports/*_terms.txt`.
+   Until they are, IntOmE reuses them on paper only.
+4. **Three imported terms carry conflicting labels or definitions.** Several
+   modules mirror the same class from different releases of its home ontology:
+   `IAO:0000027` is *data entity* in `iao_import` and *data item* in the COB,
+   ECO, OBI and STATO modules (and has three different definitions);
+   `BFO:0000050` is *part of* and *part_of*; `OBI:0000293` is *has specified
+   input* and *has_specified_input*. `make_term_diagrams.py` prints a warning
+   for each and picks the alphabetically first so its output stays identical
+   between builds, but the duplicate `rdfs:label` assertions are a defect in the
+   release and should be resolved in the imports.
+5. ~~The media type Pages serves `.ttl` with is unverified.~~ **Checked on
    18 December 2026 and correct**: Pages serves `text/turtle`,
    `application/ld+json`, `application/rdf+xml` and `application/n-triples` for
    the four serialisations. No institutional hosting is needed on these grounds.
-5. **Authorship is provisional.** `CITATION.cff` carries the three co-leads of
+6. **Authorship is provisional.** `CITATION.cff` carries the three co-leads of
    ELIXIR BioHackathon Europe 2026 Project 3, in the order
    `lod-pathways-community` lists them. Confirm with each person, and settle
    order, before the first release.
-6. **The w3id pull request has not been opened.** The target is live now, which
+7. **The w3id pull request has not been opened.** The target is live now, which
    was the blocker, so `multiomics-prioritization/vocab/w3id/ids/intome/` can be
    contributed to `perma-id/w3id.org`. Until then
    `https://w3id.org/intome/` does not resolve, and every IRI the ontology mints

@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Term placement &mdash; IntOmE</title>
+<style>
+ body{font:16px/1.5 system-ui,sans-serif;margin:0 auto;padding:1.5rem;max-width:60rem}
+ h1{margin-bottom:.25rem} .sub{color:#555;margin-top:0}
+ .controls{position:sticky;top:0;background:#fff;padding:.75rem 0;border-bottom:1px solid #ddd}
+ input,select{font:inherit;padding:.3rem}
+ section{border-top:1px solid #eee;padding-top:1rem;margin-top:1rem}
+ section[hidden]{display:none} code{background:#f4f4f4;padding:0 .2rem}
+ dl{display:grid;grid-template-columns:max-content 1fr;gap:.2rem .75rem;margin:.5rem 0}
+ dt{font-weight:600} dd{margin:0} blockquote{border-left:3px solid #ccc;margin:.5rem 0;padding-left:.75rem;color:#333}
+</style></head><body>
+<h1>Term placement in IntOmE</h1>
+<p class="sub">One entry per term: where it sits in the hierarchy, as a diagram of
+the term and all of its ancestors. Arrows point from a term to its parent
+(<em>is a</em> for classes, <em>sub-property of</em> for relations). Generated
+from the merged ontology by <code>scripts/make_term_diagrams.py</code>; do not
+edit by hand.</p>
+<div class="controls">
+ <input id="q" type="search" placeholder="Search a term" size="28" aria-label="Search a term">
+ <select id="src" aria-label="Filter by source"><option value="">All sources</option></select>
+ <span id="count"></span>
+</div>
+<section data-name="annotates feature intome:0000013" data-source="IntOmE (new term)">
+<h2 id="INTOME_0000013">annotates feature <small>(INTOME:0000013)</small></h2>
+<dl><dt>Kind</dt><dd>relation</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000013</code></dd><dt>Parent(s)</dt><dd>IAO:0000136</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>Relates a metabolite annotation to the metabolite feature it annotates.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["annotates feature<br/>INTOME:0000013"]
+  n1["is about<br/>IAO:0000136"]
+  n0 --> n1
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section data-name="annotation tool run intome:0000010" data-source="IntOmE (new term)">
+<h2 id="INTOME_0000010">annotation tool run <small>(INTOME:0000010)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000010</code></dd><dt>Parent(s)</dt><dd>OBI:0200000, INTOME:0000007</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>A run of a metabolite annotation tool (for example SIRIUS, MS2Query, DreaMS or a GNPS library search) that proposes structures for metabolite features.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["annotation tool run<br/>INTOME:0000010"]
+  n1["completely executed planned process<br/>COB:0000035"]
+  n2["data transformation<br/>OBI:0200000"]
+  n3["entity<br/>BFO:0000001"]
+  n4["occurrent<br/>BFO:0000003"]
+  n5["planned process<br/>COB:0000082"]
+  n6["planned process<br/>OBI:0000011"]
+  n7["process<br/>BFO:0000015"]
+  n8["run<br/>INTOME:0000007"]
+  n0 --> n2
+  n0 --> n8
+  n1 --> n5
+  n1 --> n7
+  n2 --> n1
+  n2 --> n6
+  n4 --> n3
+  n5 --> n7
+  n6 --> n7
+  n7 --> n4
+  n8 --> n1
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section data-name="claim intome:0000001" data-source="IntOmE (new term)">
+<h2 id="INTOME_0000001">claim <small>(INTOME:0000001)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000001</code></dd><dt>Parent(s)</dt><dd>IAO:0000030</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>An information content entity that states a relation between biological entities or data items (for example a gene and a metabolite, or a spectral feature and a chemical structure), produced by a tool or a curator and supported by one or more evidence items.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["claim<br/>INTOME:0000001"]
+  n1["continuant<br/>BFO:0000002"]
+  n2["entity<br/>BFO:0000001"]
+  n3["generically dependent continuant<br/>BFO:0000031"]
+  n4["information content entity<br/>IAO:0000030"]
+  n0 --> n4
+  n1 --> n2
+  n3 --> n1
+  n4 --> n3
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section data-name="consensus annotation run intome:0000011" data-source="IntOmE (new term)">
+<h2 id="INTOME_0000011">consensus annotation run <small>(INTOME:0000011)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000011</code></dd><dt>Parent(s)</dt><dd>OBI:0200000, INTOME:0000007</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>A run that combines the results of several annotation tool runs into consensus metabolite annotations.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["consensus annotation run<br/>INTOME:0000011"]
+  n1["completely executed planned process<br/>COB:0000035"]
+  n2["data transformation<br/>OBI:0200000"]
+  n3["entity<br/>BFO:0000001"]
+  n4["occurrent<br/>BFO:0000003"]
+  n5["planned process<br/>COB:0000082"]
+  n6["planned process<br/>OBI:0000011"]
+  n7["process<br/>BFO:0000015"]
+  n8["run<br/>INTOME:0000007"]
+  n0 --> n2
+  n0 --> n8
+  n1 --> n5
+  n1 --> n7
+  n2 --> n1
+  n2 --> n6
+  n4 --> n3
+  n5 --> n7
+  n6 --> n7
+  n7 --> n4
+  n8 --> n1
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section data-name="gene-metabolite association intome:0000002" data-source="IntOmE (new term)">
+<h2 id="INTOME_0000002">gene-metabolite association <small>(INTOME:0000002)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000002</code></dd><dt>Parent(s)</dt><dd>INTOME:0000001</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>A claim that a gene and a metabolite feature are associated, because they fall into the same functional cluster of a paired-omics analysis.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["gene-metabolite association<br/>INTOME:0000002"]
+  n1["claim<br/>INTOME:0000001"]
+  n2["continuant<br/>BFO:0000002"]
+  n3["entity<br/>BFO:0000001"]
+  n4["generically dependent continuant<br/>BFO:0000031"]
+  n5["information content entity<br/>IAO:0000030"]
+  n0 --> n1
+  n1 --> n5
+  n2 --> n3
+  n4 --> n2
+  n5 --> n4
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section data-name="has mibig match evidence intome:0000016" data-source="IntOmE (new term)">
+<h2 id="INTOME_0000016">has MIBiG match evidence <small>(INTOME:0000016)</small></h2>
+<dl><dt>Kind</dt><dd>relation</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000016</code></dd><dt>Parent(s)</dt><dd>RO:0002558</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>Relates a biosynthetic gene cluster to the evidence for its similarity to a MIBiG reference cluster, such as a KnownClusterBLAST result.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["has MIBiG match evidence<br/>INTOME:0000016"]
+  n1["has evidence<br/>RO:0002558"]
+  n2["related via evidence or inference to<br/>RO:0002616"]
+  n0 --> n1
+  n1 --> n2
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section data-name="has parameter file intome:0000015" data-source="IntOmE (new term)">
+<h2 id="INTOME_0000015">has parameter file <small>(INTOME:0000015)</small></h2>
+<dl><dt>Kind</dt><dd>relation</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000015</code></dd><dt>Parent(s)</dt><dd>OBI:0000293</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>Relates a run to the parameter file it used, for example an mzmine batch file.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["has parameter file<br/>INTOME:0000015"]
+  n1["has participant<br/>RO:0000057"]
+  n2["has specified input<br/>OBI:0000293"]
+  n0 --> n2
+  n2 --> n1
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section data-name="mass2motif intome:0000006" data-source="IntOmE (new term)">
+<h2 id="INTOME_0000006">Mass2Motif <small>(INTOME:0000006)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000006</code></dd><dt>Parent(s)</dt><dd>IAO:0000027</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>A data entity produced by an MS2LDA topic model: a set of fragment and neutral-loss m/z values, with weights, that co-occur in MS/MS spectra.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["Mass2Motif<br/>INTOME:0000006"]
+  n1["continuant<br/>BFO:0000002"]
+  n2["data entity<br/>IAO:0000027"]
+  n3["entity<br/>BFO:0000001"]
+  n4["generically dependent continuant<br/>BFO:0000031"]
+  n5["information content entity<br/>IAO:0000030"]
+  n0 --> n2
+  n1 --> n3
+  n2 --> n5
+  n4 --> n1
+  n5 --> n4
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section data-name="meantools run intome:0000009" data-source="IntOmE (new term)">
+<h2 id="INTOME_0000009">MEANtools run <small>(INTOME:0000009)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000009</code></dd><dt>Parent(s)</dt><dd>OBI:0200000, INTOME:0000007</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>A run of MEANtools that predicts links between metabolite features and genes from paired transcriptomics and metabolomics data.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["MEANtools run<br/>INTOME:0000009"]
+  n1["completely executed planned process<br/>COB:0000035"]
+  n2["data transformation<br/>OBI:0200000"]
+  n3["entity<br/>BFO:0000001"]
+  n4["occurrent<br/>BFO:0000003"]
+  n5["planned process<br/>COB:0000082"]
+  n6["planned process<br/>OBI:0000011"]
+  n7["process<br/>BFO:0000015"]
+  n8["run<br/>INTOME:0000007"]
+  n0 --> n2
+  n0 --> n8
+  n1 --> n5
+  n1 --> n7
+  n2 --> n1
+  n2 --> n6
+  n4 --> n3
+  n5 --> n7
+  n6 --> n7
+  n7 --> n4
+  n8 --> n1
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section data-name="metabolite annotation intome:0000003" data-source="IntOmE (new term)">
+<h2 id="INTOME_0000003">metabolite annotation <small>(INTOME:0000003)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000003</code></dd><dt>Parent(s)</dt><dd>INTOME:0000001</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>A claim that a metabolite feature corresponds to a given chemical structure, as proposed by an annotation tool.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["metabolite annotation<br/>INTOME:0000003"]
+  n1["claim<br/>INTOME:0000001"]
+  n2["continuant<br/>BFO:0000002"]
+  n3["entity<br/>BFO:0000001"]
+  n4["generically dependent continuant<br/>BFO:0000031"]
+  n5["information content entity<br/>IAO:0000030"]
+  n0 --> n1
+  n1 --> n5
+  n2 --> n3
+  n4 --> n2
+  n5 --> n4
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section data-name="metabolite feature intome:0000005" data-source="IntOmE (new term)">
+<h2 id="INTOME_0000005">metabolite feature <small>(INTOME:0000005)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000005</code></dd><dt>Parent(s)</dt><dd>IAO:0000109</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>A measurement datum from untargeted mass spectrometry that records one detected ion signal by its m/z value and retention time in a dataset.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["metabolite feature<br/>INTOME:0000005"]
+  n1["continuant<br/>BFO:0000002"]
+  n2["data entity<br/>IAO:0000027"]
+  n3["entity<br/>BFO:0000001"]
+  n4["generically dependent continuant<br/>BFO:0000031"]
+  n5["information content entity<br/>IAO:0000030"]
+  n6["measurement datum<br/>IAO:0000109"]
+  n0 --> n6
+  n1 --> n3
+  n2 --> n5
+  n4 --> n1
+  n5 --> n4
+  n6 --> n2
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section data-name="part of dataset intome:0000014" data-source="IntOmE (new term)">
+<h2 id="INTOME_0000014">part of dataset <small>(INTOME:0000014)</small></h2>
+<dl><dt>Kind</dt><dd>relation</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000014</code></dd><dt>Parent(s)</dt><dd>BFO:0000050</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>Relates a data item, such as a metabolite feature, to the dataset it is part of.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["part of dataset<br/>INTOME:0000014"]
+  n1["mereotopologically related to<br/>RO:0002323"]
+  n2["overlaps<br/>RO:0002131"]
+  n3["part of<br/>BFO:0000050"]
+  n0 --> n3
+  n2 --> n1
+  n3 --> n2
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section data-name="pathway membership claim intome:0000004" data-source="IntOmE (new term)">
+<h2 id="INTOME_0000004">pathway membership claim <small>(INTOME:0000004)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000004</code></dd><dt>Parent(s)</dt><dd>INTOME:0000001</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>A claim by a curator that a gene, enzyme or metabolite takes part in a given pathway.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["pathway membership claim<br/>INTOME:0000004"]
+  n1["claim<br/>INTOME:0000001"]
+  n2["continuant<br/>BFO:0000002"]
+  n3["entity<br/>BFO:0000001"]
+  n4["generically dependent continuant<br/>BFO:0000031"]
+  n5["information content entity<br/>IAO:0000030"]
+  n0 --> n1
+  n1 --> n5
+  n2 --> n3
+  n4 --> n2
+  n5 --> n4
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section data-name="plantcyc curation intome:0000012" data-source="IntOmE (new term)">
+<h2 id="INTOME_0000012">PlantCyc curation <small>(INTOME:0000012)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000012</code></dd><dt>Parent(s)</dt><dd>INTOME:0000007</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>A run in which PlantCyc curators assert pathway membership from the literature.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["PlantCyc curation<br/>INTOME:0000012"]
+  n1["completely executed planned process<br/>COB:0000035"]
+  n2["entity<br/>BFO:0000001"]
+  n3["occurrent<br/>BFO:0000003"]
+  n4["planned process<br/>COB:0000082"]
+  n5["process<br/>BFO:0000015"]
+  n6["run<br/>INTOME:0000007"]
+  n0 --> n6
+  n1 --> n4
+  n1 --> n5
+  n3 --> n2
+  n4 --> n5
+  n5 --> n3
+  n6 --> n1
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section data-name="plantismash run intome:0000008" data-source="IntOmE (new term)">
+<h2 id="INTOME_0000008">plantiSMASH run <small>(INTOME:0000008)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000008</code></dd><dt>Parent(s)</dt><dd>OBI:0200000, INTOME:0000007</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>A run of plantiSMASH that detects biosynthetic gene clusters in a plant genome.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["plantiSMASH run<br/>INTOME:0000008"]
+  n1["completely executed planned process<br/>COB:0000035"]
+  n2["data transformation<br/>OBI:0200000"]
+  n3["entity<br/>BFO:0000001"]
+  n4["occurrent<br/>BFO:0000003"]
+  n5["planned process<br/>COB:0000082"]
+  n6["planned process<br/>OBI:0000011"]
+  n7["process<br/>BFO:0000015"]
+  n8["run<br/>INTOME:0000007"]
+  n0 --> n2
+  n0 --> n8
+  n1 --> n5
+  n1 --> n7
+  n2 --> n1
+  n2 --> n6
+  n4 --> n3
+  n5 --> n7
+  n6 --> n7
+  n7 --> n4
+  n8 --> n1
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section data-name="run intome:0000007" data-source="IntOmE (new term)">
+<h2 id="INTOME_0000007">run <small>(INTOME:0000007)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IntOmE (new term)</dd><dt>IRI</dt><dd><code>https://w3id.org/intome/INTOME_0000007</code></dd><dt>Parent(s)</dt><dd>COB:0000035</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>A planned process in which a tool, a pipeline or a curator produces claims or evidence; a run records the software, its version and the input data it used.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["run<br/>INTOME:0000007"]
+  n1["completely executed planned process<br/>COB:0000035"]
+  n2["entity<br/>BFO:0000001"]
+  n3["occurrent<br/>BFO:0000003"]
+  n4["planned process<br/>COB:0000082"]
+  n5["process<br/>BFO:0000015"]
+  n0 --> n1
+  n1 --> n4
+  n1 --> n5
+  n3 --> n2
+  n4 --> n5
+  n5 --> n3
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section data-name="completely executed planned process cob:0000035" data-source="COB">
+<h2 id="COB_0000035">completely executed planned process <small>(COB:0000035)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>COB</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/COB_0000035</code></dd><dt>Parent(s)</dt><dd>COB:0000082, BFO:0000015</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+
+<pre class="mermaid">
+graph BT
+  n0["completely executed planned process<br/>COB:0000035"]
+  n1["entity<br/>BFO:0000001"]
+  n2["occurrent<br/>BFO:0000003"]
+  n3["planned process<br/>COB:0000082"]
+  n4["process<br/>BFO:0000015"]
+  n0 --> n3
+  n0 --> n4
+  n2 --> n1
+  n3 --> n4
+  n4 --> n2
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section data-name="data entity iao:0000027" data-source="IAO">
+<h2 id="IAO_0000027">data entity <small>(IAO:0000027)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IAO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/IAO_0000027</code></dd><dt>Parent(s)</dt><dd>IAO:0000030</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>An information content entity that is intended to be a truthful statement about something (modulo, e.g., measurement precision or other systematic errors) and is constructed/acquired by a method which reliably tends to produce (approximately) truthful statements.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["data entity<br/>IAO:0000027"]
+  n1["continuant<br/>BFO:0000002"]
+  n2["entity<br/>BFO:0000001"]
+  n3["generically dependent continuant<br/>BFO:0000031"]
+  n4["information content entity<br/>IAO:0000030"]
+  n0 --> n4
+  n1 --> n2
+  n3 --> n1
+  n4 --> n3
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section data-name="data transformation obi:0200000" data-source="OBI">
+<h2 id="OBI_0200000">data transformation <small>(OBI:0200000)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>OBI</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/OBI_0200000</code></dd><dt>Parent(s)</dt><dd>COB:0000035, OBI:0000011</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>A completely executed planned process that produces output data from input data.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["data transformation<br/>OBI:0200000"]
+  n1["completely executed planned process<br/>COB:0000035"]
+  n2["entity<br/>BFO:0000001"]
+  n3["occurrent<br/>BFO:0000003"]
+  n4["planned process<br/>COB:0000082"]
+  n5["planned process<br/>OBI:0000011"]
+  n6["process<br/>BFO:0000015"]
+  n0 --> n1
+  n0 --> n5
+  n1 --> n4
+  n1 --> n6
+  n3 --> n2
+  n4 --> n6
+  n5 --> n6
+  n6 --> n3
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section data-name="has evidence ro:0002558" data-source="RO">
+<h2 id="RO_0002558">has evidence <small>(RO:0002558)</small></h2>
+<dl><dt>Kind</dt><dd>relation</dd><dt>Source</dt><dd>RO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/RO_0002558</code></dd><dt>Parent(s)</dt><dd>RO:0002616</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>inverse of is evidence for</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["has evidence<br/>RO:0002558"]
+  n1["related via evidence or inference to<br/>RO:0002616"]
+  n0 --> n1
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section data-name="has specified input obi:0000293" data-source="OBI">
+<h2 id="OBI_0000293">has specified input <small>(OBI:0000293)</small></h2>
+<dl><dt>Kind</dt><dd>relation</dd><dt>Source</dt><dd>OBI</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/OBI_0000293</code></dd><dt>Parent(s)</dt><dd>RO:0000057</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>A relation between a planned process and a continuant participating in that process that is not created during  the process. The presence of the continuant during the process is explicitly specified in the plan specification which the process realizes the concretization of.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["has specified input<br/>OBI:0000293"]
+  n1["has participant<br/>RO:0000057"]
+  n0 --> n1
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section data-name="information content entity iao:0000030" data-source="IAO">
+<h2 id="IAO_0000030">information content entity <small>(IAO:0000030)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IAO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/IAO_0000030</code></dd><dt>Parent(s)</dt><dd>BFO:0000031</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>A generically dependent continuant that is about some thing.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["information content entity<br/>IAO:0000030"]
+  n1["continuant<br/>BFO:0000002"]
+  n2["entity<br/>BFO:0000001"]
+  n3["generically dependent continuant<br/>BFO:0000031"]
+  n0 --> n3
+  n1 --> n2
+  n3 --> n1
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section data-name="is about iao:0000136" data-source="IAO">
+<h2 id="IAO_0000136">is about <small>(IAO:0000136)</small></h2>
+<dl><dt>Kind</dt><dd>relation</dd><dt>Source</dt><dd>IAO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/IAO_0000136</code></dd><dt>Parent(s)</dt><dd>none asserted</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>A (currently) primitive relation that relates an information artifact to an entity.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["is about<br/>IAO:0000136"]
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section data-name="measurement datum iao:0000109" data-source="IAO">
+<h2 id="IAO_0000109">measurement datum <small>(IAO:0000109)</small></h2>
+<dl><dt>Kind</dt><dd>class</dd><dt>Source</dt><dd>IAO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/IAO_0000109</code></dd><dt>Parent(s)</dt><dd>IAO:0000027</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>A measurement datum is an information content entity that is a recording of the output of a measurement such as produced by a device.</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["measurement datum<br/>IAO:0000109"]
+  n1["continuant<br/>BFO:0000002"]
+  n2["data entity<br/>IAO:0000027"]
+  n3["entity<br/>BFO:0000001"]
+  n4["generically dependent continuant<br/>BFO:0000031"]
+  n5["information content entity<br/>IAO:0000030"]
+  n0 --> n2
+  n1 --> n3
+  n2 --> n5
+  n4 --> n1
+  n5 --> n4
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<section data-name="part of bfo:0000050" data-source="BFO">
+<h2 id="BFO_0000050">part of <small>(BFO:0000050)</small></h2>
+<dl><dt>Kind</dt><dd>relation</dd><dt>Source</dt><dd>BFO</dd><dt>IRI</dt><dd><code>http://purl.obolibrary.org/obo/BFO_0000050</code></dd><dt>Parent(s)</dt><dd>RO:0002131</dd><dt>Spreadsheet row(s)</dt><dd>—</dd></dl>
+<blockquote>a core relation that holds between a part and its whole</blockquote>
+<pre class="mermaid">
+graph BT
+  n0["part of<br/>BFO:0000050"]
+  n1["mereotopologically related to<br/>RO:0002323"]
+  n2["overlaps<br/>RO:0002131"]
+  n0 --> n2
+  n2 --> n1
+  class n0 focus
+  classDef focus stroke-width:3px
+</pre>
+</section>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+mermaid.initialize({startOnLoad:true,theme:"neutral"});
+const secs=[...document.querySelectorAll("section")],q=document.getElementById("q"),
+ src=document.getElementById("src"),count=document.getElementById("count");
+for(const s of [...new Set(secs.map(s=>s.dataset.source))].sort())
+ src.add(new Option(s,s));
+function filter(){
+ const t=q.value.toLowerCase();let n=0;
+ for(const s of secs){
+  const ok=(!t||s.dataset.name.includes(t))&&(!src.value||s.dataset.source===src.value);
+  s.hidden=!ok;n+=ok;}
+ count.textContent=` ${n} of ${secs.length} terms`;}
+q.oninput=src.onchange=filter;filter();
+</script></body></html>

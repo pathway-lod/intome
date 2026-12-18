@@ -56,4 +56,10 @@ cp examples/*.jsonld "$OUT/examples/"
 # .htaccess term catch-all without server rules.
 python3 scripts/make_term_pages.py "$OUT/intome.nt" "$OUT" "$VERSION"
 
+# One placement page per term -- the term and all of its ancestors, as a diagram
+# -- plus a single page showing all of them, at /term_placement/. Generated from
+# the merged closure, so a diagram cannot disagree with the axioms it draws.
+# Reads src/ontology/imports/*_terms.txt, so it must run from the repository root.
+python3 scripts/make_term_diagrams.py "$OUT/intome.nt" "$OUT/term_placement"
+
 echo "built $OUT for version $VERSION"
