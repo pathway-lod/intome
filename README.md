@@ -93,8 +93,11 @@ because four files are ours and not ODK's: `README.md`, the project rules
 appended to `.gitignore`, `.github/workflows/pages.yml`, and everything under
 `scripts/` and `namespace/`.
 
-**`odk seed` and `odk update` also recreate `.github/workflows/docs.yml`, which
-must be deleted again.** It pushes mkdocs to a `gh-pages` branch, and GitHub
+**`odk seed` and `odk update` recreate two things that have to be undone.**
+First, `mkdocs.yaml` is regenerated with the title unquoted --- and the title
+contains a colon, so `site_name: IntOmE: Integrative Omics Evidence` is invalid
+YAML and fails the build. Requote it. Second, `.github/workflows/docs.yml` comes
+back and must be deleted again: It pushes mkdocs to a `gh-pages` branch, and GitHub
 Pages takes its content either from a branch or from Actions, never both. The
 namespace site has to be the one that wins, because the w3id IRI resolves into
 it, so `pages.yml` builds the mkdocs documentation itself and publishes it under
@@ -133,7 +136,10 @@ cd src/ontology && sh run.sh make all_imports
    ELIXIR BioHackathon Europe 2026 Project 3, in the order
    `lod-pathways-community` lists them. Confirm with each person, and settle
    order, before the first release.
-6. **Nothing has been built or deployed.** Neither workflow has ever run.
+6. **Nothing is deployed yet.** The `pages` build job is green -- it builds the
+   release, the four serialisations, the term pages and the documentation, and
+   checks every path the w3id rules expect -- but the deploy step needs Pages set
+   to **Source: GitHub Actions** in the repository settings.
 
 ## Licence and citation
 
