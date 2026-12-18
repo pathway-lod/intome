@@ -9,8 +9,10 @@ not the GitHub Pages URL. Those are hosting; the IRI is the identifier, and it i
 served through [w3id.org](https://w3id.org/) so that hosting can change without
 breaking anything already published.
 
-**Status: scaffold, drafted 17 December 2026.** Not released, and the IRI does
-not resolve yet. See *What is not done* below before relying on anything here.
+**Status: pre-release.** The site is published and the files resolve at
+`https://pathway-lod.github.io/intome/` as of 18 December 2026, but
+`https://w3id.org/intome/` does not redirect to it yet, and the ontology carries
+3 of its 16 local terms. See *What is not done* before relying on anything here.
 
 ## How the pieces fit
 
@@ -126,20 +128,19 @@ cd src/ontology && sh run.sh make all_imports
    delete it or make it a real root.
 3. **Pages is not enabled** on the repository, so no site exists and the w3id
    pull request cannot be opened -- a reviewer checks that the target resolves.
-4. **The media type that Pages serves `.ttl` with is unverified.** It may be
-   `application/octet-stream` rather than `text/turtle`, since `.ttl` is not in
-   its known-types list. Check on first deploy with
-   `curl -sI https://pathway-lod.github.io/intome/intome.ttl`. If it matters to a
-   consumer, that is the one real argument for institutional hosting -- and w3id
-   makes switching to it a one-line change.
+4. ~~The media type Pages serves `.ttl` with is unverified.~~ **Checked on
+   18 December 2026 and correct**: Pages serves `text/turtle`,
+   `application/ld+json`, `application/rdf+xml` and `application/n-triples` for
+   the four serialisations. No institutional hosting is needed on these grounds.
 5. **Authorship is provisional.** `CITATION.cff` carries the three co-leads of
    ELIXIR BioHackathon Europe 2026 Project 3, in the order
    `lod-pathways-community` lists them. Confirm with each person, and settle
    order, before the first release.
-6. **Nothing is deployed yet.** The `pages` build job is green -- it builds the
-   release, the four serialisations, the term pages and the documentation, and
-   checks every path the w3id rules expect -- but the deploy step needs Pages set
-   to **Source: GitHub Actions** in the repository settings.
+6. **The w3id pull request has not been opened.** The target is live now, which
+   was the blocker, so `multiomics-prioritization/vocab/w3id/ids/intome/` can be
+   contributed to `perma-id/w3id.org`. Until then
+   `https://w3id.org/intome/` does not resolve, and every IRI the ontology mints
+   is only reachable at the Pages URL.
 
 ## Licence and citation
 
