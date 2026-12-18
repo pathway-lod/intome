@@ -26,10 +26,23 @@ Annotation(dcterms:license <https://creativecommons.org/licenses/by/4.0/>)
 Annotation(dcterms:title "IntOmE: Integrative Omics Evidence")
 
 
-Declaration(Class(<https://w3id.org/intome/INTOME_0000000>))
+Declaration(AnnotationProperty(<http://purl.obolibrary.org/obo/IAO_0000115>))
 Declaration(Class(<https://w3id.org/intome/INTOME_0000001>))
 Declaration(Class(<https://w3id.org/intome/INTOME_0000002>))
-Declaration(ObjectProperty(<https://w3id.org/intome/INTOME_0000003>))
+Declaration(Class(<https://w3id.org/intome/INTOME_0000003>))
+Declaration(Class(<https://w3id.org/intome/INTOME_0000004>))
+Declaration(Class(<https://w3id.org/intome/INTOME_0000005>))
+Declaration(Class(<https://w3id.org/intome/INTOME_0000006>))
+Declaration(Class(<https://w3id.org/intome/INTOME_0000007>))
+Declaration(Class(<https://w3id.org/intome/INTOME_0000008>))
+Declaration(Class(<https://w3id.org/intome/INTOME_0000009>))
+Declaration(Class(<https://w3id.org/intome/INTOME_0000010>))
+Declaration(Class(<https://w3id.org/intome/INTOME_0000011>))
+Declaration(Class(<https://w3id.org/intome/INTOME_0000012>))
+Declaration(ObjectProperty(<https://w3id.org/intome/INTOME_0000013>))
+Declaration(ObjectProperty(<https://w3id.org/intome/INTOME_0000014>))
+Declaration(ObjectProperty(<https://w3id.org/intome/INTOME_0000015>))
+Declaration(ObjectProperty(<https://w3id.org/intome/INTOME_0000016>))
 Declaration(AnnotationProperty(dcterms:description))
 Declaration(AnnotationProperty(dcterms:license))
 Declaration(AnnotationProperty(dcterms:title))
@@ -46,30 +59,108 @@ AnnotationAssertion(rdfs:label dcterms:title "title")
 #   Classes
 ############################
 
-# Class: <https://w3id.org/intome/INTOME_0000000> (root node)
-
-AnnotationAssertion(rdfs:label <https://w3id.org/intome/INTOME_0000000> "root node"@en)
-
 # Class: <https://w3id.org/intome/INTOME_0000001> (claim)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/intome/INTOME_0000001> "claim"@en)
-AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://w3id.org/intome/INTOME_0000001> "A statement about a plant pathway that carries evidence and is anchored to the curated graph."@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://w3id.org/intome/INTOME_0000001> "An information content entity that states a relation between biological entities or data items (for example a gene and a metabolite, or a spectral feature and a chemical structure), produced by a tool or a curator and supported by one or more evidence items."@en)
 SubClassOf(<https://w3id.org/intome/INTOME_0000001> <http://purl.obolibrary.org/obo/IAO_0000030>)
 
-# Class: <https://w3id.org/intome/INTOME_0000002> (run)
+# Class: <https://w3id.org/intome/INTOME_0000002> (gene-metabolite association)
 
-AnnotationAssertion(rdfs:label <https://w3id.org/intome/INTOME_0000002> "run"@en)
-AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://w3id.org/intome/INTOME_0000002> "One execution of software over named input data, with version."@en)
-SubClassOf(<https://w3id.org/intome/INTOME_0000002> <http://purl.obolibrary.org/obo/COB_0000035>)
+AnnotationAssertion(rdfs:label <https://w3id.org/intome/INTOME_0000002> "gene-metabolite association"@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://w3id.org/intome/INTOME_0000002> "A claim that a gene and a metabolite feature are associated, because they fall into the same functional cluster of a paired-omics analysis."@en)
+SubClassOf(<https://w3id.org/intome/INTOME_0000002> <https://w3id.org/intome/INTOME_0000001>)
+
+# Class: <https://w3id.org/intome/INTOME_0000003> (metabolite annotation)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/intome/INTOME_0000003> "metabolite annotation"@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://w3id.org/intome/INTOME_0000003> "A claim that a metabolite feature corresponds to a given chemical structure, as proposed by an annotation tool."@en)
+SubClassOf(<https://w3id.org/intome/INTOME_0000003> <https://w3id.org/intome/INTOME_0000001>)
+
+# Class: <https://w3id.org/intome/INTOME_0000004> (pathway membership claim)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/intome/INTOME_0000004> "pathway membership claim"@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://w3id.org/intome/INTOME_0000004> "A claim by a curator that a gene, enzyme or metabolite takes part in a given pathway."@en)
+SubClassOf(<https://w3id.org/intome/INTOME_0000004> <https://w3id.org/intome/INTOME_0000001>)
+
+# Class: <https://w3id.org/intome/INTOME_0000005> (metabolite feature)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/intome/INTOME_0000005> "metabolite feature"@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://w3id.org/intome/INTOME_0000005> "A measurement datum from untargeted mass spectrometry that records one detected ion signal by its m/z value and retention time in a dataset."@en)
+SubClassOf(<https://w3id.org/intome/INTOME_0000005> <http://purl.obolibrary.org/obo/IAO_0000109>)
+
+# Class: <https://w3id.org/intome/INTOME_0000006> (Mass2Motif)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/intome/INTOME_0000006> "Mass2Motif"@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://w3id.org/intome/INTOME_0000006> "A data entity produced by an MS2LDA topic model: a set of fragment and neutral-loss m/z values, with weights, that co-occur in MS/MS spectra."@en)
+SubClassOf(<https://w3id.org/intome/INTOME_0000006> <http://purl.obolibrary.org/obo/IAO_0000027>)
+
+# Class: <https://w3id.org/intome/INTOME_0000007> (run)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/intome/INTOME_0000007> "run"@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://w3id.org/intome/INTOME_0000007> "A planned process in which a tool, a pipeline or a curator produces claims or evidence; a run records the software, its version and the input data it used."@en)
+SubClassOf(<https://w3id.org/intome/INTOME_0000007> <http://purl.obolibrary.org/obo/COB_0000035>)
+
+# Class: <https://w3id.org/intome/INTOME_0000008> (plantiSMASH run)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/intome/INTOME_0000008> "plantiSMASH run"@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://w3id.org/intome/INTOME_0000008> "A run of plantiSMASH that detects biosynthetic gene clusters in a plant genome."@en)
+SubClassOf(<https://w3id.org/intome/INTOME_0000008> <http://purl.obolibrary.org/obo/OBI_0200000>)
+SubClassOf(<https://w3id.org/intome/INTOME_0000008> <https://w3id.org/intome/INTOME_0000007>)
+
+# Class: <https://w3id.org/intome/INTOME_0000009> (MEANtools run)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/intome/INTOME_0000009> "MEANtools run"@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://w3id.org/intome/INTOME_0000009> "A run of MEANtools that predicts links between metabolite features and genes from paired transcriptomics and metabolomics data."@en)
+SubClassOf(<https://w3id.org/intome/INTOME_0000009> <http://purl.obolibrary.org/obo/OBI_0200000>)
+SubClassOf(<https://w3id.org/intome/INTOME_0000009> <https://w3id.org/intome/INTOME_0000007>)
+
+# Class: <https://w3id.org/intome/INTOME_0000010> (annotation tool run)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/intome/INTOME_0000010> "annotation tool run"@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://w3id.org/intome/INTOME_0000010> "A run of a metabolite annotation tool (for example SIRIUS, MS2Query, DreaMS or a GNPS library search) that proposes structures for metabolite features."@en)
+SubClassOf(<https://w3id.org/intome/INTOME_0000010> <http://purl.obolibrary.org/obo/OBI_0200000>)
+SubClassOf(<https://w3id.org/intome/INTOME_0000010> <https://w3id.org/intome/INTOME_0000007>)
+
+# Class: <https://w3id.org/intome/INTOME_0000011> (consensus annotation run)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/intome/INTOME_0000011> "consensus annotation run"@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://w3id.org/intome/INTOME_0000011> "A run that combines the results of several annotation tool runs into consensus metabolite annotations."@en)
+SubClassOf(<https://w3id.org/intome/INTOME_0000011> <http://purl.obolibrary.org/obo/OBI_0200000>)
+SubClassOf(<https://w3id.org/intome/INTOME_0000011> <https://w3id.org/intome/INTOME_0000007>)
+
+# Class: <https://w3id.org/intome/INTOME_0000012> (PlantCyc curation)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/intome/INTOME_0000012> "PlantCyc curation"@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://w3id.org/intome/INTOME_0000012> "A run in which PlantCyc curators assert pathway membership from the literature."@en)
+SubClassOf(<https://w3id.org/intome/INTOME_0000012> <https://w3id.org/intome/INTOME_0000007>)
 
 ############################
 #   Object Properties
 ############################
 
-# Object Property: <https://w3id.org/intome/INTOME_0000003> (part of dataset)
+# Object Property: <https://w3id.org/intome/INTOME_0000013> (annotates feature)
 
-AnnotationAssertion(rdfs:label <https://w3id.org/intome/INTOME_0000003> "part of dataset"@en)
-SubObjectPropertyOf(<https://w3id.org/intome/INTOME_0000003> <http://purl.obolibrary.org/obo/BFO_0000050>)
+AnnotationAssertion(rdfs:label <https://w3id.org/intome/INTOME_0000013> "annotates feature"@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://w3id.org/intome/INTOME_0000013> "Relates a metabolite annotation to the metabolite feature it annotates."@en)
+SubObjectPropertyOf(<https://w3id.org/intome/INTOME_0000013> <http://purl.obolibrary.org/obo/IAO_0000136>)
 
+# Object Property: <https://w3id.org/intome/INTOME_0000014> (part of dataset)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/intome/INTOME_0000014> "part of dataset"@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://w3id.org/intome/INTOME_0000014> "Relates a data item, such as a metabolite feature, to the dataset it is part of."@en)
+SubObjectPropertyOf(<https://w3id.org/intome/INTOME_0000014> <http://purl.obolibrary.org/obo/BFO_0000050>)
+
+# Object Property: <https://w3id.org/intome/INTOME_0000015> (has parameter file)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/intome/INTOME_0000015> "has parameter file"@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://w3id.org/intome/INTOME_0000015> "Relates a run to the parameter file it used, for example an mzmine batch file."@en)
+SubObjectPropertyOf(<https://w3id.org/intome/INTOME_0000015> <http://purl.obolibrary.org/obo/OBI_0000293>)
+
+# Object Property: <https://w3id.org/intome/INTOME_0000016> (has MIBiG match evidence)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/intome/INTOME_0000016> "has MIBiG match evidence"@en)
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <https://w3id.org/intome/INTOME_0000016> "Relates a biosynthetic gene cluster to the evidence for its similarity to a MIBiG reference cluster, such as a KnownClusterBLAST result."@en)
+SubObjectPropertyOf(<https://w3id.org/intome/INTOME_0000016> <http://purl.obolibrary.org/obo/RO_0002558>)
 
 )

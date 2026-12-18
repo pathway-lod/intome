@@ -64,7 +64,11 @@ The namespace document is in `namespace/`, not `docs/`, because mkdocs builds
 ## Identifiers
 
 Terms are OBO-style numeric: `https://w3id.org/intome/INTOME_NNNNNNN`, 7 digits,
-with the human-readable name carried as `rdfs:label`. The range allocated to the
+with the human-readable name carried as `rdfs:label`. **The numbers are the ones
+the term-placement table assigns** (`MIPRIMO_NNNNNNN` there, under the project's
+former working name), so `INTOME_0000007` is *run* and `INTOME_0000014` is *part
+of dataset*. Do not renumber: the table is the source and the pages at
+`lod-pathways-community/specification/term_placement/` are generated from it. The range allocated to the
 ontology creator in `src/ontology/intome-idranges.owl` is 0--999999. This matches
 the ontologies IntOmE imports from and keeps ROBOT's OBO checks and SSSOM
 mappings usable. The earlier `intome-seed.ttl` used readable names such as
@@ -120,13 +124,11 @@ cd src/ontology && sh run.sh make all_imports
 
 ## What is not done
 
-1. **Only 3 of the 16 local placements are in the ontology** -- `INTOME_0000001`
-   *claim* under `IAO:0000030`, `INTOME_0000002` *run* under `COB:0000035`, and
-   `INTOME_0000003` *part of dataset* under `BFO:0000050`. The other 13 must come
-   from the specification and **must not be invented**.
-2. **`INTOME_0000000` is still ODK's placeholder root node.** Decide whether to
-   delete it or make it a real root.
-3. **Pages is not enabled** on the repository, so no site exists and the w3id
+1. **Only the 16 placed terms are minted.** The specification records a further
+   33 local properties and value sets (49 in total) that have no term yet, so a
+   record needing them -- anchoring, tool scores, differential results -- cannot
+   be written in full. See `contexts/README.md`. They **must not be invented**.
+2. **Pages is not enabled** on the repository, so no site exists and the w3id
    pull request cannot be opened -- a reviewer checks that the target resolves.
 4. ~~The media type Pages serves `.ttl` with is unverified.~~ **Checked on
    18 December 2026 and correct**: Pages serves `text/turtle`,

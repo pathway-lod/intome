@@ -100,11 +100,13 @@ Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002448>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002449>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002450>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002464>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002472>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002481>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002500>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002501>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002502>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002506>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002558>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002559>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002563>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002564>))
@@ -116,6 +118,7 @@ Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002596>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002597>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002598>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002608>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002616>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002629>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002630>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0004031>))
@@ -713,6 +716,14 @@ ObjectPropertyRange(<http://purl.obolibrary.org/obo/RO_0002450> <http://purl.obo
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0002464> "helper property (not for use in curation)")
 
+# Object Property: <http://purl.obolibrary.org/obo/RO_0002472> (is evidence for)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/RO_0002472> "A relationship between a piece of evidence a and some entity b, where b is  an information content entity, material entity or process, and 
+the a supports either the existence of b, or the truth value of b.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0002472> "is evidence for")
+SubObjectPropertyOf(<http://purl.obolibrary.org/obo/RO_0002472> <http://purl.obolibrary.org/obo/RO_0002616>)
+InverseObjectProperties(<http://purl.obolibrary.org/obo/RO_0002472> <http://purl.obolibrary.org/obo/RO_0002558>)
+
 # Object Property: <http://purl.obolibrary.org/obo/RO_0002481> (is kinase activity)
 
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0002481> "is kinase activity")
@@ -743,6 +754,12 @@ AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0002506> "caus
 SubObjectPropertyOf(<http://purl.obolibrary.org/obo/RO_0002506> <http://purl.obolibrary.org/obo/RO_0002410>)
 ObjectPropertyDomain(<http://purl.obolibrary.org/obo/RO_0002506> <http://purl.obolibrary.org/obo/BFO_0000002>)
 ObjectPropertyRange(<http://purl.obolibrary.org/obo/RO_0002506> <http://purl.obolibrary.org/obo/BFO_0000002>)
+
+# Object Property: <http://purl.obolibrary.org/obo/RO_0002558> (has evidence)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/RO_0002558> "inverse of is evidence for")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0002558> "has evidence")
+SubObjectPropertyOf(<http://purl.obolibrary.org/obo/RO_0002558> <http://purl.obolibrary.org/obo/RO_0002616>)
 
 # Object Property: <http://purl.obolibrary.org/obo/RO_0002559> (causally influenced by)
 
@@ -813,6 +830,10 @@ SubObjectPropertyOf(<http://purl.obolibrary.org/obo/RO_0002598> <http://purl.obo
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/RO_0002608> "Inverse of 'causal agent in process'")
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0002608> "process has causal agent")
 SubObjectPropertyOf(<http://purl.obolibrary.org/obo/RO_0002608> <http://purl.obolibrary.org/obo/RO_0002410>)
+
+# Object Property: <http://purl.obolibrary.org/obo/RO_0002616> (related via evidence or inference to)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0002616> "related via evidence or inference to")
 
 # Object Property: <http://purl.obolibrary.org/obo/RO_0002629> (directly positively regulates)
 
