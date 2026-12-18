@@ -1,4 +1,4 @@
-site_name: IntOmE: Integrative Omics Evidence
+site_name: "IntOmE: Integrative Omics Evidence"
 theme:
   name: material
   features:
