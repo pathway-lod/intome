@@ -28,6 +28,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # Creates the Pages site if the repository has none. Without this,
+      # actions/deploy-pages asks GitHub for a site that does not exist and
+      # fails with a 404, even when Settings -> Pages already has the source set
+      # to GitHub Actions -- the source setting alone does not create the site.
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
       - name: Install ROBOT
         run: |
           curl -L -o robot.jar \
